@@ -63,7 +63,56 @@
  "series": "Journal",
  "date": "2026-11-29T02:08",
  "updated": "2026-11-29T02:08",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:20191207_Pa%C5%82ac_Miejski_w_Udajpurze_1412_7159.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/what-makes-a-wedding-feel-luxurious/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Lakeside palaces in Udaipur",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@df3fc14efe579f754c9c498afae1a5ef2fcb2605/media/what-makes-a-wedding-feel-luxurious/cover.webp"
+  },
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Reception_lounge_of_the_spa_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/what-makes-a-wedding-feel-luxurious/1.webp",
+   "width": 1600,
+   "height": 1264,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@df3fc14efe579f754c9c498afae1a5ef2fcb2605/media/what-makes-a-wedding-feel-luxurious/1.webp"
+  },
+  {
+   "credit": "Photo: Kor!An (Андрей Корзун), CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Bouquet_of_peonies_12.JPG",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/what-makes-a-wedding-feel-luxurious/2.webp",
+   "width": 1600,
+   "height": 2133,
+   "alt": "Roses and peonies for wedding flowers",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@df3fc14efe579f754c9c498afae1a5ef2fcb2605/media/what-makes-a-wedding-feel-luxurious/2.webp"
+  },
+  {
+   "credit": "Photo: Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Reunificaci%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_08.JPG",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/what-makes-a-wedding-feel-luxurious/3.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Banquet hall laid for dinner under chandeliers",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@df3fc14efe579f754c9c498afae1a5ef2fcb2605/media/what-makes-a-wedding-feel-luxurious/3.webp"
+  }
+ ],
  "categories": [
   "wedding-castles-and-estates",
   "wedding-planning"
