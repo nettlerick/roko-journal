@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:13:26+00:00",
+ "generated": "2026-11-29T14:10:11+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -6048,7 +6048,7 @@
   }
  },
  "research": {
-  "generated": "2026-11-29T10:13+00:00",
+  "generated": "2026-11-29T14:10+00:00",
   "rising_searches": {
    "date": "2026-11-23",
    "compared_with": "2026-11-16",
@@ -9290,21 +9290,9 @@
    },
    {
     "query": "wedding trends",
-    "headline": "This Who What Wear Editor Bride Wore Semi-Custom Kyha to Marry Her High School Sweetheart in a Fortified Spanish Castle",
-    "publisher": "Who What Wear",
-    "date": "2026-11-20T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
     "headline": "Miley Cyrus Debuts Her Sculptural Wedding Band—Jewelers Explain the Design",
     "publisher": "ELLE",
     "date": "2026-11-24T17:54:09+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
-    "publisher": "Brides",
-    "date": "2026-11-13T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -9320,15 +9308,27 @@
    },
    {
     "query": "wedding trends",
-    "headline": "Whimsical weddings are huge on TikTok — here's how to do the trend for your big day",
-    "publisher": "Irish Examiner",
-    "date": "2026-11-11T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
     "headline": "Six key bridal trends for 2027",
     "publisher": "echo live",
     "date": "2026-11-12T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Seize the day: Expert tips from the man behind top celeb events",
+    "publisher": "New York Post",
+    "date": "2026-11-04T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "People Name the Wedding Trends They Think Miss the Point, From Black-Tie Farm Weddings to Weeklong Bachelorettes",
+    "publisher": "Yahoo",
+    "date": "2026-11-26T14:20:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Designers dreaming up Taylor Swift-inspired wedding gowns",
+    "publisher": "Arizona Daily Star",
+    "date": "2026-11-19T03:08:45+00:00"
    },
    {
     "query": "wedding industry",
@@ -9446,6 +9446,12 @@
    },
    {
     "query": "viral wedding TikTok",
+    "headline": "Bride Allegedly Asked Her Bridesmaid to Gain 120 Pounds So She'd Look Skinnier at Her Wedding",
+    "publisher": "VICE",
+    "date": "2026-11-07T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
     "headline": "Groom slammed for pulling ‘highly inappropriate’ stunt at the altar",
     "publisher": "New York Post",
     "date": "2026-11-02T08:00:00+00:00"
@@ -9469,84 +9475,6 @@
     "date": "2026-11-24T20:56:16+00:00"
    },
    {
-    "query": "viral wedding TikTok",
-    "headline": "Cross-cultural joy: Newlyweds' traditional welcome celebration goes viral",
-    "publisher": "Jacaranda FM",
-    "date": "2026-11-13T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Miley Cyrus Debuts Her Sculptural Wedding Band, A Bold Twist On The Classic Bridal Jewellery Trend",
-    "publisher": "ELLE",
-    "date": "2026-11-25T16:06:08+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "The Viral “Stop the Wedding” Trend Is a Reminder That It’s Never Too Late to Walk Away",
-    "publisher": "Cosmopolitan",
-    "date": "2026-11-05T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Is This the End of the Wedding Overshare?",
-    "publisher": "The New York Times",
-    "date": "2026-11-08T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Distraction free weddings are a big trend right now. 'Hilarious' SNL sketch reveals the big downside",
-    "publisher": "Amateur Photographer",
-    "date": "2026-11-14T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Your guide through October social media trends",
-    "publisher": "Vogue Adria",
-    "date": "2026-11-02T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Chinese man invites internet strangers to his wedding. Watch as hundreds show up",
-    "publisher": "The Indian Express",
-    "date": "2026-10-31T07:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Bianca Remembers Late Husband Odumegwu-Ojukwu On 32nd Wedding Anniversary",
-    "publisher": "TVC News",
-    "date": "2026-11-12T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "AFL bride Abbey Gelmi leads major off-season wedding trend",
-    "publisher": "Herald Sun",
-    "date": "2026-11-28T13:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Designers dreaming up Taylor Swift-inspired wedding gowns",
-    "publisher": "Arizona Daily Star",
-    "date": "2026-11-19T03:08:45+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Seize the day: Expert tips from the man behind top celeb events",
-    "publisher": "New York Post",
-    "date": "2026-11-04T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Celebrity weddings 2026: All the stars who got married this year",
-    "publisher": "Page Six",
-    "date": "2026-11-22T13:37:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "A Guide to Trending Hashtags on TikTok, Instagram, and All Major Platforms (2026)",
-    "publisher": "Influencer Marketing Hub",
-    "date": "2026-10-31T07:00:00+00:00"
-   },
-   {
     "query": "Pinterest wedding trends",
     "headline": "Weddings Shed Perfection for Personal Meaning",
     "publisher": "Deccan Chronicle",
@@ -9566,9 +9494,27 @@
    },
    {
     "query": "Pinterest wedding trends",
+    "headline": "The Blouse Is The Star: Saree Blouse Trends For 2026",
+    "publisher": "ELLE India",
+    "date": "2026-11-16T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "5 Stylish Engagement Ring Trends for 2026: The Expert Guide",
+    "publisher": "Natural Diamond Council",
+    "date": "2026-11-18T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
     "headline": "From Layered Pearls To Chandbali: Jewellery Trends Ruling This Wedding Season 2026",
     "publisher": "Herzindagi",
     "date": "2026-11-25T06:08:59+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "\"This was healing to see\": South African newlyweds wear matching afros",
+    "publisher": "Briefly News",
+    "date": "2026-11-14T08:00:00+00:00"
    },
    {
     "query": "luxury wedding venue opening",
@@ -9584,27 +9530,9 @@
    },
    {
     "query": "luxury wedding venue opening",
-    "headline": "Northamptonshire luxury hotel crowned best wedding venue in the East Midlands",
-    "publisher": "Northamptonshire Telegraph",
-    "date": "2026-11-24T17:26:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "GOWER: King Arthur Hotel named best wedding venue in Wales",
-    "publisher": "Swansea Bay News",
-    "date": "2026-11-14T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
     "headline": "Beautiful 17th-century Essex wedding venue scoops prestigious accolade",
     "publisher": "https://www.essexcountynews.co.uk/",
     "date": "2026-11-25T13:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Lake District venue crowned North West’s best wedding hotel",
-    "publisher": "Cumbria Crack",
-    "date": "2026-11-13T08:00:00+00:00"
    },
    {
     "query": "luxury wedding venue opening",
@@ -9614,9 +9542,81 @@
    },
    {
     "query": "luxury wedding venue opening",
+    "headline": "Application submitted to use Swanspool Pavilion as wedding venue",
+    "publisher": "Northamptonshire Telegraph",
+    "date": "2026-11-26T12:45:00+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
     "headline": "Historic wedding venue set for luxury apartment redevelopment",
     "publisher": "Exeter Today",
     "date": "2026-11-27T17:00:00+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
+    "headline": "Killyhevlin reveals major Loughview wedding venue development",
+    "publisher": "The Impartial Reporter",
+    "date": "2026-11-08T08:00:00+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
+    "headline": "Ceredigion hotel wins wedding venue award",
+    "publisher": "Cambrian News",
+    "date": "2026-11-26T13:33:50+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
+    "headline": "14 unique and unusual wedding venues in the UK for alternative couples",
+    "publisher": "SquareMeal",
+    "date": "2026-11-04T08:00:00+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
+    "headline": "Michelin-Starred Winteringham Fields Up For Sale – But The £400,000 Price Tag Isn't What It Seems The future of one of North Lincolnshire's best-known fine dining destinations is in the spotlight after Winteringham Fields was advertised for sale, with an eye-c",
+    "publisher": "Facebook",
+    "date": "2026-11-29T10:00:46+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
+    "headline": "New restaurant celebrating 'classic British and French dining' opens at Cheltenham's No. 131",
+    "publisher": "SoGlos",
+    "date": "2026-11-27T15:25:46+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
+    "headline": "The best wedding guest suits for winter 2026, and how to wear them",
+    "publisher": "British GQ",
+    "date": "2026-11-06T08:00:00+00:00"
+   },
+   {
+    "query": "destination wedding trend",
+    "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
+    "publisher": "Vogue Adria",
+    "date": "2026-11-21T11:00:56+00:00"
+   },
+   {
+    "query": "destination wedding trend",
+    "headline": "2027 wedding trends revealed: From noughties' nostalgia to the groom brooch",
+    "publisher": "Metro.co.uk",
+    "date": "2026-11-05T08:00:00+00:00"
+   },
+   {
+    "query": "destination wedding trend",
+    "headline": "The best wedding guest suits for winter 2026, and how to wear them",
+    "publisher": "British GQ",
+    "date": "2026-11-06T08:00:00+00:00"
+   },
+   {
+    "query": "destination wedding trend",
+    "headline": "WeddingTemplates Releases 2027 Quebec Wedding-Date Analysis, Identifies Four Likely Peak Saturdays",
+    "publisher": "Yahoo Finance",
+    "date": "2026-11-02T08:00:00+00:00"
+   },
+   {
+    "query": "destination wedding trend",
+    "headline": "Miley Cyrus Debuts Her Sculptural Wedding Band, A Bold Twist On The Classic Bridal Jewellery Trend",
+    "publisher": "ELLE",
+    "date": "2026-11-25T16:06:08+00:00"
    }
   ],
   "pages": {
