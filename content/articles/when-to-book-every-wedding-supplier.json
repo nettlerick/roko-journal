@@ -51,7 +51,56 @@
  "series": "Journal",
  "date": "2026-11-30T02:11",
  "updated": "2026-11-30T02:11",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:2016_Konica_Auto_S3_1.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/when-to-book-every-wedding-supplier/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Camera on a plain background",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@52d6ab1f92a923f87b3d94deff4db80a51628750/media/when-to-book-every-wedding-supplier/cover.webp"
+  },
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Reception_lounge_of_the_spa_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos_side_view.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/when-to-book-every-wedding-supplier/1.webp",
+   "width": 1600,
+   "height": 1600,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@52d6ab1f92a923f87b3d94deff4db80a51628750/media/when-to-book-every-wedding-supplier/1.webp"
+  },
+  {
+   "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Person_writing_in_a_notebook_while_sitting_at_a_desk.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/when-to-book-every-wedding-supplier/2.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Notebook and pen on a planning desk",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@52d6ab1f92a923f87b3d94deff4db80a51628750/media/when-to-book-every-wedding-supplier/2.webp"
+  },
+  {
+   "credit": "Photo: Roger McLassus ( User:Roger McLassus ), CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:2006-01-21_Ring_of_love.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "file": "media/when-to-book-every-wedding-supplier/3.webp",
+   "width": 1600,
+   "height": 918,
+   "alt": "Wedding rings",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@52d6ab1f92a923f87b3d94deff4db80a51628750/media/when-to-book-every-wedding-supplier/3.webp"
+  }
+ ],
  "categories": [
   "wedding-vendors"
  ]
