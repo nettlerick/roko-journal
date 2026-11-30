@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T02:11:48+00:00",
+ "generated": "2026-11-30T11:29:17+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -6197,7 +6197,7 @@
   }
  },
  "research": {
-  "generated": "2026-11-30T02:08+00:00",
+  "generated": "2026-11-30T11:29+00:00",
   "rising_searches": {
    "date": "2026-11-30",
    "compared_with": "2026-11-23",
@@ -10138,6 +10138,12 @@
   },
   "trending": [
    {
+    "geo": "AU",
+    "search": "wedding cake rock",
+    "date": "2026-11-30T01:40:00-08:00",
+    "context": ""
+   },
+   {
     "geo": "IN",
     "search": "anant singh daughter wedding",
     "date": "2026-11-26T17:20:00-08:00",
@@ -10183,6 +10189,129 @@
   "page_changes": [],
   "feed_items": [
    {
+    "url": "https://www.vogue.com/article/winter-wedding-guest-outfits",
+    "title": "6 Winter Wedding Guest Outfit Ideas, from City Hall to Black-Tie",
+    "summary": "Do you have a cold-weather ceremony on your calendar? These winter wedding guest outfits include something for every type of celebration.",
+    "date": "2026-11-30T11:00:00+00:00",
+    "publisher": "Vogue",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.tatler.com/article/princess-catharina-amalia-netherlands-jordan-visit",
+    "title": "Princess Catharina-Amalia of the Netherlands prepares for a landmark moment in her royal career",
+    "summary": "In a rare solo engagement, The Princess of Orange will welcome Crown Prince Hussein and Princess Rajwa of Jordan as they begin their visit to the Netherlands",
+    "date": "2026-11-30T10:42:41+00:00",
+    "publisher": "Tatler",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.hospitalitynet.org/opinion/4135670/guests-dont-rate-your-spa-they-rate-your-hotel",
+    "title": "Guests Don't Rate Your Spa. They Rate Your Hotel.",
+    "summary": "CBRE and HotStats data show hotel spas generate modest revenue but have outsized impact on overall ratings and rates, while rising labor costs are eroding spa department profit margins.",
+    "date": "2026-11-30T08:00:00+00:00",
+    "publisher": "Hospitality Net",
+    "kind": "travel"
+   },
+   {
+    "url": "https://timesofindia.indiatimes.com/life-style/travel/news/beyond-familiar-shores-indians-explore-georgia-for-destination-weddings/articleshow/136290437.cms",
+    "title": "Beyond familiar shores: Indians explore Georgia for destination weddings",
+    "summary": "Indians’ fascination with exotic and relatively unexplored destinations for weddings is well-known, and Georgia seems to be finding a place on their destination wedding wishlist. Over the past few ...",
+    "date": "2026-11-30T02:06:00+00:00",
+    "publisher": "The Times of India",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.moneycontrol.com/news/india/indian-consumer-sentiment-rebounds-in-november-as-festive-wedding-season-spending-lifts-confidence-ipsos-14091835.html",
+    "title": "Indian consumer sentiment rebounds in November as festive, wedding-season spending lifts confidence: Ipsos",
+    "summary": "Consumer sentiment rose 0.2 percentage points during the month, with confidence in personal finances and investments strengthening, Ipsos said in a statement on November 30 ...",
+    "date": "2026-11-30T01:30:00+00:00",
+    "publisher": "Moneycontrol",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
+    "url": "https://www.msn.com/en-ae/news/other/yuvraj-singh-wife-hazel-keech-celebrate-10th-wedding-anniversary-in-dubai/ar-AA2iwyd6",
+    "title": "Yuvraj Singh, wife Hazel Keech celebrate 10th wedding anniversary in Dubai",
+    "summary": "Former Indian cricketer Yuvraj Singh and his wife, actress Hazel Keech, have celebrated their 10th wedding anniversary, sharing photographs and heartfelt messages to mark the occasion. The couple, who ...",
+    "date": "2026-11-30T01:09:07+00:00",
+    "publisher": "Khaleej Times on MSN",
+    "kind": "news",
+    "query": "Dubai wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-in/health/fitness-and-exercise/training-through-wedding-season-without-losing-the-habit/ar-AA2iwN9t",
+    "title": "Training through wedding season without losing the habit",
+    "summary": "November through February is when fitness routines quietly collapse. Not dramatically, no one decides to quit, but the dawaat runs until midnight, the next morning's alarm feels cruel, and one skipped ...",
+    "date": "2026-11-30T00:36:56+00:00",
+    "publisher": "Stay Young on MSN",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
+    "url": "https://www.herzindagi.com/society-culture/from-minimalist-lotus-to-royal-jaali-2026-wedding-mehndi-trends-article-1073018",
+    "title": "From Minimalist Lotus to Royal Jaali: 2026 Wedding Mehndi Trends",
+    "summary": "Explore the top 2026 wedding mehndi trends, from minimalist lotus motifs to intricate royal jaali patterns. Find the perfect henna design for your bridal look.",
+    "date": "2026-11-29T23:59:00+00:00",
+    "publisher": "HerZindagi",
+    "kind": "news",
+    "query": "wedding trends"
+   },
+   {
+    "url": "https://www.thedailyjagran.com/fashion/top-5-indian-bridal-jewellery-trends-for-2027-statement-pieces-every-bride-should-bookmark-10337833",
+    "title": "Top 5 Indian Bridal Jewellery Trends For 2027: Statement Pieces Every Bride Should Bookmark",
+    "summary": "Planning your wedding look but confused about what jewellery to wear to stand out Here are 5 dreamy elegant and statement jewellery pieces to consider for your special day. These picks can completely ...",
+    "date": "2026-11-29T22:57:00+00:00",
+    "publisher": "thedailyjagran.com",
+    "kind": "news",
+    "query": "Instagram wedding trend"
+   },
+   {
+    "url": "https://www.msn.com/en-ie/travel/adventure-travel/a-breathtaking-bespoke-destination-wedding-at-cabra-castle-yareli-eric/ar-AA2iwwwI",
+    "title": "A breathtaking bespoke destination wedding at Cabra Castle: Yareli & Eric",
+    "summary": "From California to Cavan, this autumnal celebration invites you on an adventure of style, love and individuality!",
+    "date": "2026-11-29T22:00:00+00:00",
+    "publisher": "One Fab Day on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-ie/lifestyle/other/a-breathtaking-bespoke-destination-wedding-at-cabra-castle-yareli-eric/ar-AA2iwwwI",
+    "title": "A breathtaking bespoke destination wedding at Cabra Castle: Yareli & Eric",
+    "summary": "From California to Cavan, this autumnal celebration invites you on an adventure of style, love and individuality!",
+    "date": "2026-11-29T22:00:00+00:00",
+    "publisher": "One Fab Day on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.basingstokegazette.co.uk/news/26762245.farnborough-content-creator-commended-wedding-industry-awards/",
+    "title": "Farnborough content creator commended at Wedding Industry Awards",
+    "summary": "Candidly Ever After, based in Farnborough, was highly commended in both the Content Creator and Newcomer categories at The Wedding Industry Awards 2027 South Central. The South Central regional ...",
+    "date": "2026-11-29T20:59:00+00:00",
+    "publisher": "Basingstoke Gazette",
+    "kind": "news",
+    "query": "wedding industry UK"
+   },
+   {
+    "url": "https://www.forbesindia.com/business/economy/indias-inflation-may-stay-high-as-festive-and-wedding-demand-builds-article/3001135",
+    "title": "India’s Inflation may stay high as festive and wedding demand builds",
+    "summary": "The Finance Ministry’s November review flags food prices, weather risks and geopolitical tensions as potential pressures, even as manufacturing, exports and domestic demand support economic activity ...",
+    "date": "2026-11-29T20:58:00+00:00",
+    "publisher": "Forbes India",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
+    "url": "https://www.news18.com/lifestyle/events/shaadi-season-is-here-gifts-that-the-bride-and-groom-will-love-more-than-shagun-ka-lifafa-10446611.html",
+    "title": "Shaadi Season Is Here! Gifts That The Bride And Groom Will Love More Than 'Shagun Ka Lifafa'",
+    "summary": "Whether they're planning a honeymoon, setting up a home or simply enjoy a little luxury, these wedding-season gifts are worth considering ...",
+    "date": "2026-11-29T17:17:00+00:00",
+    "publisher": "News18",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
     "url": "https://www.msn.com/en-in/money/topstories/wedding-travel-without-the-logistical-headache-are-chauffeur-driven-luxury-vans-the-next-big-mobility-trend/ar-AA2iuxGx",
     "title": "Wedding travel without the logistical headache: Are chauffeur-driven luxury vans the next big mobility trend?",
     "summary": "From airport pickups to wedding venue transfers, organised group transportation is emerging as a business opportunity in India’s wedding economy. Avis India’s expansion into chauffeur-driven luxury ...",
@@ -10215,6 +10344,15 @@
     "summary": "India's retail inflation could rise further in the coming months as increased demand during the festive and wedding seasons, weather-related uncertainties and supply disruptions put pressure on prices ...",
     "date": "2026-11-29T08:13:13+00:00",
     "publisher": "Newspoint on MSN",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
+    "url": "https://www.ibtimes.co.in/indias-inflation-may-rise-further-amid-wedding-season-demand-el-nino-risks-check-food-items-908784",
+    "title": "India's inflation may rise further amid wedding season demand, El Niño risks; check food items that have become costlier",
+    "summary": "The Finance Ministry has warned that wedding season demand, adverse weather conditions and an unfavourable base effect could intensify India's near-term inflationary pressures. Despite these risks, ...",
+    "date": "2026-11-29T08:13:00+00:00",
+    "publisher": "IBTimes India",
     "kind": "news",
     "query": "wedding season India"
    },
@@ -10580,136 +10718,6 @@
     "publisher": "The Times of India on MSN",
     "kind": "news",
     "query": "luxury wedding venue"
-   },
-   {
-    "url": "https://www.moneycontrol.com/news/trends/rs-2k-on-clothes-rs-1k-on-gifts-man-lists-expenses-of-attending-an-indian-wedding-in-2026-internet-reacts-14090241.html",
-    "title": "Rs 2k on clothes, Rs 1k on gifts: Man lists expenses of attending an Indian wedding in 2026, internet reacts",
-    "summary": "From outfits and travel to gifts and miscellaneous expenses, attending an Indian wedding can cost guests thousands of rupees. A post on X has sparked a discussion about rising expenses, long queues ...",
-    "date": "2026-11-26T23:12:00+00:00",
-    "publisher": "Moneycontrol",
-    "kind": "news",
-    "query": "wedding guests cost"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/industry-experts-winterwear-wedding-fashion-drive-black-friday-sales/ar-AA2ikTZ8",
-    "title": "Industry Experts: Winterwear, Wedding Fashion Drive Black Friday Sales",
-    "summary": "Industry experts say demand for winterwear and wedding fashion, along with seasonal wardrobe upgrades, is driving consumer shopping trends and sales during the 2026 Black Friday shopping season.",
-    "date": "2026-11-26T21:45:00+00:00",
-    "publisher": "Times Now on MSN",
-    "kind": "news",
-    "query": "wedding trends"
-   },
-   {
-    "url": "https://www.msn.com/en-in/money/general/indore-s-wedding-industry-eyes-rs-1-000-crore-business-this-season/vi-AA2ilYAG",
-    "title": "Indore's wedding industry eyes Rs 1,000 crore business this season",
-    "summary": "VO: The sounds of the shehnai, DJ beats and bustling banquet halls with lavish food spreads... The Great Indian wedding season is underway, and it's boom time for the wedding industry in Indore...",
-    "date": "2026-11-26T18:38:00+00:00",
-    "publisher": "Press Trust of India on MSN",
-    "kind": "news",
-    "query": "wedding season India"
-   },
-   {
-    "url": "https://www.msn.com/en-gb/travel/general/landmark-north-east-hotel-applies-for-licence-to-bring-weddings-back-to-venue/ar-AA2ijsYe",
-    "title": "Landmark North East hotel applies for licence to bring weddings back to venue",
-    "summary": "The Kings Hotel has applied for a new three-year licence to hold weddings, civil marriages and civil partnerships ...",
-    "date": "2026-11-26T16:45:00+00:00",
-    "publisher": "Chronicle Live on MSN",
-    "kind": "news",
-    "query": "wedding venue opening hotel"
-   },
-   {
-    "url": "https://www.vogue.com/article/natalia-kopiszka-something-bold-something-new",
-    "title": "This Jewelry Designer Bride Created Her Own Vintage-Inspired Dress for Her Polish Countryside Wedding",
-    "summary": "Natalia Kopiszka, a Polish jewelry designer, couldn’t find her dream wedding dress—so she made one.",
-    "date": "2026-11-26T16:24:22+00:00",
-    "publisher": "Vogue",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://www.hospitalitynet.org/news/4135718/alila-kothaifaru-maldives-presents-tides-of-wonder-for-christmas-and-new-year-2026",
-    "title": "Alila Kothaifaru Maldives Presents Tides of Wonder for Christmas and New Year 2026",
-    "summary": "Alila Kothaifaru Maldives unveils its Christmas and New Year 2026 festive programme, running 21 December to 7 January, with curated dining, marine events, and a stay-longer offer for 7+ night bookings.",
-    "date": "2026-11-26T13:07:19+00:00",
-    "publisher": "Hospitality Net",
-    "kind": "travel"
-   },
-   {
-    "url": "https://www.hospitalitynet.org/news/4135716/radisson-hotel-group-wins-2026-hotel-visionary-award-for-ai-powered-revenue-management-innovation",
-    "title": "Radisson Hotel Group wins 2026 Hotel Visionary Award for AI-powered revenue management innovation",
-    "summary": "Radisson's AI-powered Price Match tool automatically monitors OTA rates and matches lower prices in real time, delivering a 30% conversion uplift since launch and a 130% higher conversion rate on triggered properties.",
-    "date": "2026-11-26T12:55:23+00:00",
-    "publisher": "Hospitality Net",
-    "kind": "travel"
-   },
-   {
-    "url": "https://www.hospitalitynet.org/opinion/4135715/the-booking-is-a-promise-the-experience-is-the-proof",
-    "title": "The Booking Is a Promise. The Experience Is the Proof.",
-    "summary": "A panel discussion in Cancún highlights how hotels overinvest in AI-driven booking tools while under-investing in post-check-in systems that drive loyalty, reviews, and ancillary revenue.",
-    "date": "2026-11-26T12:28:23+00:00",
-    "publisher": "Hospitality Net",
-    "kind": "travel"
-   },
-   {
-    "url": "https://skift.com/2026/11/26/houthi-attacks-gut-riyadhs-peak-season/",
-    "title": "Houthi Attacks Gut Riyadh’s Peak Season",
-    "summary": "Riyadh’s fourth quarter runs on international corporate and event demand that flies in, and the missile strikes hit that badly. Domestic demand can’t fill the gap, so hotels will trade rate for occupancy in the quarter that in normal times supports their strongest pricing.",
-    "date": "2026-11-26T12:14:10+00:00",
-    "publisher": "Skift",
-    "kind": "travel"
-   },
-   {
-    "url": "https://www.outlooktraveller.com/explore/features/a-wedding-moodboard-shaped-by-thailands-beaches-mountains-and-islands",
-    "title": "A Wedding Moodboard Shaped By Thailand’s Beaches, Mountains, And Islands",
-    "summary": "Explore Thailand's destination wedding settings, from beachfront celebrations to mountain retreats, with local experiences that bring families together.",
-    "date": "2026-11-26T08:57:00+00:00",
-    "publisher": "Outlook Traveller",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.ahmedabadmirror.com/destination-weddings-to-boost-gujs-economy-by-rs-40000-crore/81926890.html",
-    "title": "Destination weddings to boost Guj’s economy by Rs 40,000 crore",
-    "summary": "SoU, Varanasi, Udaipur and Jaisalmer among top choices for state’s Rs 40,000-crore destination wedding economy; national market could be 3X larger for Gujarati weddings in other states ...",
-    "date": "2026-11-26T08:01:00+00:00",
-    "publisher": "Ahmedabad Mirror",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://theisleofthanetnews.com/2026/11/26/margate-wedding-cake-designer-takes-top-regional-title-at-industry-awards/",
-    "title": "Margate wedding cake designer takes top regional title at industry awards",
-    "summary": "A Margate wedding cake designer has scooped a top regional award and is now heading for the national finals. Miranda Vernon, owner of Pretty Petal Cake Co, was named South East regional winner at ...",
-    "date": "2026-11-26T07:54:00+00:00",
-    "publisher": "The Isle Of Thanet News",
-    "kind": "news",
-    "query": "wedding industry UK"
-   },
-   {
-    "url": "https://www.yahoo.com/lifestyle/articles/people-name-wedding-trends-think-142000906.html",
-    "title": "People Name the Wedding Trends They Think Miss the Point, From Black-Tie Farm Weddings to Weeklong Bachelorettes",
-    "summary": "Reddit loves a hot take, and one user’s question on r/wedding prompted plenty of them. u/TanandaL posted on the subreddit on November 26, which had 86 upvotes and 546 comments at the time of writing.",
-    "date": "2026-11-26T06:20:00+00:00",
-    "publisher": "Yahoo",
-    "kind": "news",
-    "query": "wedding trends"
-   },
-   {
-    "url": "https://www.theguardian.com/world/2026/nov/26/india-anant-singh-hosts-400000-guests-wedding-guests-daughter",
-    "title": "Politician hosts 400,000 guests at daughter’s wedding in India’s poorest state",
-    "summary": "Five helipads built to ferry in VIP guests to wedding hosted by MP Anant Singh, with spectators climbing electricity pylons to catch glimpse of celebrations ...",
-    "date": "2026-11-26T04:43:00+00:00",
-    "publisher": "The Guardian",
-    "kind": "news",
-    "query": "wedding guests cost"
-   },
-   {
-    "url": "https://www.freepressjournal.in/sports/who-is-bilal-asif-pakistan-cricketer-marries-entrepreneur-abidha-chaudhary-honey-singh-atif-aslam-attend-wedding-in-dubai",
-    "title": "Who Is Bilal Asif? Pakistan Cricketer Marries Entrepreneur Abidha Chaudhary; Honey Singh, Atif Aslam Attend Wedding In Dubai",
-    "summary": "Pakistan cricketer Bilal Asif married Abidha Chaudhary in Dubai. The wedding was attended by several high-profile guests, including Indian rapper Yo Yo Honey Singh and Pakistani singer Atif Aslam.",
-    "date": "2026-11-26T04:36:00+00:00",
-    "publisher": "Free Press Journal",
-    "kind": "news",
-    "query": "Dubai wedding"
    }
   ],
   "headlines": [
@@ -10817,15 +10825,15 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Historic Oakham Castle named among best wedding spots in the region",
-    "publisher": "Oakham Nub News",
-    "date": "2026-11-27T12:16:34+00:00"
+    "headline": "Wedding content creator highly commended in two award categories",
+    "publisher": "Basingstoke Gazette",
+    "date": "2026-11-30T05:00:00+00:00"
    },
    {
     "query": "wedding industry",
-    "headline": "Birmingham bride says disabled people lack representation in weddings",
-    "publisher": "BBC",
-    "date": "2026-11-29T01:43:13+00:00"
+    "headline": "Historic Oakham Castle named among best wedding spots in the region",
+    "publisher": "Oakham Nub News",
+    "date": "2026-11-27T12:16:34+00:00"
    },
    {
     "query": "wedding industry",
@@ -10841,6 +10849,12 @@
    },
    {
     "query": "wedding industry",
+    "headline": "Birmingham bride says disabled people lack representation in weddings",
+    "publisher": "BBC",
+    "date": "2026-11-29T01:43:13+00:00"
+   },
+   {
+    "query": "wedding industry",
     "headline": "Celebrant wins regional Wedding Industry Award for third year running",
     "publisher": "Reading Chronicle",
     "date": "2026-11-20T08:00:00+00:00"
@@ -10850,12 +10864,6 @@
     "headline": "Stourbridge celebrant wins regional newcomer award and reaches national final",
     "publisher": "Stourbridge News",
     "date": "2026-11-29T06:03:00+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "Isle of Wight wedding company named finalist in industry awards",
-    "publisher": "Isle of Wight County Press",
-    "date": "2026-11-18T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -10877,18 +10885,6 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Ghostbusters Theme Interrupts Couple’s Wedding Vows in Viral Video",
-    "publisher": "Ghostbusters News",
-    "date": "2026-10-31T07:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "‘Stop the Wedding!’ Lyrics & Meaning: Ashe Reveals the Real-Life Story Behind Her Viral Hit",
-    "publisher": "IMDb",
-    "date": "2026-11-05T19:27:57+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "Kim Kardashian Promises Bride Custom Bottle of Discontinued KKW Gardenia Perfume for Wedding",
     "publisher": "Complex",
     "date": "2026-11-20T08:00:00+00:00"
@@ -10901,15 +10897,21 @@
    },
    {
     "query": "viral wedding TikTok",
+    "headline": "‘Stop the Wedding!’ Lyrics & Meaning: Ashe Reveals the Real-Life Story Behind Her Viral Hit",
+    "publisher": "IMDb",
+    "date": "2026-11-05T19:27:57+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
     "headline": "Groom slammed for pulling ‘highly inappropriate’ stunt at the altar",
     "publisher": "New York Post",
     "date": "2026-11-02T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Orphan Chinese man invites strangers to his wedding after fearing few people would attend; more than 10,0",
-    "publisher": "The Times of India",
-    "date": "2026-11-03T08:00:00+00:00"
+    "headline": "Bride Allegedly Asked Her Bridesmaid to Gain 120 Pounds So She'd Look Skinnier at Her Wedding",
+    "publisher": "VICE",
+    "date": "2026-11-07T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -10919,21 +10921,21 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
-    "publisher": "MARCA",
-    "date": "2026-11-24T20:56:16+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "Cross-cultural joy: Newlyweds' traditional welcome celebration goes viral",
     "publisher": "Jacaranda FM",
     "date": "2026-11-13T08:00:00+00:00"
    },
    {
-    "query": "wedding Instagram trend",
-    "headline": "The Viral “Stop the Wedding” Trend Is a Reminder That It’s Never Too Late to Walk Away",
-    "publisher": "Cosmopolitan",
-    "date": "2026-11-05T08:00:00+00:00"
+    "query": "viral wedding TikTok",
+    "headline": "Woman Questions Whether Her Husband Should Leave Her Alone At 36 Weeks Pregnant With Twins For A Wedding In Viral Video",
+    "publisher": "Yahoo News Singapore",
+    "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Orphan Chinese man invites strangers to his wedding after fearing few people would attend; more than 10,0",
+    "publisher": "The Times of India",
+    "date": "2026-11-03T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -10949,15 +10951,21 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Australian couple go viral after wedding on cable car roof",
-    "publisher": "The Indian Express",
-    "date": "2026-11-29T13:05:18+00:00"
+    "headline": "The Viral “Stop the Wedding” Trend Is a Reminder That It’s Never Too Late to Walk Away",
+    "publisher": "Cosmopolitan",
+    "date": "2026-11-05T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Your guide through October social media trends",
-    "publisher": "Vogue Adria",
-    "date": "2026-11-02T08:00:00+00:00"
+    "headline": "Miley Cyrus Chooses Chopard for Her Wedding Jewels",
+    "publisher": "nationaljeweler.com",
+    "date": "2026-11-24T19:03:10+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "The 7 Best Nail Trends to Try Right Now",
+    "publisher": "Harper's BAZAAR",
+    "date": "2026-11-03T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -10967,33 +10975,33 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Distraction free weddings are a big trend right now. 'Hilarious' SNL sketch reveals the big downside",
-    "publisher": "Amateur Photographer",
-    "date": "2026-11-14T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Seize the day: Expert tips from the man behind top celeb events",
-    "publisher": "New York Post",
-    "date": "2026-11-04T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Bianca Remembers Late Husband Odumegwu-Ojukwu On 32nd Wedding Anniversary",
-    "publisher": "TVC News",
-    "date": "2026-11-12T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
     "headline": "Celebrity weddings 2026: All the stars who got married this year",
     "publisher": "Page Six",
     "date": "2026-11-22T13:37:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Chinese man invites internet strangers to his wedding. Watch as hundreds show up",
+    "headline": "This Australian Couple Said ‘I Do’ On A Cable Car Roof 270 Metres Above A Rainforest",
+    "publisher": "Curly Tales",
+    "date": "2026-11-30T08:00:43+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Hailey and Justin Bieber Share a Romantic Moment During Her 30th Birthday Trip in the Bahamas",
+    "publisher": "ELLE",
+    "date": "2026-11-25T17:30:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "This Nigeria Couple Took Their Love for K-Dramas to a Whole New Level With Their Pre-wedding Shoot!",
+    "publisher": "BellaNaija Weddings",
+    "date": "2026-11-30T10:01:49+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Pre-wedding surprise inside Mumbai local train sparks online row; Railways reacts",
     "publisher": "The Indian Express",
-    "date": "2026-10-31T07:00:00+00:00"
+    "date": "2026-11-29T09:20:13+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11003,21 +11011,15 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Weddings Shed Perfection for Personal Meaning",
-    "publisher": "Deccan Chronicle",
-    "date": "2026-10-31T07:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
-    "headline": "Pinterest Sees Searches for the Layered Long Bob Soar by 622%, and These Short Winter Haircuts Are Taking Over",
-    "publisher": "Paris Select Book",
-    "date": "2026-11-16T08:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
     "headline": "25 Best Dress Brands To Know For Every Occasion in 2026",
     "publisher": "ELLE",
     "date": "2026-11-23T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "How To Make Money From Pinterest in 2027",
+    "publisher": "Shopify",
+    "date": "2026-11-24T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -11026,52 +11028,58 @@
     "date": "2026-11-25T06:08:59+00:00"
    },
    {
-    "query": "luxury wedding venue opening",
-    "headline": "Best luxury wedding venues in London: 22 places for a high-end celebration",
-    "publisher": "SquareMeal",
-    "date": "2026-11-18T08:00:00+00:00"
+    "query": "destination wedding trend",
+    "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
+    "publisher": "Vogue Adria",
+    "date": "2026-11-21T11:00:56+00:00"
    },
    {
-    "query": "luxury wedding venue opening",
-    "headline": "An exclusive Wedding Preview Weekend will take place on Saturday, November 21 and Sunday, November 22, 2026, with private, one-to-one appointments available",
-    "publisher": "Belfast News Letter",
-    "date": "2026-11-04T08:00:00+00:00"
+    "query": "destination wedding trend",
+    "headline": "2027 wedding trends revealed: From noughties' nostalgia to the groom brooch",
+    "publisher": "Metro.co.uk",
+    "date": "2026-11-05T08:00:00+00:00"
    },
    {
-    "query": "luxury wedding venue opening",
-    "headline": "Northamptonshire luxury hotel crowned best wedding venue in the East Midlands",
-    "publisher": "Northamptonshire Telegraph",
-    "date": "2026-11-24T17:26:00+00:00"
+    "query": "destination wedding trend",
+    "headline": "The best wedding guest suits for winter 2026, and how to wear them",
+    "publisher": "British GQ",
+    "date": "2026-11-06T08:00:00+00:00"
    },
    {
-    "query": "luxury wedding venue opening",
-    "headline": "GOWER: King Arthur Hotel named best wedding venue in Wales",
-    "publisher": "Swansea Bay News",
-    "date": "2026-11-14T08:00:00+00:00"
+    "query": "destination wedding trend",
+    "headline": "WeddingTemplates Releases 2027 Quebec Wedding-Date Analysis, Identifies Four Likely Peak Saturdays",
+    "publisher": "Yahoo Finance",
+    "date": "2026-11-02T08:00:00+00:00"
    },
    {
-    "query": "luxury wedding venue opening",
-    "headline": "Lake District venue crowned North West’s best wedding hotel",
-    "publisher": "Cumbria Crack",
-    "date": "2026-11-13T08:00:00+00:00"
+    "query": "destination wedding trend",
+    "headline": "The Hidden Economics Of Destination Weddings: Is Abroad Really Cheaper?",
+    "publisher": "NDTV",
+    "date": "2026-11-28T07:03:52+00:00"
    },
    {
-    "query": "luxury wedding venue opening",
-    "headline": "Wedding venue celebrates team being named award-winning during 20th anniversary year",
-    "publisher": "Northampton Chronicle and Echo",
-    "date": "2026-11-26T13:09:00+00:00"
+    "query": "destination wedding trend",
+    "headline": "52 Sparkling, Feathered, and Embellished Wedding After-Party Dresses",
+    "publisher": "Vogue",
+    "date": "2026-11-24T11:00:00+00:00"
    },
    {
-    "query": "luxury wedding venue opening",
-    "headline": "Historic wedding venue set for luxury apartment redevelopment",
-    "publisher": "Exeter Today",
-    "date": "2026-11-27T17:00:00+00:00"
+    "query": "destination wedding trend",
+    "headline": "China's marriage registration innovations boost the 'sweet economy'",
+    "publisher": "Global Times",
+    "date": "2026-11-02T08:00:00+00:00"
    },
    {
-    "query": "luxury wedding venue opening",
-    "headline": "14 unique and unusual wedding venues in the UK for alternative couples",
-    "publisher": "SquareMeal",
-    "date": "2026-11-04T08:00:00+00:00"
+    "query": "destination wedding trend",
+    "headline": "Monday Minute: Tracy Sinclair of Ultimate Destination Weddings",
+    "publisher": "Pax News",
+    "date": "2026-11-02T08:00:00+00:00"
+   },
+   {
+    "query": "destination wedding trend",
+    "headline": "25 Best Dress Brands To Know For Every Occasion in 2026",
+    "publisher": "ELLE",
+    "date": "2026-11-23T08:00:00+00:00"
    }
   ],
   "pages": {
