@@ -1,0 +1,15 @@
+{
+ "period": "November 2026",
+ "searches": 5,
+ "searches_by_category": [],
+ "searches_by_place": [],
+ "searches_by_guest_count": [],
+ "searches_by_event_month": [],
+ "enquiries": 0,
+ "enquiries_by_category": [],
+ "enquiries_by_guest_count": [],
+ "public_listings": 0,
+ "new_listings_by_category": [],
+ "listings_by_country": [],
+ "note": "Counts of searches, enquiries and listings on withroko.com. Groups smaller than 5 are left out."
+}

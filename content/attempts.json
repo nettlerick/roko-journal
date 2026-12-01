@@ -34,5 +34,12 @@
    "plan had only 0 sections"
   ],
   "count": 1
+ },
+ "dubai-wedding-venues": {
+  "date": "2026-12-01T02:04+00:00",
+  "errors": [
+   "banned phrase: 'navigate the'"
+  ],
+  "count": 1
  }
 }
