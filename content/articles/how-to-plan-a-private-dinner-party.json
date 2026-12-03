@@ -65,7 +65,55 @@
  "series": "Journal",
  "date": "2026-12-03T00:22",
  "updated": "2026-12-03T00:22",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Petar Milošević, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Serbian_Christmas_meal.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/how-to-plan-a-private-dinner-party/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Dinner table set for guests",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@8cfa38eb22f00f7f6fe9973bdc7405ca7974c051/media/how-to-plan-a-private-dinner-party/cover.webp"
+  },
+  {
+   "credit": "Photo: Brassluff, CC0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Icing_around_Cherry_Topping_on_a_Birthday_Cake_with_Candles.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "file": "media/how-to-plan-a-private-dinner-party/1.webp",
+   "width": 1600,
+   "height": 1200,
+   "alt": "Celebration cake with candles",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@8cfa38eb22f00f7f6fe9973bdc7405ca7974c051/media/how-to-plan-a-private-dinner-party/1.webp"
+  },
+  {
+   "credit": "Photo: Nadiaweb83, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Banquet_Hall_Nadiya_hotel.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/how-to-plan-a-private-dinner-party/2.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Banquet hall laid for dinner under chandeliers",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@8cfa38eb22f00f7f6fe9973bdc7405ca7974c051/media/how-to-plan-a-private-dinner-party/2.webp"
+  },
+  {
+   "credit": "Photo: Vogue",
+   "credit_url": "https://www.vogue.com/slideshow/wedding-after-party-dresses",
+   "license": "Image from the cited website",
+   "file": "media/how-to-plan-a-private-dinner-party/3.webp",
+   "width": 1280,
+   "height": 720,
+   "alt": "A black and white photograph of smiling women dancing at a wedding reception.",
+   "source": "website",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@8cfa38eb22f00f7f6fe9973bdc7405ca7974c051/media/how-to-plan-a-private-dinner-party/3.webp"
+  }
+ ],
  "categories": [
   "wedding-private-chefs",
   "wedding-caterers"
