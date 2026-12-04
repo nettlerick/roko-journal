@@ -55,7 +55,67 @@
  "series": "Journal",
  "date": "2026-12-04T02:03",
  "updated": "2026-12-04T02:03",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Vogue",
+   "credit_url": "https://www.vogue.com/article/winter-wedding-guest-outfits",
+   "license": "Image from the cited website",
+   "file": "media/winter-wedding-ideas/cover.webp",
+   "width": 1280,
+   "height": 720,
+   "alt": "Guests mingling in formal attire at an elegant evening wedding reception.",
+   "source": "website",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@c1112c823b2b4662cca4ec3fc1c39f1dad5d1f7e/media/winter-wedding-ideas/cover.webp"
+  },
+  {
+   "credit": "Photo: Johann Jaritz, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Poertschach_Hauptstrasse_102_Lieleg-Schloessl_Rosen_am_Gartenzaun_19062016_3323.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/winter-wedding-ideas/1.webp",
+   "width": 1600,
+   "height": 1065,
+   "alt": "Roses and peonies for wedding flowers",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@c1112c823b2b4662cca4ec3fc1c39f1dad5d1f7e/media/winter-wedding-ideas/1.webp"
+  },
+  {
+   "credit": "Photo: Susulyka, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Beech_forest_M%C3%A1tra_in_winter.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/winter-wedding-ideas/2.webp",
+   "width": 1600,
+   "height": 1200,
+   "alt": "Winter woodland in snow",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@c1112c823b2b4662cca4ec3fc1c39f1dad5d1f7e/media/winter-wedding-ideas/2.webp"
+  },
+  {
+   "credit": "Photo: Alaa Najjar, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Wedding_cake_(0).jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/winter-wedding-ideas/3.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Tiered wedding cake",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@c1112c823b2b4662cca4ec3fc1c39f1dad5d1f7e/media/winter-wedding-ideas/3.webp"
+  },
+  {
+   "credit": "Photo: Jorge Royan, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Berlin-_Dinner_table_at_dance_room_in_the_Mitte_-_2664.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/winter-wedding-ideas/4.webp",
+   "width": 1600,
+   "height": 1058,
+   "alt": "Banquet hall laid for dinner under chandeliers",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@c1112c823b2b4662cca4ec3fc1c39f1dad5d1f7e/media/winter-wedding-ideas/4.webp"
+  }
+ ],
  "categories": [
   "wedding-flowers-and-decor"
  ]
