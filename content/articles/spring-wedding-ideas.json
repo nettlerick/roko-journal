@@ -56,7 +56,68 @@
  "series": "Journal",
  "date": "2026-12-05T10:38",
  "updated": "2026-12-05T10:38",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Sergei Kazantsev, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:20150330_Magnolie_Sochi.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/spring-wedding-ideas/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Spring blossom",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@808297ad4e27e172be9d52b3565cc018080f1fe1/media/spring-wedding-ideas/cover.webp"
+  },
+  {
+   "credit": "Photo: Friedrich Haag, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Pastellfarben_001_2008_08_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/spring-wedding-ideas/1.webp",
+   "width": 1600,
+   "height": 1314,
+   "alt": "Roses and peonies for wedding flowers",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@808297ad4e27e172be9d52b3565cc018080f1fe1/media/spring-wedding-ideas/1.webp"
+  },
+  {
+   "credit": "Photo: Silar, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:02014_Adventkirmes_Sanok.JPG",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/spring-wedding-ideas/2.webp",
+   "width": 1600,
+   "height": 1109,
+   "alt": "Dinner table set for guests",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@808297ad4e27e172be9d52b3565cc018080f1fe1/media/spring-wedding-ideas/2.webp"
+  },
+  {
+   "credit": "Photo: Bachrach44, Public domain, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Wedding_cake_(undecorated).JPG",
+   "license": "Public domain",
+   "license_url": "",
+   "file": "media/spring-wedding-ideas/3.webp",
+   "width": 1600,
+   "height": 2133,
+   "alt": "Tiered wedding cake",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@808297ad4e27e172be9d52b3565cc018080f1fe1/media/spring-wedding-ideas/3.webp"
+  },
+  {
+   "credit": "Photo: Vera Belka, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Banquet_hall_at_Wartburg.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/spring-wedding-ideas/4.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Decorated event hall set for a reception",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@808297ad4e27e172be9d52b3565cc018080f1fe1/media/spring-wedding-ideas/4.webp"
+  }
+ ],
  "categories": [
   "wedding-flowers-and-decor"
  ]

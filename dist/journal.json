@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:03:49+00:00",
+ "generated": "2026-12-05T10:38:51+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -6786,6 +6786,9 @@
   "autumn-wedding-ideas": [
    "needs at least one source"
   ],
+  "spring-wedding-ideas": [
+   "needs at least one source"
+  ],
   "wedding-tablescape-ideas": [
    "needs at least one source"
   ]
@@ -6836,7 +6839,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-05T02:01+00:00",
+  "generated": "2026-12-05T10:34+00:00",
   "rising_searches": {
    "date": "2026-11-30",
    "compared_with": "2026-11-23",
@@ -10843,6 +10846,15 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.thetelegraphandargus.co.uk/news/26783384.keighley-dj-crowned-regional-wedding-industry-winner/",
+    "title": "Keighley DJ crowned regional wedding industry winner",
+    "summary": "A WEDDING DJ who started out spinning decks at his local youth club has gone on to win a major regional industry award.",
+    "date": "2026-12-04T19:43:00+00:00",
+    "publisher": "Bradford Telegraph & Argus",
+    "kind": "news",
+    "query": "wedding industry UK"
+   },
+   {
     "url": "https://skift.com/2026/12/04/japans-bullet-train-is-selling-the-luxury-of-privacy/",
     "title": "Japan’s Bullet Train Is Selling the Luxury of Privacy",
     "summary": "JR Central expects its new Supreme Class to generate approximately $63 million in additional annual revenue once fully rolled out. The bet reflects a broader shift: charging customers a premium for privacy, control, and freedom from the friction of shared spaces.",
@@ -10878,6 +10890,15 @@
    },
    {
     "url": "https://www.msn.com/en-in/news/other/indian-wedding-food-trends-2026-how-shaadi-buffets-are-changing/ar-AA2iRLp5",
+    "title": "Indian wedding food trends 2026: How shaadi buffets are changing",
+    "summary": "The modern shaadi feast is seeing a shift in what makes a meal memorable. Regional cooking techniques and detailed food styling are adding new dimensions to wedding catering. These choices are also ...",
+    "date": "2026-12-04T05:05:45+00:00",
+    "publisher": "Slurrp on MSN",
+    "kind": "news",
+    "query": "wedding trends"
+   },
+   {
+    "url": "https://www.msn.com/en-in/food-and-drink/recipes/indian-wedding-food-trends-2026-how-shaadi-buffets-are-changing/ar-AA2iRLp5",
     "title": "Indian wedding food trends 2026: How shaadi buffets are changing",
     "summary": "The modern shaadi feast is seeing a shift in what makes a meal memorable. Regional cooking techniques and detailed food styling are adding new dimensions to wedding catering. These choices are also ...",
     "date": "2026-12-04T05:05:45+00:00",
@@ -11339,26 +11360,81 @@
     "date": "2026-12-01T22:17:48+00:00",
     "publisher": "Town & Country",
     "kind": "luxury"
-   },
-   {
-    "url": "https://www.tatler.com/article/princess-wales-queen-mary-margaret-necklace-lady-mount-stephen",
-    "title": "A royal favourite passed on: The Princess of Wales wears Princess Margaret’s wedding necklace for the first time during a surprise appearance at Windsor Castle",
-    "summary": "The Lady Mount necklace was a favourite of Princess Margaret, who would oft wear the 34 diamond piece",
-    "date": "2026-12-01T21:41:28+00:00",
-    "publisher": "Tatler",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://www.moneycontrol.com/news/business/52-lakh-weddings-rs-7-5-lakh-crore-business-marriage-season-gives-india-inc-a-consumption-boost-14093556.html",
-    "title": "52 lakh weddings, Rs 7.5 lakh crore business: Marriage season gives India Inc a consumption boost",
-    "summary": "Apparel retailers, jewellers and hotels report stronger demand, with a longer wedding calendar expected to sustain sales through March ...",
-    "date": "2026-12-01T20:48:00+00:00",
-    "publisher": "Moneycontrol",
-    "kind": "news",
-    "query": "wedding season India"
    }
   ],
   "headlines": [
+   {
+    "query": "wedding trends",
+    "headline": "The best wedding guest suits for winter 2026, and how to wear them",
+    "publisher": "British GQ",
+    "date": "2026-11-06T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Jane Austen Dressing Will Be The Next Breakout Bridal Trend — Here's How To Wear It For 2027",
+    "publisher": "ELLE",
+    "date": "2026-12-04T12:43:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
+    "publisher": "Thursd",
+    "date": "2026-11-18T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
+    "publisher": "Vogue Adria",
+    "date": "2026-11-21T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "The Direct-from-Runway Winter Wedding Guest Dresses You Can Shop Now",
+    "publisher": "Vogue",
+    "date": "2026-11-21T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Bickleigh wedding barn makes it three years of awards recognition in a row",
+    "publisher": "Midweek Herald",
+    "date": "2026-11-21T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Cat-Eye Necklines, Sculpted Hips, & More Of 2027's Hottest Wedding Dress Trends",
+    "publisher": "Bustle",
+    "date": "2026-11-27T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
+    "publisher": "The Irish News",
+    "date": "2026-12-05T06:00:01+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "The biggest floral trends for 2027: Flowers as art",
+    "publisher": "FloralDaily",
+    "date": "2026-12-03T13:41:26+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Lab-Grown Diamonds, Antique Stones & Sculpted Gold: The Top Engagement Ring Trends For 2027",
+    "publisher": "Country and Town House",
+    "date": "2026-11-27T16:38:19+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "8 wedding trends that prove couples have completely lost the plot",
+    "publisher": "Yahoo",
+    "date": "2026-12-03T20:52:30+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Is This the End of the Wedding Overshare?",
+    "publisher": "The New York Times",
+    "date": "2026-11-08T08:00:00+00:00"
+   },
    {
     "query": "wedding industry",
     "headline": "National Wedding Industry Awards 2026: a night at the Culloden for NI’s wedding trade",
@@ -11370,6 +11446,12 @@
     "headline": "Calderdale wedding venue celebrates success at Wedding Industry Awards",
     "publisher": "Halifax Courier",
     "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Drenagh Estate wins two awards at National Wedding Industry Awards 2026",
+    "publisher": "www.limavadynow.co.uk",
+    "date": "2026-12-03T14:28:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -11385,15 +11467,15 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Colwick wedding ice cream business wins East Midlands industry award",
-    "publisher": "West Bridgford Wire",
-    "date": "2026-12-02T16:19:09+00:00"
+    "headline": "Colwyn Bay celebrant named regional winner at Wedding Industry Awards",
+    "publisher": "North Wales Pioneer",
+    "date": "2026-12-03T11:20:00+00:00"
    },
    {
     "query": "wedding industry",
-    "headline": "South Cheshire Dog Lady wins wedding industry honour",
-    "publisher": "Nantwich News",
-    "date": "2026-11-30T19:34:50+00:00"
+    "headline": "Colwick wedding ice cream business wins East Midlands industry award",
+    "publisher": "West Bridgford Wire",
+    "date": "2026-12-02T16:19:09+00:00"
    },
    {
     "query": "wedding industry",
@@ -11409,33 +11491,21 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Colwyn Bay celebrant named regional winner at Wedding Industry Awards",
-    "publisher": "North Wales Pioneer",
-    "date": "2026-12-03T11:20:00+00:00"
+    "headline": "South Cheshire Dog Lady wins wedding industry honour",
+    "publisher": "Nantwich News",
+    "date": "2026-11-30T19:34:50+00:00"
    },
    {
     "query": "wedding industry",
-    "headline": "Peterborough dog wedding chaperone wins at the wedding industry awards",
-    "publisher": "Peterborough Telegraph",
-    "date": "2026-11-30T12:45:00+00:00"
+    "headline": "Margate wedding cake designer takes top regional title at industry awards",
+    "publisher": "The Isle of Thanet News",
+    "date": "2026-11-26T16:05:45+00:00"
    },
    {
     "query": "wedding industry",
     "headline": "Carrickfergus husband and wife team celebrate success at National Wedding Industry Awards of Northern Ireland",
     "publisher": "NorthernIrelandWorld",
     "date": "2026-11-17T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "Cowdray celebrates highly commended award at Wedding Industry Awards",
-    "publisher": "SussexWorld",
-    "date": "2026-12-01T13:47:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "The Viral “Stop the Wedding” Trend Is a Reminder That It’s Never Too Late to Walk Away",
-    "publisher": "Cosmopolitan",
-    "date": "2026-11-05T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11499,15 +11569,15 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "200 strangers pack shunned Chinese man’s wedding with roast pigs, private chefs",
-    "publisher": "South China Morning Post",
-    "date": "2026-11-05T08:00:00+00:00"
+    "headline": "The Nationwide Ground Stop Led to an Impromptu Airport Wedding: 'Even the FAA Couldn't Stop the Wedding'",
+    "publisher": "PYOK",
+    "date": "2026-11-20T08:00:00+00:00"
    },
    {
-    "query": "wedding Instagram trend",
-    "headline": "The Viral “Stop the Wedding” Trend Is a Reminder That It’s Never Too Late to Walk Away",
-    "publisher": "Cosmopolitan",
-    "date": "2026-11-05T08:00:00+00:00"
+    "query": "viral wedding TikTok",
+    "headline": "Woman Questions Whether Her Husband Should Leave Her Alone At 36 Weeks Pregnant With Twins For A Wedding In Viral Video",
+    "publisher": "Yahoo News Singapore",
+    "date": "2026-11-20T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11576,6 +11646,12 @@
     "date": "2026-11-29T13:05:18+00:00"
    },
    {
+    "query": "wedding Instagram trend",
+    "headline": "Designers dreaming up Taylor Swift-inspired wedding gowns",
+    "publisher": "Arizona Daily Star",
+    "date": "2026-11-18T08:00:00+00:00"
+   },
+   {
     "query": "Pinterest wedding trends",
     "headline": "23 Best Dress Brands To Know For Every Occasion in 2026",
     "publisher": "ELLE",
@@ -11595,8 +11671,20 @@
    },
    {
     "query": "luxury wedding venue opening",
-    "headline": "Dorset wedding venue named the best in South West for third year running",
-    "publisher": "Dorset Echo",
+    "headline": "Lake District venue crowned North West’s best wedding hotel",
+    "publisher": "Cumbria Crack",
+    "date": "2026-11-13T08:00:00+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
+    "headline": "The swankiest party pads to hire in the UK",
+    "publisher": "The Times",
+    "date": "2026-11-11T08:00:00+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
+    "headline": "Dorset wedding venue named the best in the south west for a third year running",
+    "publisher": "Bournemouth Echo",
     "date": "2026-12-04T05:00:00+00:00"
    },
    {
@@ -11634,90 +11722,6 @@
     "headline": "Hotel near Helensburgh ‘in administration’ as bookings cancelled",
     "publisher": "Helensburgh Advertiser",
     "date": "2026-12-01T10:28:59+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Michelin-Starred Winteringham Fields Up For Sale – But The £400,000 Price Tag Isn't What It Seems The future of one of North Lincolnshire's best-known fine dining destinations is in the spotlight after Winteringham Fields was advertised for sale, with an eye-catching headline price of £400,000. The celebrated luxury hotel and restaurant, located in the village of Winteringham, has attracted considerable attention after appearing on the property market, with the initial asking price leaving diners and hospitality industry observers questioning how such an established business could be available for the figure. However, the £400,000 headline price does not represent the full asking price for the business and freehold property. According to the full sales particulars, offers in the region of £895,000 are expected for the business and freehold, while a separate leasehold option for the premises is being offered for £200,000. The listing is being handled by Bolton-based commercial esta",
-    "publisher": "Facebook",
-    "date": "2026-11-29T10:00:46+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Onyxx Nature Resort debuts as wedding venue",
-    "publisher": "Travel Daily Media",
-    "date": "2026-12-02T06:21:27+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Geilsland Estate in Beith wins top honour at Wedding Industry Awards",
-    "publisher": "Ardrossan and Saltcoats Herald",
-    "date": "2026-11-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Vogue Retail: Bridal. 22 Wedding Must-Haves For All Brides-to-Be",
-    "publisher": "British Vogue",
-    "date": "2026-11-17T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
-    "publisher": "Vogue Adria",
-    "date": "2026-11-21T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "2027 wedding trends revealed: From noughties' nostalgia to the groom brooch",
-    "publisher": "Metro.co.uk",
-    "date": "2026-11-05T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "The best wedding guest suits for winter 2026, and how to wear them",
-    "publisher": "British GQ",
-    "date": "2026-11-06T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Jane Austen Dressing Will Be The Next Breakout Bridal Trend — Here's How To Wear It For 2027",
-    "publisher": "ELLE",
-    "date": "2026-12-04T12:43:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Wedding Event Trends That Are Making Celebrations More Meaningful",
-    "publisher": "Yonkers Times",
-    "date": "2026-12-01T22:28:04+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "52 Sparkling, Feathered, and Embellished Wedding After-Party Dresses",
-    "publisher": "Vogue",
-    "date": "2026-11-24T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
-    "publisher": "Brides",
-    "date": "2026-11-13T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "India Wedding Services Market Size, Industry Analysis 2034",
-    "publisher": "IMARC Group",
-    "date": "2026-11-12T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Wedding services order bookings cross INR 250 crore as The Wedding Company expands into Kerala",
-    "publisher": "ET TravelWorld",
-    "date": "2026-12-04T05:32:19+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Indian Wedding Food Trends 2026: How The Shaadi Buffet Is Finding Its Own Identity",
-    "publisher": "Slurrp",
-    "date": "2026-12-04T13:21:42+00:00"
    }
   ],
   "pages": {
