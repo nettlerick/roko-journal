@@ -54,7 +54,68 @@
  "series": "Journal",
  "date": "2026-12-06T02:05",
  "updated": "2026-12-06T02:05",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: dronepicr, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_lavender_fields_in_Provence,_France_(51695213163).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/summer-wedding-ideas/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Lavender fields in Provence",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@227a6ac60f917f9d37c853331baec5201bbd7b51/media/summer-wedding-ideas/cover.webp"
+  },
+  {
+   "credit": "Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Campos_de_Cari%C3%B1ena,_Espa%C3%B1a,_2015-01-08,_DD_32.JPG",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/summer-wedding-ideas/1.webp",
+   "width": 1600,
+   "height": 793,
+   "alt": "Vineyard rows in the countryside",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@227a6ac60f917f9d37c853331baec5201bbd7b51/media/summer-wedding-ideas/1.webp"
+  },
+  {
+   "credit": "Photo: Giles Laurent, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:1000_Three_domes_of_Oia_in_Santorini_Photo_by_Giles_Laurent.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/summer-wedding-ideas/2.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Coastal and lakeside town in southern Europe",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@227a6ac60f917f9d37c853331baec5201bbd7b51/media/summer-wedding-ideas/2.webp"
+  },
+  {
+   "credit": "Photo: Ermell, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Frutillar_Skulptur_Piano-20110508-RM-111435.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/summer-wedding-ideas/3.webp",
+   "width": 1600,
+   "height": 1200,
+   "alt": "Musical instrument ready for a performance",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@227a6ac60f917f9d37c853331baec5201bbd7b51/media/summer-wedding-ideas/3.webp"
+  },
+  {
+   "credit": "Photo: Kor!An (Андрей Корзун), CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Bouquet_of_peonies_02.JPG",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/summer-wedding-ideas/4.webp",
+   "width": 1600,
+   "height": 1874,
+   "alt": "Roses and peonies for wedding flowers",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@227a6ac60f917f9d37c853331baec5201bbd7b51/media/summer-wedding-ideas/4.webp"
+  }
+ ],
  "categories": [
   "wedding-flowers-and-decor",
   "wedding-gardens-and-outdoor-venues"
