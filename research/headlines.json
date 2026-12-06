@@ -1,77 +1,5 @@
 [
  {
-  "query": "wedding trends",
-  "headline": "The best wedding guest suits for winter 2026, and how to wear them",
-  "publisher": "British GQ",
-  "date": "2026-11-06T08:00:00+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "Jane Austen Dressing Will Be The Next Breakout Bridal Trend — Here's How To Wear It For 2027",
-  "publisher": "ELLE",
-  "date": "2026-12-04T12:43:00+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
-  "publisher": "Thursd",
-  "date": "2026-11-18T08:00:00+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
-  "publisher": "Vogue Adria",
-  "date": "2026-11-21T08:00:00+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "The Direct-from-Runway Winter Wedding Guest Dresses You Can Shop Now",
-  "publisher": "Vogue",
-  "date": "2026-11-21T08:00:00+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "Cat-Eye Necklines, Sculpted Hips, & More Of 2027's Hottest Wedding Dress Trends",
-  "publisher": "Bustle",
-  "date": "2026-11-27T08:00:00+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "Bickleigh wedding barn makes it three years of awards recognition in a row",
-  "publisher": "Midweek Herald",
-  "date": "2026-11-21T08:00:00+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
-  "publisher": "The Irish News",
-  "date": "2026-12-05T06:00:01+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "The biggest floral trends for 2027: Flowers as art",
-  "publisher": "FloralDaily",
-  "date": "2026-12-03T13:41:26+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "Lab-Grown Diamonds, Antique Stones & Sculpted Gold: The Top Engagement Ring Trends For 2027",
-  "publisher": "Country and Town House",
-  "date": "2026-11-27T16:38:19+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "8 wedding trends that prove couples have completely lost the plot",
-  "publisher": "Yahoo",
-  "date": "2026-12-03T20:52:30+00:00"
- },
- {
-  "query": "wedding trends",
-  "headline": "This Who What Wear Editor Bride Wore Semi-Custom Kyha to Marry Her High School Sweetheart in a Fortified Spanish Castle",
-  "publisher": "Who What Wear",
-  "date": "2026-11-20T08:00:00+00:00"
- },
- {
   "query": "wedding industry",
   "headline": "National Wedding Industry Awards 2026: a night at the Culloden for NI’s wedding trade",
   "publisher": "LoveBelfast",
@@ -85,15 +13,21 @@
  },
  {
   "query": "wedding industry",
+  "headline": "Birmingham bride says disabled people lack representation in weddings",
+  "publisher": "BBC",
+  "date": "2026-11-29T01:43:13+00:00"
+ },
+ {
+  "query": "wedding industry",
   "headline": "Wedding industry representatives raise funds for children's hospital at annual gala",
   "publisher": "Euronews.com",
   "date": "2026-11-15T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
-  "headline": "Birmingham bride says disabled people lack representation in weddings",
-  "publisher": "BBC",
-  "date": "2026-11-29T01:43:13+00:00"
+  "headline": "Colwick wedding ice cream business wins East Midlands industry award",
+  "publisher": "West Bridgford Wire",
+  "date": "2026-12-02T16:19:09+00:00"
  },
  {
   "query": "wedding industry",
@@ -103,9 +37,9 @@
  },
  {
   "query": "wedding industry",
-  "headline": "Colwick wedding ice cream business wins East Midlands industry award",
-  "publisher": "West Bridgford Wire",
-  "date": "2026-12-02T16:19:09+00:00"
+  "headline": "South Cheshire Dog Lady wins wedding industry honour",
+  "publisher": "Nantwich News",
+  "date": "2026-11-30T19:34:50+00:00"
  },
  {
   "query": "wedding industry",
@@ -121,9 +55,9 @@
  },
  {
   "query": "wedding industry",
-  "headline": "South Cheshire Dog Lady wins wedding industry honour",
-  "publisher": "Nantwich News",
-  "date": "2026-11-30T19:34:50+00:00"
+  "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
+  "publisher": "Gedling Eye",
+  "date": "2026-12-03T08:01:05+00:00"
  },
  {
   "query": "wedding industry",
@@ -133,15 +67,15 @@
  },
  {
   "query": "wedding industry",
-  "headline": "Stourbridge celebrant wins regional newcomer award and reaches national final",
-  "publisher": "Stourbridge News",
-  "date": "2026-11-29T06:03:00+00:00"
+  "headline": "Celebrant wins regional Wedding Industry Award for third year running",
+  "publisher": "Reading Chronicle",
+  "date": "2026-11-20T08:00:00+00:00"
  },
  {
-  "query": "wedding industry",
-  "headline": "Norfolk DJ business honoured at awards after nomination from clients",
-  "publisher": "EDP24",
-  "date": "2026-11-20T08:00:00+00:00"
+  "query": "viral wedding TikTok",
+  "headline": "Ashe's 'Stop the Wedding!' is TikTok's favorite breakup anthem. It was inspired by her own divorce.",
+  "publisher": "AOL.co.uk",
+  "date": "2026-11-09T08:00:00+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -151,15 +85,15 @@
  },
  {
   "query": "viral wedding TikTok",
-  "headline": "‘Stop the Wedding!’ Lyrics & Meaning: Ashe Reveals the Real-Life Story Behind Her Viral Hit",
-  "publisher": "IMDb",
-  "date": "2026-11-05T19:27:57+00:00"
- },
- {
-  "query": "viral wedding TikTok",
   "headline": "Bride disgusted after finding groom's mum breastfeeding him before wedding",
   "publisher": "Indy100",
   "date": "2026-11-22T08:00:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "‘Stop the Wedding!’ Lyrics & Meaning: Ashe Reveals the Real-Life Story Behind Her Viral Hit",
+  "publisher": "IMDb",
+  "date": "2026-11-13T19:17:18+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -210,16 +144,10 @@
   "date": "2026-11-29T08:00:00+00:00"
  },
  {
-  "query": "viral wedding TikTok",
-  "headline": "Popular Christian TikToker shows off new car months after viral relationship brouhaha",
-  "publisher": "Pulse Nigeria",
-  "date": "2026-11-09T08:00:00+00:00"
- },
- {
   "query": "wedding Instagram trend",
-  "headline": "Jane Austen Dressing Will Be The Next Breakout Bridal Trend — Here's How To Wear It For 2027",
-  "publisher": "ELLE",
-  "date": "2026-12-04T12:43:00+00:00"
+  "headline": "The 2027 Wedding Trends That Are In—and Out—for the Year Ahead",
+  "publisher": "Vogue",
+  "date": "2026-12-05T16:05:53+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -244,12 +172,6 @@
   "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
   "publisher": "Who What Wear",
   "date": "2026-12-03T07:12:30+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "12 Of The Messiest Celebrity Wedding Guest Scandals",
-  "publisher": "BuzzFeed",
-  "date": "2026-12-02T08:56:39+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -288,6 +210,12 @@
   "date": "2026-11-22T08:00:00+00:00"
  },
  {
+  "query": "wedding Instagram trend",
+  "headline": "Meet Miley Cyrus’ husband Maxx Morando – the couple just got married",
+  "publisher": "South China Morning Post",
+  "date": "2026-11-23T08:00:00+00:00"
+ },
+ {
   "query": "Pinterest wedding trends",
   "headline": "How To Make Money From Pinterest in 2027",
   "publisher": "Shopify",
@@ -313,15 +241,15 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Wetherby wedding venue celebrates milestone 10th award at Yorkshire Wedding Awards 2026",
-  "publisher": "Harrogate Advertiser",
-  "date": "2026-12-03T11:29:00+00:00"
- },
- {
-  "query": "luxury wedding venue opening",
   "headline": "16 of the most beautiful barn wedding venues in the UK",
   "publisher": "SquareMeal",
   "date": "2026-11-26T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Wetherby wedding venue celebrates milestone 10th award at Yorkshire Wedding Awards 2026",
+  "publisher": "Harrogate Advertiser",
+  "date": "2026-12-03T11:29:00+00:00"
  },
  {
   "query": "luxury wedding venue opening",
@@ -337,13 +265,7 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Onyxx Nature Resort debuts as wedding venue",
-  "publisher": "Travel Daily Media",
-  "date": "2026-12-02T06:21:27+00:00"
- },
- {
-  "query": "luxury wedding venue opening",
-  "headline": "Michelin-Starred Winteringham Fields Up For Sale – But The £400,000 Price Tag Isn't What It Seems The future of one of North Lincolnshire's best-known fine dining destinations is in the spotlight after Winteringham Fields was advertised for sale, with an eye-catching headline price of £400,000. The celebrated luxury hotel and restaurant, located in the village of Winteringham, has attracted considerable attention after appearing on the property market, with the initial asking price leaving diners and hospitality industry observers questioning how such an established business could be available for the figure. However, the £400,000 headline price does not represent the full asking price for the business and freehold property. According to the full sales particulars, offers in the region of £895,000 are expected for the business and freehold, while a separate leasehold option for the premises is being offered for £200,000. The listing is being handled by Bolton-based commercial esta",
+  "headline": "Michelin-Starred Winteringham Fields Up For Sale – But The £400,000 Price Tag Isn't What It Seems The future of one of North Lincolnshire's best-known fine dining destinations is in the spotlight after Winteringham Fields was advertised for sale, with an eye-c",
   "publisher": "Facebook",
   "date": "2026-11-29T10:00:46+00:00"
  },
@@ -352,6 +274,12 @@
   "headline": "Geilsland Estate in Beith wins top honour at Wedding Industry Awards",
   "publisher": "Ardrossan and Saltcoats Herald",
   "date": "2026-11-07T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Onyxx Nature Resort debuts as wedding venue",
+  "publisher": "Travel Daily Media",
+  "date": "2026-12-02T06:21:27+00:00"
  },
  {
   "query": "luxury wedding venue opening",
@@ -373,33 +301,21 @@
  },
  {
   "query": "destination wedding trend",
+  "headline": "The 2027 Wedding Trends That Are In—and Out—for the Year Ahead",
+  "publisher": "Vogue",
+  "date": "2026-12-05T16:05:53+00:00"
+ },
+ {
+  "query": "destination wedding trend",
   "headline": "The best wedding guest suits for winter 2026, and how to wear them",
   "publisher": "British GQ",
   "date": "2026-11-06T08:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
-  "headline": "Jane Austen Dressing Will Be The Next Breakout Bridal Trend — Here's How To Wear It For 2027",
-  "publisher": "ELLE",
-  "date": "2026-12-04T12:43:00+00:00"
- },
- {
-  "query": "destination wedding trend",
   "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
   "publisher": "Brides",
   "date": "2026-11-13T08:00:00+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "Wedding Event Trends That Are Making Celebrations More Meaningful",
-  "publisher": "Yonkers Times",
-  "date": "2026-12-01T22:28:04+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "52 Sparkling, Feathered, and Embellished Wedding After-Party Dresses",
-  "publisher": "Vogue",
-  "date": "2026-11-24T08:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
@@ -427,15 +343,27 @@
  },
  {
   "query": "destination wedding trend",
+  "headline": "Destination weddings to boost Guj’s economy by Rs 40,000 crore",
+  "publisher": "Ahmedabad Mirror",
+  "date": "2026-11-28T08:00:00+00:00"
+ },
+ {
+  "query": "destination wedding trend",
+  "headline": "Fall Weddings Are More Popular Than Ever. Here's How to Dress for One (The Right Way)",
+  "publisher": "Men's Health",
+  "date": "2026-11-11T08:00:00+00:00"
+ },
+ {
+  "query": "destination wedding trend",
   "headline": "Six key bridal trends for 2027",
   "publisher": "echo live",
   "date": "2026-11-12T08:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
-  "headline": "8 wedding trends that prove couples have completely lost the plot",
-  "publisher": "Yahoo",
-  "date": "2026-12-03T20:52:30+00:00"
+  "headline": "PM Shah urges people to hold weddings in their hometowns after returning from Barpak",
+  "publisher": "myRepublica",
+  "date": "2026-12-04T06:22:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -454,6 +382,12 @@
   "headline": "8 of the best wedding venues in Sheffield",
   "publisher": "SquareMeal",
   "date": "2026-11-30T08:00:00+00:00"
+ },
+ {
+  "query": "wedding venue hotel opening",
+  "headline": "Kilworth House Hotel & Theatre sold to new owners after 27 years",
+  "publisher": "The Caterer",
+  "date": "2026-11-25T17:26:18+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -487,21 +421,15 @@
  },
  {
   "query": "wedding venue hotel opening",
-  "headline": "Wildhive Eshott Hall Opens in Northumberland as Collection Expands",
-  "publisher": "Hospitality & Catering News",
-  "date": "2026-12-01T12:14:09+00:00"
- },
- {
-  "query": "wedding venue hotel opening",
-  "headline": "Owner 'reviewing' Hull Royal Hotel after asylum contract ends",
-  "publisher": "BBC",
-  "date": "2026-11-17T08:00:00+00:00"
- },
- {
-  "query": "wedding venue hotel opening",
   "headline": "North Somerset hotel wins gold and silver at regional tourism awards",
   "publisher": "Weston Mercury",
   "date": "2026-12-03T16:00:00+00:00"
+ },
+ {
+  "query": "wedding venue hotel opening",
+  "headline": "Dusit Hotels and Resorts opens two distinctive hotels in Yangon, Myanmar",
+  "publisher": "Breaking Travel News",
+  "date": "2026-11-11T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -559,12 +487,6 @@
  },
  {
   "query": "events industry UK",
-  "headline": "Economic Crime Congress 2027",
-  "publisher": "UK Finance",
-  "date": "2026-12-02T20:53:03+00:00"
- },
- {
-  "query": "events industry UK",
   "headline": "Fast-growing UK location technology company Crowd Connected appoints former MapsPeople CMO to accelerate global events business",
   "publisher": "Event Industry News",
   "date": "2026-11-17T08:00:00+00:00"
@@ -582,10 +504,10 @@
   "date": "2026-11-17T08:00:00+00:00"
  },
  {
-  "query": "wedding survey UK",
-  "headline": "Millions of wives in South Asia unprotected from marital rape - study",
-  "publisher": "BBC",
-  "date": "2026-11-27T08:13:43+00:00"
+  "query": "events industry UK",
+  "headline": "Business Leader Summit 2027 | Details & FAQs",
+  "publisher": "Business Leader",
+  "date": "2026-11-09T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -607,12 +529,6 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "North Wales castle tops survey - and it's not in Caernarfon or Conwy",
-  "publisher": "North Wales Live",
-  "date": "2026-11-21T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
   "headline": "Is Cousin Marriage Legal? Every US State and the UK Bill",
   "publisher": "Legal Desire",
   "date": "2026-11-12T08:00:00+00:00"
@@ -631,15 +547,15 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "Taylor Swift Hits Out at Sexist Demands for Travis Kelce Wedding Photos in Candid Julia Roberts THR Interview",
-  "publisher": "inkl",
-  "date": "2026-12-03T10:54:06+00:00"
- },
- {
-  "query": "wedding survey UK",
   "headline": "Damon Names Zendaya-Holland Wedding Wedding of the Year",
   "publisher": "Wisevoter",
   "date": "2026-12-02T08:00:00+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "Monitoring of Business Centres, Including Wedding Halls, to Be Tightened",
+  "publisher": "UrduPoint",
+  "date": "2026-12-02T10:42:16+00:00"
  },
  {
   "query": "wedding costs",
@@ -673,12 +589,6 @@
  },
  {
   "query": "wedding costs",
-  "headline": "New details emerge on Russian oligarch who paid for Donald Trump Jr.’s wedding party",
-  "publisher": "MS NOW",
-  "date": "2026-12-01T14:39:46+00:00"
- },
- {
-  "query": "wedding costs",
   "headline": "Breaking free from the Rabbinate: Inside Israel's alternative wedding boom",
   "publisher": "Haaretz",
   "date": "2026-12-05T13:45:00+00:00"
@@ -691,15 +601,21 @@
  },
  {
   "query": "wedding costs",
+  "headline": "Band, baaja, bill: How someone else's big fat wedding is giving your wallet main-character trauma",
+  "publisher": "The Times of India",
+  "date": "2026-12-05T10:48:00+00:00"
+ },
+ {
+  "query": "wedding costs",
   "headline": "The Hidden Economics Of Destination Weddings: Is Abroad Really Cheaper?",
   "publisher": "NDTV",
   "date": "2026-11-28T07:03:52+00:00"
  },
  {
   "query": "wedding costs",
-  "headline": "Band, baaja, bill: How someone else's big fat wedding is giving your wallet main-character trauma",
-  "publisher": "The Times of India",
-  "date": "2026-12-05T10:48:00+00:00"
+  "headline": "Indian Couples Borrow An Average Of Rs 15.5 Lakh To Finance Their Weddings",
+  "publisher": "Everything Experiential",
+  "date": "2026-11-16T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
