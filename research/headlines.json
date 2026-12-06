@@ -85,12 +85,6 @@
  },
  {
   "query": "wedding industry",
-  "headline": "Drenagh Estate wins two awards at National Wedding Industry Awards 2026",
-  "publisher": "www.limavadynow.co.uk",
-  "date": "2026-12-03T14:28:00+00:00"
- },
- {
-  "query": "wedding industry",
   "headline": "Wedding industry representatives raise funds for children's hospital at annual gala",
   "publisher": "Euronews.com",
   "date": "2026-11-15T08:00:00+00:00"
@@ -103,27 +97,15 @@
  },
  {
   "query": "wedding industry",
-  "headline": "Colwyn Bay celebrant named regional winner at Wedding Industry Awards",
-  "publisher": "North Wales Pioneer",
-  "date": "2026-12-03T11:20:00+00:00"
+  "headline": "Drenagh Estate wins two awards at National Wedding Industry Awards 2026",
+  "publisher": "www.limavadynow.co.uk",
+  "date": "2026-12-03T14:28:00+00:00"
  },
  {
   "query": "wedding industry",
   "headline": "Colwick wedding ice cream business wins East Midlands industry award",
   "publisher": "West Bridgford Wire",
   "date": "2026-12-02T16:19:09+00:00"
- },
- {
-  "query": "wedding industry",
-  "headline": "Aisle say! Milton Keynes celebrant wins wedding industry award",
-  "publisher": "MKFM",
-  "date": "2026-11-23T08:00:00+00:00"
- },
- {
-  "query": "wedding industry",
-  "headline": "South Cheshire Dog Lady wins wedding industry honour",
-  "publisher": "Nantwich News",
-  "date": "2026-11-30T19:34:50+00:00"
  },
  {
   "query": "wedding industry",
@@ -139,9 +121,27 @@
  },
  {
   "query": "wedding industry",
+  "headline": "South Cheshire Dog Lady wins wedding industry honour",
+  "publisher": "Nantwich News",
+  "date": "2026-11-30T19:34:50+00:00"
+ },
+ {
+  "query": "wedding industry",
   "headline": "Cowdray celebrates highly commended award at Wedding Industry Awards",
   "publisher": "SussexWorld",
   "date": "2026-12-01T13:47:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Norfolk DJ business honoured at awards after nomination from clients",
+  "publisher": "EDP24",
+  "date": "2026-11-20T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
+  "publisher": "Gedling Eye",
+  "date": "2026-12-03T08:01:05+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -283,21 +283,21 @@
  },
  {
   "query": "wedding Instagram trend",
-  "headline": "Meet Miley Cyrus’ husband Maxx Morando – the couple just got married",
-  "publisher": "South China Morning Post",
-  "date": "2026-11-23T08:00:00+00:00"
- },
- {
-  "query": "Pinterest wedding trends",
-  "headline": "I Dressed Like My Pinterest Board for a Week",
-  "publisher": "Who What Wear",
-  "date": "2026-12-06T09:00:00+00:00"
+  "headline": "52 Christmas Nails You’ll Want to Wear All Holiday Season Long",
+  "publisher": "Glamour",
+  "date": "2026-12-05T16:00:04+00:00"
  },
  {
   "query": "Pinterest wedding trends",
   "headline": "How To Make Money From Pinterest in 2027",
   "publisher": "Shopify",
   "date": "2026-11-24T08:00:00+00:00"
+ },
+ {
+  "query": "Pinterest wedding trends",
+  "headline": "I Dressed Like My Pinterest Board for a Week",
+  "publisher": "Who What Wear",
+  "date": "2026-12-06T09:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -319,6 +319,12 @@
  },
  {
   "query": "luxury wedding venue opening",
+  "headline": "Historic wedding venue set for luxury apartment redevelopment",
+  "publisher": "Exeter Today",
+  "date": "2026-11-27T17:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
   "headline": "Killyhevlin reveals major Loughview wedding venue development",
   "publisher": "The Impartial Reporter",
   "date": "2026-11-08T08:00:00+00:00"
@@ -331,21 +337,9 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Historic wedding venue set for luxury apartment redevelopment",
-  "publisher": "Exeter Today",
-  "date": "2026-11-27T17:00:00+00:00"
- },
- {
-  "query": "luxury wedding venue opening",
   "headline": "Wetherby wedding venue celebrates milestone 10th award at Yorkshire Wedding Awards 2026",
   "publisher": "Harrogate Advertiser",
   "date": "2026-12-03T11:29:00+00:00"
- },
- {
-  "query": "luxury wedding venue opening",
-  "headline": "Geilsland Estate in Beith wins top honour at Wedding Industry Awards",
-  "publisher": "Ardrossan and Saltcoats Herald",
-  "date": "2026-11-07T08:00:00+00:00"
  },
  {
   "query": "luxury wedding venue opening",
@@ -361,6 +355,12 @@
  },
  {
   "query": "luxury wedding venue opening",
+  "headline": "Geilsland Estate in Beith wins top honour at Wedding Industry Awards",
+  "publisher": "Ardrossan and Saltcoats Herald",
+  "date": "2026-11-07T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
   "headline": "Onyxx Nature Resort debuts as wedding venue",
   "publisher": "Travel Daily Media",
   "date": "2026-12-02T06:21:27+00:00"
@@ -373,9 +373,9 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Best country houses for sale this week",
-  "publisher": "Country Life",
-  "date": "2026-11-24T08:00:00+00:00"
+  "headline": "The Oregonian wants to know Oregon's best wedding venues — nominations are open until Nov. 16, 2026 (100 chars)",
+  "publisher": "OregonLive.com",
+  "date": "2026-11-12T08:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
@@ -409,15 +409,15 @@
  },
  {
   "query": "destination wedding trend",
-  "headline": "BW TRAVEL unveils latest issue - special edition on weddings & romance",
-  "publisher": "Exchange4Media",
-  "date": "2026-11-16T08:00:00+00:00"
+  "headline": "Indian Wedding Food Trends 2026: How The Shaadi Buffet Is Finding Its Own Identity",
+  "publisher": "Slurrp",
+  "date": "2026-12-04T13:21:42+00:00"
  },
  {
   "query": "destination wedding trend",
-  "headline": "Destination weddings to boost Guj’s economy by Rs 40,000 crore",
-  "publisher": "Ahmedabad Mirror",
-  "date": "2026-11-28T08:00:00+00:00"
+  "headline": "BW TRAVEL unveils latest issue - special edition on weddings & romance",
+  "publisher": "Exchange4Media",
+  "date": "2026-11-16T08:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
@@ -427,9 +427,9 @@
  },
  {
   "query": "destination wedding trend",
-  "headline": "Indian Wedding Food Trends 2026: How The Shaadi Buffet Is Finding Its Own Identity",
-  "publisher": "Slurrp",
-  "date": "2026-12-04T13:21:42+00:00"
+  "headline": "5 things to know before booking a destination wedding",
+  "publisher": "FOX 5 Atlanta",
+  "date": "2026-12-02T15:02:36+00:00"
  },
  {
   "query": "destination wedding trend",
@@ -439,21 +439,15 @@
  },
  {
   "query": "destination wedding trend",
-  "headline": "PM Shah urges people to hold weddings in their hometowns after returning from Barpak",
-  "publisher": "myRepublica",
-  "date": "2026-12-04T06:22:00+00:00"
- },
- {
-  "query": "destination wedding trend",
   "headline": "8 wedding trends that prove couples have completely lost the plot",
   "publisher": "Yahoo",
   "date": "2026-12-03T20:52:30+00:00"
  },
  {
-  "query": "wedding venue hotel opening",
-  "headline": "GOWER: King Arthur Hotel named best wedding venue in Wales",
-  "publisher": "Swansea Bay News",
-  "date": "2026-11-14T08:00:00+00:00"
+  "query": "destination wedding trend",
+  "headline": "PM Shah urges people to hold weddings in their hometowns after returning from Barpak",
+  "publisher": "myRepublica",
+  "date": "2026-12-04T06:22:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -463,15 +457,21 @@
  },
  {
   "query": "wedding venue hotel opening",
-  "headline": "Best luxury wedding venues in London: 22 places for a high-end celebration",
-  "publisher": "SquareMeal",
-  "date": "2026-11-18T08:00:00+00:00"
+  "headline": "GOWER: King Arthur Hotel named best wedding venue in Wales",
+  "publisher": "Swansea Bay News",
+  "date": "2026-11-14T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
   "headline": "Kilworth House Hotel & Theatre sold to new owners after 27 years",
   "publisher": "The Caterer",
   "date": "2026-11-25T17:26:18+00:00"
+ },
+ {
+  "query": "wedding venue hotel opening",
+  "headline": "Best luxury wedding venues in London: 22 places for a high-end celebration",
+  "publisher": "SquareMeal",
+  "date": "2026-11-18T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -505,6 +505,12 @@
  },
  {
   "query": "wedding venue hotel opening",
+  "headline": "The 43 best hotels in London for 2026, tried and tested by our editors",
+  "publisher": "House & Garden",
+  "date": "2026-11-17T08:00:00+00:00"
+ },
+ {
+  "query": "wedding venue hotel opening",
   "headline": "Dusit Hotels and Resorts opens two distinctive hotels in Yangon, Myanmar",
   "publisher": "Breaking Travel News",
   "date": "2026-11-11T08:00:00+00:00"
@@ -514,12 +520,6 @@
   "headline": "8 of the best wedding venues in Sheffield",
   "publisher": "SquareMeal",
   "date": "2026-11-30T08:00:00+00:00"
- },
- {
-  "query": "wedding venue hotel opening",
-  "headline": "Travel & Tourism News Middle East",
-  "publisher": "Travel & Tourism News Middle East",
-  "date": "2026-11-30T21:01:03+00:00"
  },
  {
   "query": "events industry UK",
@@ -601,15 +601,15 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "Waitrose teases 2026 Christmas ad with return of Keira Knightley",
-  "publisher": "Campaign UK",
-  "date": "2026-11-06T10:18:11+00:00"
- },
- {
-  "query": "wedding survey UK",
   "headline": "Is Cousin Marriage Legal? Every US State and the UK Bill",
   "publisher": "Legal Desire",
   "date": "2026-11-12T08:00:00+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "Thousands of international students make asylum claims whilst on study visas in the UK",
+  "publisher": "The Times of India",
+  "date": "2026-12-03T18:44:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -655,12 +655,6 @@
  },
  {
   "query": "wedding costs",
-  "headline": "Planning a wedding? Hidden costs that can derail your budget and drain your savings",
-  "publisher": "The Economic Times",
-  "date": "2026-11-09T08:00:00+00:00"
- },
- {
-  "query": "wedding costs",
   "headline": "Joey Graziadei Admits He’s Been Shocked by Sky-High Wedding Costs as Someone Who Is ‘Dangerously Frugal’",
   "publisher": "People.com",
   "date": "2026-11-12T08:00:00+00:00"
@@ -673,15 +667,9 @@
  },
  {
   "query": "wedding costs",
-  "headline": "Breaking free from the Rabbinate: Inside Israel's alternative wedding boom",
+  "headline": "Chuppah In, Rabbinate Out: The Israelis Reinventing Jewish Weddings",
   "publisher": "Haaretz",
   "date": "2026-12-05T13:45:00+00:00"
- },
- {
-  "query": "wedding costs",
-  "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
-  "publisher": "Brides",
-  "date": "2026-11-13T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
@@ -691,14 +679,26 @@
  },
  {
   "query": "wedding costs",
-  "headline": "The Hidden Economics Of Destination Weddings: Is Abroad Really Cheaper?",
-  "publisher": "NDTV",
-  "date": "2026-11-28T07:03:52+00:00"
+  "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
+  "publisher": "Brides",
+  "date": "2026-11-13T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
   "headline": "Band, baaja, bill: How someone else's big fat wedding is giving your wallet main-character trauma",
   "publisher": "The Times of India",
   "date": "2026-12-05T10:48:00+00:00"
+ },
+ {
+  "query": "wedding costs",
+  "headline": "The Hidden Economics Of Destination Weddings: Is Abroad Really Cheaper?",
+  "publisher": "NDTV",
+  "date": "2026-11-28T07:03:52+00:00"
+ },
+ {
+  "query": "wedding costs",
+  "headline": "Indian Couples Borrow An Average Of Rs 15.5 Lakh To Finance Their Weddings",
+  "publisher": "Everything Experiential",
+  "date": "2026-11-16T08:00:00+00:00"
  }
 ]
