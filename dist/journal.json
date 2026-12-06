@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:14:49+00:00",
+ "generated": "2026-12-06T14:21:24+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -6842,7 +6842,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-06T10:14+00:00",
+  "generated": "2026-12-06T14:21+00:00",
   "rising_searches": {
    "date": "2026-11-30",
    "compared_with": "2026-11-23",
@@ -10849,7 +10849,25 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.nytimes.com/2026/12/06/style/destination-wedding-tips.html",
+    "title": "How to Host a Destination Wedding That Everyone Will Enjoy",
+    "summary": "Give guests the opportunity to enjoy the destination you’ve chosen, Patel said. “For many, it’s the first time in that country, and you don’t want to lose sight of that,” he said. Lennard and Tanghal ...",
+    "date": "2026-12-06T02:00:00+00:00",
+    "publisher": "The New York Times",
+    "kind": "news",
+    "query": "Italy wedding destination"
+   },
+   {
     "url": "https://www.msn.com/en-in/money/general/wedding-insurance-indusind-launches-policy-covering-5-wedding-risks-check-benefits/ar-AA2iXFVj",
+    "title": "Wedding insurance: IndusInd launches policy covering 5 wedding risks, check benefits",
+    "summary": "Wedding Insurance: Indian weddings often involve substantial financial commitments, with families spending lakhs of rupees on venues, catering, decorations, photography, clothing and guest ...",
+    "date": "2026-12-06T00:31:05+00:00",
+    "publisher": "Newspoint on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-in/lifestyle/other/wedding-insurance-indusind-launches-policy-covering-5-wedding-risks-check-benefits/ar-AA2iXFVj",
     "title": "Wedding insurance: IndusInd launches policy covering 5 wedding risks, check benefits",
     "summary": "Wedding Insurance: Indian weddings often involve substantial financial commitments, with families spending lakhs of rupees on venues, catering, decorations, photography, clothing and guest ...",
     "date": "2026-12-06T00:31:05+00:00",
@@ -11351,22 +11369,6 @@
     "publisher": "Wales 247",
     "kind": "news",
     "query": "hospitality weddings"
-   },
-   {
-    "url": "https://www.townandcountrymag.com/society/tradition/a74579835/princess-catharina-amalia-netherlands-welcomes-crown-prince-hussein-princess-rajwa-jordan-2026/",
-    "title": "Princess Catharina-Amalia of the Netherlands Welcomes Crown Prince Hussein and Princess Rajwa of Jordan in Rare Solo Engagement",
-    "summary": "The occasion marked a major milestone in the future monarch’s royal career.",
-    "date": "2026-12-02T15:42:57+00:00",
-    "publisher": "Town & Country",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://skift.com/2026/12/02/inside-the-guest-experience-strategy-behind-msc-world-asia/",
-    "title": "Inside the Guest Experience Strategy Behind MSC World Asia",
-    "summary": "The test of a cruise ship’s design is how well it lets guests spend the same vacation differently. Flexible dining, adaptable venues, and shared spaces for different age groups give families more control over their day without making it harder to spend time together.",
-    "date": "2026-12-02T15:15:43+00:00",
-    "publisher": "Skift",
-    "kind": "travel"
    }
   ],
   "headlines": [
@@ -11456,12 +11458,6 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Drenagh Estate wins two awards at National Wedding Industry Awards 2026",
-    "publisher": "www.limavadynow.co.uk",
-    "date": "2026-12-03T14:28:00+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Wedding industry representatives raise funds for children's hospital at annual gala",
     "publisher": "Euronews.com",
     "date": "2026-11-15T08:00:00+00:00"
@@ -11474,27 +11470,15 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Colwyn Bay celebrant named regional winner at Wedding Industry Awards",
-    "publisher": "North Wales Pioneer",
-    "date": "2026-12-03T11:20:00+00:00"
+    "headline": "Drenagh Estate wins two awards at National Wedding Industry Awards 2026",
+    "publisher": "www.limavadynow.co.uk",
+    "date": "2026-12-03T14:28:00+00:00"
    },
    {
     "query": "wedding industry",
     "headline": "Colwick wedding ice cream business wins East Midlands industry award",
     "publisher": "West Bridgford Wire",
     "date": "2026-12-02T16:19:09+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "Aisle say! Milton Keynes celebrant wins wedding industry award",
-    "publisher": "MKFM",
-    "date": "2026-11-23T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "South Cheshire Dog Lady wins wedding industry honour",
-    "publisher": "Nantwich News",
-    "date": "2026-11-30T19:34:50+00:00"
    },
    {
     "query": "wedding industry",
@@ -11510,9 +11494,27 @@
    },
    {
     "query": "wedding industry",
+    "headline": "South Cheshire Dog Lady wins wedding industry honour",
+    "publisher": "Nantwich News",
+    "date": "2026-11-30T19:34:50+00:00"
+   },
+   {
+    "query": "wedding industry",
     "headline": "Cowdray celebrates highly commended award at Wedding Industry Awards",
     "publisher": "SussexWorld",
     "date": "2026-12-01T13:47:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Norfolk DJ business honoured at awards after nomination from clients",
+    "publisher": "EDP24",
+    "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
+    "publisher": "Gedling Eye",
+    "date": "2026-12-03T08:01:05+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11654,21 +11656,21 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Meet Miley Cyrus’ husband Maxx Morando – the couple just got married",
-    "publisher": "South China Morning Post",
-    "date": "2026-11-23T08:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
-    "headline": "I Dressed Like My Pinterest Board for a Week",
-    "publisher": "Who What Wear",
-    "date": "2026-12-06T09:00:00+00:00"
+    "headline": "52 Christmas Nails You’ll Want to Wear All Holiday Season Long",
+    "publisher": "Glamour",
+    "date": "2026-12-05T16:00:04+00:00"
    },
    {
     "query": "Pinterest wedding trends",
     "headline": "How To Make Money From Pinterest in 2027",
     "publisher": "Shopify",
     "date": "2026-11-24T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "I Dressed Like My Pinterest Board for a Week",
+    "publisher": "Who What Wear",
+    "date": "2026-12-06T09:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -11690,6 +11692,12 @@
    },
    {
     "query": "luxury wedding venue opening",
+    "headline": "Historic wedding venue set for luxury apartment redevelopment",
+    "publisher": "Exeter Today",
+    "date": "2026-11-27T17:00:00+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
     "headline": "Killyhevlin reveals major Loughview wedding venue development",
     "publisher": "The Impartial Reporter",
     "date": "2026-11-08T08:00:00+00:00"
@@ -11702,21 +11710,9 @@
    },
    {
     "query": "luxury wedding venue opening",
-    "headline": "Historic wedding venue set for luxury apartment redevelopment",
-    "publisher": "Exeter Today",
-    "date": "2026-11-27T17:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
     "headline": "Wetherby wedding venue celebrates milestone 10th award at Yorkshire Wedding Awards 2026",
     "publisher": "Harrogate Advertiser",
     "date": "2026-12-03T11:29:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Geilsland Estate in Beith wins top honour at Wedding Industry Awards",
-    "publisher": "Ardrossan and Saltcoats Herald",
-    "date": "2026-11-07T08:00:00+00:00"
    },
    {
     "query": "luxury wedding venue opening",
@@ -11729,6 +11725,12 @@
     "headline": "Michelin-Starred Winteringham Fields Up For Sale – But The £400,000 Price Tag Isn't What It Seems The future of one of North Lincolnshire's best-known fine dining destinations is in the spotlight after Winteringham Fields was advertised for sale, with an eye-catching headline price of £400,000. The celebrated luxury hotel and restaurant, located in the village of Winteringham, has attracted considerable attention after appearing on the property market, with the initial asking price leaving diners and hospitality industry observers questioning how such an established business could be available for the figure. However, the £400,000 headline price does not represent the full asking price for the business and freehold property. According to the full sales particulars, offers in the region of £895,000 are expected for the business and freehold, while a separate leasehold option for the premises is being offered for £200,000. The listing is being handled by Bolton-based commercial esta",
     "publisher": "Facebook",
     "date": "2026-11-29T10:00:46+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
+    "headline": "Geilsland Estate in Beith wins top honour at Wedding Industry Awards",
+    "publisher": "Ardrossan and Saltcoats Herald",
+    "date": "2026-11-07T08:00:00+00:00"
    }
   ],
   "pages": {
