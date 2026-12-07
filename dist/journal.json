@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:21:24+00:00",
+ "generated": "2026-12-07T02:10:29+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -6792,6 +6792,9 @@
   "summer-wedding-ideas": [
    "needs at least one source"
   ],
+  "wedding-lighting-ideas": [
+   "needs at least one source"
+  ],
   "wedding-tablescape-ideas": [
    "needs at least one source"
   ]
@@ -6842,10 +6845,10 @@
   }
  },
  "research": {
-  "generated": "2026-12-06T14:21+00:00",
+  "generated": "2026-12-07T02:07+00:00",
   "rising_searches": {
-   "date": "2026-11-30",
-   "compared_with": "2026-11-23",
+   "date": "2026-12-07",
+   "compared_with": "2026-11-30",
    "markets": {
     "gb": "United Kingdom",
     "us": "United States",
@@ -6859,577 +6862,87 @@
    "gb": [
     {
      "seed": "wedding ideas",
-     "search": "wedding ideas for a small wedding"
-    },
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for bride"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for 50 guests"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues fort collins"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 20 guests"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 200 guests"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue fort lauderdale"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "average rate for wedding photographer"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer fort wayne"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san francisco"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san jose"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner for elopement"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner salary"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner san francisco"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners san francisco"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners san jose"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for bridesmaids"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for hair"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers on a budget"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers san francisco"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering for 60 people cost"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering fort collins"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering oakland"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering san francisco"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band for couples"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas reddit"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas with engagement ring"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands san francisco"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort collins"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort lauderdale"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort myers"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj london"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj san francisco"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding djs in my area"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination for wedding"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for indian"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for rishikesh"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding ideas italy"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in fort wayne indiana"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 100 guests in uganda"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 70 guests"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget spreadsheet template"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget template excel free"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour palette meaning"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour schemes for fall"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table centerpieces ideas on a budget"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table for rent"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table ideas rustic"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake for 150 people"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake ideas for guests"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake san francisco"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake san jose"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes san francisco"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes san jose"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding cards with price"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding at church"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding for 40 people"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san francisco"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san jose"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas at home"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas teenage"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party band"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party games"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party ideas themes"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party for 50 people"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party fort lauderdale"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas dress"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas summer"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest outfits for women"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for men new style"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops san francisco"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops san jose"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dresses san francisco"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dresses san jose"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair and makeup san francisco"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas bridesmaid"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas for mother of the bride"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas short hair"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hairstyle indian"
-    }
-   ],
-   "us": [
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for a small wedding"
-    },
-    {
-     "seed": "wedding ideas",
      "search": "wedding ideas for couples over 60"
     },
     {
      "seed": "wedding venues",
-     "search": "wedding venues bay area"
+     "search": "wedding venues charlotte nc"
     },
     {
      "seed": "wedding venues",
-     "search": "wedding venues california"
+     "search": "wedding venues for sale maryland"
     },
     {
      "seed": "wedding venues",
-     "search": "wedding venues for 100 guests near me"
+     "search": "wedding venues for sale washington"
     },
     {
      "seed": "wedding venues",
-     "search": "wedding venues for 150 guests"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for 300 guests"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for cheap"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues forest"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues fort bragg"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues napa"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues northern california"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues oakland"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues sonoma county"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues walnut creek"
+     "search": "wedding venues washington"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue bay area"
+     "search": "wedding venue charlotte nc"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue for 200 guests"
+     "search": "wedding venue for sale charlotte nc"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue for 300 guests"
+     "search": "wedding venue for sale washington"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue for sale california"
+     "search": "wedding venue washington"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue forest"
+     "search": "wedding venues charlotte nc"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue fort lauderdale"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues bay area"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues california"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues napa"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues northern california"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues oakland"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues sonoma county"
+     "search": "wedding venues washington"
     },
     {
      "seed": "wedding photographer",
-     "search": "average rate for wedding photographer"
+     "search": "wedding photographer charlotte nc"
     },
     {
      "seed": "wedding photographer",
-     "search": "wedding photographer bay area"
+     "search": "wedding photographer kolkata"
     },
     {
      "seed": "wedding photographer",
-     "search": "wedding photographer for one hour"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer fort wayne"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san francisco"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san jose"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer tip"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographers san francisco"
+     "search": "wedding photographer washington"
     },
     {
      "seed": "wedding planner",
-     "search": "wedding planner assistant jobs"
+     "search": "wedding planner charlotte nc"
     },
     {
      "seed": "wedding planner",
-     "search": "wedding planner bay area"
+     "search": "wedding planner maryland"
     },
     {
      "seed": "wedding planner",
-     "search": "wedding planner for elopement"
+     "search": "wedding planners charlotte nc"
     },
     {
      "seed": "wedding planner",
-     "search": "wedding planner for indian wedding"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner for the day"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner san francisco"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners bay area"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners san francisco"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners san jose"
+     "search": "wedding planners maryland"
     },
     {
      "seed": "wedding flowers",
-     "search": "wedding flowers bouquet"
+     "search": "wedding flowers charlotte nc"
     },
     {
      "seed": "wedding flowers",
-     "search": "wedding flowers for bridesmaids"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers from costco"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers san francisco"
+     "search": "wedding flowers for church altar"
     },
     {
      "seed": "wedding catering",
-     "search": "wedding catering bay area"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering food"
+     "search": "wedding catering charlotte nc"
     },
     {
      "seed": "wedding catering",
@@ -7437,23 +6950,11 @@
     },
     {
      "seed": "wedding catering",
-     "search": "wedding catering menu"
+     "search": "wedding catering melbourne"
     },
     {
      "seed": "wedding catering",
-     "search": "wedding catering oakland"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering san francisco"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band cartier"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band for couples"
+     "search": "wedding catering philadelphia"
     },
     {
      "seed": "wedding band",
@@ -7461,183 +6962,63 @@
     },
     {
      "seed": "wedding band",
-     "search": "wedding band tiffany"
+     "search": "wedding bands charlotte nc"
     },
     {
      "seed": "wedding band",
-     "search": "wedding bands san francisco"
+     "search": "wedding bands maryland"
     },
     {
      "seed": "wedding dj",
-     "search": "wedding dj bay area"
+     "search": "wedding dj charlotte nc"
     },
     {
      "seed": "wedding dj",
-     "search": "wedding dj fort collins"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort lauderdale"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort myers"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj prices near me"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj reddit"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj san francisco"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj tip"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding djs bay area"
+     "search": "wedding dj maryland"
     },
     {
      "seed": "destination wedding",
-     "search": "destination for wedding"
+     "search": "destination wedding for 200 guests"
     },
     {
      "seed": "destination wedding",
-     "search": "destination wedding for indian"
+     "search": "destination wedding north carolina"
     },
     {
      "seed": "destination wedding",
-     "search": "destination wedding for rishikesh"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding ideas italy"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding packages"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding tyler perry"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in california process"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in fort wayne indiana"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in reno"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in san francisco"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in santa clara county"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in sf city hall"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in the catholic church"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in yosemite"
+     "search": "destination wedding south carolina"
     },
     {
      "seed": "wedding budget",
-     "search": "wedding budget for 100 guests philippines"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour palette meaning"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour schemes for fall"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table captains"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table for rent"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table ideas rustic"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table number signs"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table sign"
+     "search": "wedding budget for 75 guests"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cake"
+     "search": "wedding cake charlotte nc"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cake cookies"
+     "search": "wedding cake for sale"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cake ideas 1 tier"
+     "search": "wedding cake ideas on a budget"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cake ideas with cupcakes"
+     "search": "wedding cake ideas rustic"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cake san francisco"
+     "search": "wedding cake philadelphia"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cake san jose"
+     "search": "wedding cakes charlotte nc"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cakes san francisco"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes san jose"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding rings"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury weddings indonesia"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding at church"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding for 40 people"
+     "search": "wedding cakes washington"
     },
     {
      "seed": "small wedding",
@@ -7645,581 +7026,19 @@
     },
     {
      "seed": "small wedding",
-     "search": "small wedding venues bay area"
+     "search": "small wedding venues charlotte nc"
     },
     {
      "seed": "small wedding",
-     "search": "small wedding venues san francisco"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san jose"
+     "search": "small wedding venues washington"
     },
     {
      "seed": "birthday party ideas",
-     "search": "birthday party ideas 10 year old"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas bay area"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas san francisco"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas teenage"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party band"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party benjamin moore"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party for 12 menu ideas"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party ideas themes"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party ideas with kids"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party menu"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party questions"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party dress"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party for 50 people"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party fort lauderdale"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party ideas near me"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest dresses winter"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest for men outfit"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas dress"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas summer"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest shoes"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for rectangle body shape"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress of catherine middleton"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops san francisco"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops san jose"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dresses san francisco"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dresses san jose"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair and makeup san francisco"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas for mother of the bride"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas short hair"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair styles for long hair"
-    }
-   ],
-   "au": [
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for a small wedding"
-    },
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for summer"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues australia"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for 100 guests"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for sale australia"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues forest"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues italy"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue airbnb"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue byron bay"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue cost"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 50 people"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 60 people"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for hire"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for lease"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for sale brisbane"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue gold coast"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue hire"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues australia"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues italy"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "average rate for wedding photographer"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer fort wayne"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer near me"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer outfit"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer prices"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer salary"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san francisco"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san jose"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner app"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner book australia"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner for elopement"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner kmart"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner san francisco"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers bouquet"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for hair"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for mother of the bride"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers in resin"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers packages"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers preserved"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers san francisco"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers types"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering byron bay"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering canberra"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering costs"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering for 60 people cost"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering fort collins"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering hobart"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering oakland"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering san francisco"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band for couple"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band for solitaire engagement ring"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas reddit"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas with engagement ring"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band male"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands male"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands san francisco"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort collins"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort lauderdale"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort myers"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj hire"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj near me"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj san francisco"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding djs adelaide"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination for wedding"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for indian"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for rishikesh"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding ideas italy"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding in india"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding locations"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination weddings australia"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in fiji"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in fort wayne indiana"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in italy as an australian"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in japan"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in japan as an australian"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in thailand"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in thailand for foreigners"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 100 guests in uganda"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 70 guests"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour palette meaning"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour schemes for fall"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table for rent"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table ideas rustic"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table set up"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake designs"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes near me"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes san francisco"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes san jose"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding albums"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding rings"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding venues"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding at church"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding bouquet"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding for 40 people"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding gift"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding gift ideas"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding packages"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues near me"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san francisco"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san jose"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas at home"
+     "search": "birthday party ideas charlotte nc"
     },
     {
      "seed": "birthday party ideas",
      "search": "birthday party ideas for 12 year olds"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas for 4 year old"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas near me"
     },
     {
      "seed": "dinner party",
@@ -8227,1697 +7046,15 @@
     },
     {
      "seed": "dinner party",
-     "search": "dinner party for 10 people"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party for 20 people"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party ideas for 10 people"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party ideas for 12 people"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party ideas for 8"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party for 50 people"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party fort lauderdale"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party ideas reddit"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest for men"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas dress"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas summer"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest sets"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for kids"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops near me"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops san francisco"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops san jose"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress styles"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress with sleeves"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair and makeup san francisco"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair for a bob cut"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair for mother of the groom"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair pins"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hairstyles for medium length hair"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hairstyles for short hair over 50"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hairstyles guest"
-    }
-   ],
-   "ca": [
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for bride"
-    },
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for couples over 50"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues alberta"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for 150 guests"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for 50 people"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for small weddings near me"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues italy"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues nova scotia"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue airbnb"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 200 guests"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 30 guests"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 300 guests"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 50 guests"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue fort erie"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue prices"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues italy"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues ontario"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "average rate for wedding photographer"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer and videographer"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer and videographer packages"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer fort wayne"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer jobs"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer outfits"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer prices"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san francisco"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san jose"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner checklist"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner course"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner for elopement"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner fort lauderdale"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner near me"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner salary"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner san francisco"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners san francisco"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners san jose"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers bouquet"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers fake"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for hair"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers in resin"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers preservation"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers san francisco"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers types"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering cost"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering for 60 people cost"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering fort collins"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering oakland"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering ontario"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering pei"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering prices"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering san francisco"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band for oval ring"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas reddit"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas with engagement ring"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band sets his and hers"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands san francisco"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj average cost"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort collins"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort lauderdale"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort myers"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj kitchener waterloo"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj ottawa cost"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj san francisco"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj setup"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj waterloo"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding djs ottawa"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination for wedding"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding costs"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for indian"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for rishikesh"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding ideas italy"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in fort wayne indiana"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in italy"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in italy as a canadian"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in mexico"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in mexico as a canadian"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in the philippines canadian citizen"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget app"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 100 guests in uganda"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 70 guests"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget template free"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour palette meaning"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour schemes for fall"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table for rent"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table ideas rustic"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table number ideas"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table rentals"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake for 150 people"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake for 25 people"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake ideas for guests"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake sampling box"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake topper bride and groom"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes san francisco"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes san jose"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding dress designers"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding venues ontario"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding at church"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding bouquet"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding for 40 people"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding gift ideas"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding gifts"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san francisco"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san jose"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas at home"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas for 11 year old"
-    },
-    {
-     "seed": "dinner party",
      "search": "dinner party for 12"
     },
     {
      "seed": "dinner party",
-     "search": "dinner party ideas themes"
+     "search": "dinner party ideas for 20 people"
     },
     {
      "seed": "engagement party",
-     "search": "engagement party dress guest"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party for 50 people"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party fort lauderdale"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party outfits"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party venues"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest book ideas"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest dress fall"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest formal attire for women"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest formal dresses for fall"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas dress"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas summer"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest shoes"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for petite women"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for short bride"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops near me"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops san francisco"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops san jose"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dresses san francisco"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dresses san jose"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair and makeup san francisco"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair for long hair"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair for strapless dress"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair inspo"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hairstyles for short hair over 50"
-    }
-   ],
-   "ae": [
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for a small wedding"
-    },
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for bride"
-    },
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for couples over 60"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues abu dhabi prices"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues athens"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues cairo"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues cape town"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for 50 guests"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues fort collins"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues in abu dhabi"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 20 guests"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 200 guests"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue fort lauderdale"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue prices"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue uk"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues cairo"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues greece"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues in abu dhabi"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues uk"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "average rate for wedding photographer"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer dubai price"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer fort wayne"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer in dubai"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san francisco"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san jose"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographers san francisco"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographers san jose"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner amman"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner cast"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner checklist"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner for elopement"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner journal"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner lebanon"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner sharjah"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner sri lanka"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner template excel"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for bridesmaids"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for hair"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers mala"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers san francisco"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering for 60 people cost"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering fort collins"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering oakland"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering san francisco"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band design"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas reddit"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas with engagement ring"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band platinum"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band vs wedding ring"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands abu dhabi"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands gold"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands men"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort collins"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort lauderdale"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort myers"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj london"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj san francisco"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding djs in my area"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination for wedding"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for indian"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for rishikesh"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding ideas italy"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding in kollam"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding in kozhikode"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding kannur"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding places in malappuram"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination weddings"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in abu dhabi court"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in dubai for uk citizens"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in fort wayne indiana"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in the uae"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in uae for foreigners"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 100 guests in uganda"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 70 guests"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour palette meaning"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour schemes for fall"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table cloths"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table for rent"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table ideas rustic"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake box designs"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake cookie"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake designs 1 layer"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake flavours"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake for 150 people"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake ideas for guests"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake small"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake stand"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake tasting box"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake toppers"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake uae"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes cape town"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding card"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding cards with price"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding halls in lahore with prices"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding at church"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding cake ideas"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding for 40 people"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding gifts"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san francisco"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san jose"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas in dubai"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party ideas themes"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party invite template"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party outfit women"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party for 50 people"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party fort lauderdale"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party guest outfit"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest dress black"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest dresses dubai mall"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest dresses men"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest dresses pakistani"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest dresses uae online"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas dress"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas summer"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest list"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest outfits"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest outfits for women"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest saree"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guests dresses"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress box"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress boy"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress designers"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress dubai mall"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for couple"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for guest"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for men formal"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for men in india"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for men pakistan"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for muslim bride"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for rent"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for women dubai"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for women in india"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for women muslim"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress long sleeve"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress movie"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress pakistan"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shop"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress simple"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress tailor dubai"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dresses for girls"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair and makeup san francisco"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair styles"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair styles for ladies"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hairstyle"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hairstyle indian"
-    }
-   ],
-   "in": [
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for a small wedding"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for 200 guests"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for 50 guests"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues in dehradun"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues in rishikesh"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 20 guests"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 50 guests"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for small wedding"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue fort worth"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue images"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue in bangalore"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue in delhi"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue prices"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san jose"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "average rate for wedding photographer"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer cost"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer fort wayne"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san francisco"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer san jose"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer varanasi"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer websites"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographers in jaipur"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner app"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner book"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner for elopement"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner fort lauderdale"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner in delhi"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner jobs"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner san francisco"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner wren calloway"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners san francisco"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners san jose"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers design"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for car"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for men"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers san francisco"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering counter"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering for 60 people cost"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering fort collins"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering images"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering menu card"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering oakland"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering price list"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering san francisco"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band for men silver"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band for men which hand"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas reddit"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas with engagement ring"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ring for women"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bandhgala suit for men"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort collins"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort lauderdale"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort myers"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj night dress for women"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj night quotes"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj san francisco"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination for wedding"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for indian"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for rishikesh"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding goa"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding ideas italy"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding movie"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding packages"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding places"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding places in india"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in dream meaning in islam"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in fort wayne indiana"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in hindi meaning"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget calculator india"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 100 guests in uganda"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 70 guests"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget in india"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget tracker"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour palette meaning"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour schemes for fall"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table 3d model"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table for rent"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table ideas rustic"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table size"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake designs 3 tier"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake for 40 people"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake samples"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake san francisco"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake san jose"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding invitation card"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding at church"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding clutch"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding for 40 people"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding hall near me"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san francisco"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san jose"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas at home for adults"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas for kids near me"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas for teen girls"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas near me"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party for 30 people"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party ideas themes"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party decorations"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party dress for women indian"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party for 50 people"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party fort lauderdale"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party ideas backyard"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party wear"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest dresses for man"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas dress"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas summer"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for men new style"
+     "search": "engagement party ideas near me"
     },
     {
      "seed": "wedding dress",
@@ -9925,45 +7062,53 @@
     },
     {
      "seed": "wedding dress",
-     "search": "wedding dress ideas for men in winter"
+     "search": "wedding dress shops charlotte nc"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops washington"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses charlotte nc"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses washington"
     },
     {
      "seed": "wedding hair",
-     "search": "wedding hair cut men"
+     "search": "wedding hair and makeup charlotte nc"
     },
     {
      "seed": "wedding hair",
-     "search": "wedding hair cutting"
+     "search": "wedding hair and makeup maryland"
     },
     {
      "seed": "wedding hair",
-     "search": "wedding hair style for men"
+     "search": "wedding hair ideas with veil"
     },
     {
      "seed": "wedding hair",
-     "search": "wedding haircut male"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hairstyle for girls"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hairstyles medium hair"
+     "search": "wedding hair styles for ladies"
     }
    ],
-   "ie": [
+   "us": [
     {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for a small wedding"
+     "seed": "wedding venues",
+     "search": "wedding venues charlotte nc"
     },
     {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for bride"
+     "seed": "wedding venues",
+     "search": "wedding venues chicago"
     },
     {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for couples over 60"
+     "seed": "wedding venues",
+     "search": "wedding venues colorado"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues fort collins"
     },
     {
      "seed": "wedding venues",
@@ -9975,761 +7120,367 @@
     },
     {
      "seed": "wedding venues",
-     "search": "wedding venues kildare"
+     "search": "wedding venues fort wayne"
     },
     {
      "seed": "wedding venues",
-     "search": "wedding venues san francisco"
+     "search": "wedding venues fort wayne indiana"
     },
     {
      "seed": "wedding venues",
-     "search": "wedding venues san jose"
+     "search": "wedding venues fort worth"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues houston"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues in florida"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues in georgia"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues in michigan"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues new jersey"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues washington"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue cavan"
+     "search": "wedding venue charlotte nc"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue for 20 guests"
+     "search": "wedding venue fort myers"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue for 200 guests"
+     "search": "wedding venue fort valley ga"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue san francisco"
+     "search": "wedding venue fort wayne"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venue san jose"
+     "search": "wedding venue fort worth"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venues san francisco"
+     "search": "wedding venue jobs near me"
     },
     {
      "seed": "wedding venue",
-     "search": "wedding venues san jose"
+     "search": "wedding venue washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues colorado"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues houston"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues in florida"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues in michigan"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues new jersey"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues washington"
     },
     {
      "seed": "wedding photographer",
-     "search": "average rate for wedding photographer"
+     "search": "wedding photographer and videographer near me"
     },
     {
      "seed": "wedding photographer",
-     "search": "wedding photographer and videographer ireland"
+     "search": "wedding photographer average cost"
     },
     {
      "seed": "wedding photographer",
-     "search": "wedding photographer fort wayne"
+     "search": "wedding photographer charlotte nc"
     },
     {
      "seed": "wedding photographer",
-     "search": "wedding photographer kilkenny"
+     "search": "wedding photographer shot list"
     },
     {
      "seed": "wedding photographer",
-     "search": "wedding photographer prices"
+     "search": "wedding photographer washington"
     },
     {
      "seed": "wedding photographer",
-     "search": "wedding photographers kilkenny"
+     "search": "wedding photographers charlotte nc"
     },
     {
      "seed": "wedding photographer",
-     "search": "wedding photographers san francisco"
+     "search": "wedding photographers chicago"
     },
     {
      "seed": "wedding photographer",
-     "search": "wedding photographers san jose"
+     "search": "wedding photographers washington"
     },
     {
      "seed": "wedding planner",
-     "search": "wedding planner app"
+     "search": "wedding planner charlotte nc"
     },
     {
      "seed": "wedding planner",
-     "search": "wedding planner for elopement"
+     "search": "wedding planner fort wayne"
     },
     {
      "seed": "wedding planner",
-     "search": "wedding planner san francisco"
+     "search": "wedding planner maryland"
     },
     {
      "seed": "wedding planner",
-     "search": "wedding planners cork"
+     "search": "wedding planners charlotte nc"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners maryland"
     },
     {
      "seed": "wedding flowers",
-     "search": "wedding flowers by josephine"
+     "search": "wedding flowers charlotte nc"
     },
     {
      "seed": "wedding flowers",
-     "search": "wedding flowers cost"
+     "search": "wedding flowers fake"
     },
     {
      "seed": "wedding flowers",
-     "search": "wedding flowers for hair"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers near me"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers san francisco"
+     "search": "wedding flowers for church"
     },
     {
      "seed": "wedding catering",
-     "search": "wedding catering for 60 people cost"
+     "search": "wedding catering charlotte nc"
     },
     {
      "seed": "wedding catering",
-     "search": "wedding catering fort collins"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering oakland"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering san francisco"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering tipperary"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band and engagement ring"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band dublin"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band for couples"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas reddit"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band ideas with engagement ring"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band prices"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands san francisco"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort collins"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort lauderdale"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj fort myers"
-    },
-    {
-     "seed": "wedding dj",
-     "search": "wedding dj ireland reviews"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination for wedding"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for indian"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding for rishikesh"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding ideas italy"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding invites"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding ireland"
-    },
-    {
-     "seed": "destination wedding",
-     "search": "destination wedding meaning in hindi"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in city hall dublin"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in fort wayne indiana"
-    },
-    {
-     "seed": "getting married in",
-     "search": "getting married in rome"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget checklist"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 100 guests in uganda"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 70 guests"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour palette meaning"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour schemes for fall"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table captains"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table for rent"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table ideas rustic"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table names"
-    },
-    {
-     "seed": "wedding table",
-     "search": "wedding table numbers ideas"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake decorations"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake for 150 people"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cake ideas for guests"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes san francisco"
-    },
-    {
-     "seed": "wedding cake",
-     "search": "wedding cakes san jose"
-    },
-    {
-     "seed": "luxury wedding",
-     "search": "luxury wedding thank you cards"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding at church"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding cake"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding for 40 people"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san francisco"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san jose"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas near me"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party ideas themes"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party live on tour"
-    },
-    {
-     "seed": "dinner party",
-     "search": "dinner party lyrics niall horan"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party decorations ireland"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party for 50 people"
-    },
-    {
-     "seed": "engagement party",
-     "search": "engagement party fort lauderdale"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest dresses plus size"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest dresses winter"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas dress"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas summer"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress dry cleaning"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress for big bust"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops ireland"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops san francisco"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dress shops san jose"
-    },
-    {
-     "seed": "wedding dress",
-     "search": "wedding dresses online"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair dublin"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hair ideas"
-    },
-    {
-     "seed": "wedding hair",
-     "search": "wedding hairstyles for short hair over 50"
-    }
-   ],
-   "za": [
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for a small wedding"
-    },
-    {
-     "seed": "wedding ideas",
-     "search": "wedding ideas for bride"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for 30 people"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for 50 guests"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues for sale south africa"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues south africa"
-    },
-    {
-     "seed": "wedding venues",
-     "search": "wedding venues stellenbosch"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for 50 people near me"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue for hire near me"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue gauteng"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue in afrikaans"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue prices"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venue san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues gauteng"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues san francisco"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues san jose"
-    },
-    {
-     "seed": "wedding venue",
-     "search": "wedding venues south africa"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "average rate for wedding photographer"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer fort wayne"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer johannesburg prices"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer nelspruit"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer packages"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographer south africa"
-    },
-    {
-     "seed": "wedding photographer",
-     "search": "wedding photographers pretoria"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner for elopement"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner jobs"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planner pdf"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners san francisco"
-    },
-    {
-     "seed": "wedding planner",
-     "search": "wedding planners san jose"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers cost"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for bridesmaids"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers for hair"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers images"
-    },
-    {
-     "seed": "wedding flowers",
-     "search": "wedding flowers in resin"
-    },
-    {
-     "seed": "wedding catering",
-     "search": "wedding catering for 60 people cost"
+     "search": "wedding catering dallas"
     },
     {
      "seed": "wedding catering",
      "search": "wedding catering fort collins"
     },
     {
-     "seed": "wedding band",
-     "search": "wedding band for men gold"
+     "seed": "wedding catering",
+     "search": "wedding catering houston"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering kansas city"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering philadelphia"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering utah"
     },
     {
      "seed": "wedding band",
-     "search": "wedding band ideas reddit"
+     "search": "wedding band for oval ring"
     },
     {
      "seed": "wedding band",
-     "search": "wedding band ideas with engagement ring"
+     "search": "wedding band stack"
     },
     {
      "seed": "wedding band",
-     "search": "wedding band set"
+     "search": "wedding bands charlotte nc"
     },
     {
      "seed": "wedding band",
-     "search": "wedding band tattoo ideas"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding band tattoos"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands american swiss"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands for women south africa"
-    },
-    {
-     "seed": "wedding band",
-     "search": "wedding bands san francisco"
+     "search": "wedding bands maryland"
     },
     {
      "seed": "wedding dj",
-     "search": "wedding dj fort collins"
+     "search": "wedding dj charlotte nc"
     },
     {
      "seed": "wedding dj",
-     "search": "wedding dj fort lauderdale"
+     "search": "wedding dj chicago"
     },
     {
      "seed": "wedding dj",
-     "search": "wedding dj fort myers"
+     "search": "wedding dj maryland"
     },
     {
      "seed": "wedding dj",
-     "search": "wedding dj setup"
+     "search": "wedding dj songs"
     },
     {
      "seed": "wedding dj",
-     "search": "wedding djs cape town"
+     "search": "wedding djs kansas city"
     },
     {
      "seed": "destination wedding",
-     "search": "destination for wedding"
+     "search": "destination wedding for 200 guests"
     },
     {
      "seed": "destination wedding",
-     "search": "destination wedding for indian"
+     "search": "destination wedding knots"
     },
     {
      "seed": "destination wedding",
-     "search": "destination wedding for rishikesh"
+     "search": "destination wedding north carolina"
     },
     {
      "seed": "destination wedding",
-     "search": "destination wedding ideas italy"
+     "search": "destination wedding south carolina"
     },
     {
      "seed": "getting married in",
-     "search": "getting married in fort wayne indiana"
+     "search": "getting married in alabama"
     },
     {
      "seed": "getting married in",
-     "search": "getting married in south africa home affairs"
+     "search": "getting married in colorado"
     },
     {
      "seed": "getting married in",
-     "search": "getting married in tswana"
+     "search": "getting married in florida"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in nyc"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in texas"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in washington state"
     },
     {
      "seed": "wedding budget",
-     "search": "wedding budget for 100 guests in uganda"
-    },
-    {
-     "seed": "wedding budget",
-     "search": "wedding budget for 70 guests"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour palette meaning"
-    },
-    {
-     "seed": "wedding colour palette",
-     "search": "wedding colour schemes for fall"
+     "search": "wedding budget for 60 guests"
     },
     {
      "seed": "wedding table",
-     "search": "wedding table for rent"
+     "search": "wedding table centerpieces ideas on a budget"
     },
     {
      "seed": "wedding table",
-     "search": "wedding table ideas rustic"
+     "search": "wedding table cloths"
     },
     {
      "seed": "wedding table",
-     "search": "wedding table seating chart"
+     "search": "wedding table number ideas"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cake knife"
+     "search": "wedding cake charlotte nc"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cake stand"
+     "search": "wedding cake for 150 guests"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cakes near me"
+     "search": "wedding cake ideas for 50 people"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cakes san francisco"
+     "search": "wedding cake philadelphia"
     },
     {
      "seed": "wedding cake",
-     "search": "wedding cakes san jose"
+     "search": "wedding cakes"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes charlotte nc"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes washington"
     },
     {
      "seed": "luxury wedding",
-     "search": "luxury wedding dress designers"
+     "search": "luxury wedding"
     },
     {
      "seed": "luxury wedding",
-     "search": "luxury wedding gifts"
+     "search": "luxury wedding planners"
     },
     {
      "seed": "small wedding",
-     "search": "small wedding at church"
+     "search": "small wedding bouquet"
     },
     {
      "seed": "small wedding",
-     "search": "small wedding cake"
+     "search": "small wedding venues charlotte nc"
     },
     {
      "seed": "small wedding",
-     "search": "small wedding cake ideas"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding for 40 people"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding rings"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding rings for women"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san francisco"
-    },
-    {
-     "seed": "small wedding",
-     "search": "small wedding venues san jose"
+     "search": "small wedding venues washington"
     },
     {
      "seed": "birthday party ideas",
-     "search": "birthday party ideas at home"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas for 11 year girl"
-    },
-    {
-     "seed": "birthday party ideas",
-     "search": "birthday party ideas for husband"
+     "search": "birthday party ideas charlotte nc"
     },
     {
      "seed": "dinner party",
-     "search": "dinner party dress to impress"
+     "search": "dinner party brooklyn"
     },
     {
      "seed": "dinner party",
-     "search": "dinner party ideas themes"
+     "search": "dinner party cake recipe"
     },
     {
      "seed": "dinner party",
-     "search": "dinner party movie"
+     "search": "dinner party dress"
     },
     {
      "seed": "dinner party",
-     "search": "dinner party outfit women"
+     "search": "dinner party fort greene"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party ideas for 12 people"
     },
     {
      "seed": "engagement party",
-     "search": "engagement party for 50 people"
+     "search": "engagement party dresses"
     },
     {
      "seed": "engagement party",
-     "search": "engagement party fort lauderdale"
+     "search": "engagement party ideas winter"
     },
     {
      "seed": "wedding guest",
-     "search": "wedding guest hairstyles medium length"
+     "search": "wedding guest"
     },
     {
      "seed": "wedding guest",
-     "search": "wedding guest ideas dress"
-    },
-    {
-     "seed": "wedding guest",
-     "search": "wedding guest ideas summer"
+     "search": "wedding guest formal dresses near me"
     },
     {
      "seed": "wedding dress",
@@ -10737,47 +7488,2583 @@
     },
     {
      "seed": "wedding dress",
-     "search": "wedding dress rentals"
+     "search": "wedding dress for rent"
     },
     {
      "seed": "wedding dress",
-     "search": "wedding dress shein"
+     "search": "wedding dress ideas for short women"
     },
     {
      "seed": "wedding dress",
-     "search": "wedding dress styles"
+     "search": "wedding dress shops charlotte nc"
     },
     {
      "seed": "wedding dress",
-     "search": "wedding dresses for guests"
+     "search": "wedding dress shops washington"
     },
     {
      "seed": "wedding dress",
-     "search": "wedding dresses near me"
+     "search": "wedding dress stores near me"
     },
     {
      "seed": "wedding dress",
-     "search": "wedding dresses san francisco"
+     "search": "wedding dresses charlotte nc"
     },
     {
      "seed": "wedding dress",
-     "search": "wedding dresses san jose"
+     "search": "wedding dresses washington"
     },
     {
      "seed": "wedding hair",
-     "search": "wedding hair and makeup packages"
+     "search": "wedding hair and makeup charlotte nc"
     },
     {
      "seed": "wedding hair",
-     "search": "wedding hair and makeup san francisco"
+     "search": "wedding hair and makeup maryland"
     },
     {
      "seed": "wedding hair",
-     "search": "wedding hair for black women"
+     "search": "wedding hair inspo"
+    }
+   ],
+   "au": [
+    {
+     "seed": "wedding ideas",
+     "search": "wedding ideas for bride"
+    },
+    {
+     "seed": "wedding ideas",
+     "search": "wedding ideas pinterest"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues charlotte nc"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale qld"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues forster"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues fortitude valley"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues perth"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues sunshine coast"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue brisbane"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale adelaide"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale melbourne"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale nsw"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale qld"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale south australia"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue hunter valley"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue perth"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue sydney"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue toowoomba"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues adelaide"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues brisbane"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues perth"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues washington"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer adelaide"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer brisbane"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer charlotte nc"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer gold coast"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer perth"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer washington"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner book officeworks"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner charlotte nc"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner maryland"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner melbourne"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner perth"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner sydney"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers adelaide"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers brisbane"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers charlotte nc"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers for church altar"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers melbourne"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers perth"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers sydney"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers wa"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering adelaide"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering brisbane"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering charlotte nc"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering fort myers"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering perth"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering philadelphia"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering sunshine coast"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering sydney"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band for couples"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band for him"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band ideas for oval solitaire"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands charlotte nc"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands maryland"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands melbourne"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj brisbane"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj charlotte nc"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj maryland"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj perth"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding for 200 guests"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding north carolina"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding south carolina"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in nsw"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in perth"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in qld"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in south australia"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in victoria"
+    },
+    {
+     "seed": "wedding budget",
+     "search": "wedding budget for 75 guests"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake for 100 guests"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake for 200 guests"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake ideas on a budget"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake rock death"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake rock walk"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes charlotte nc"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes melbourne"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes washington"
+    },
+    {
+     "seed": "luxury wedding",
+     "search": "luxury wedding venues melbourne"
+    },
+    {
+     "seed": "luxury wedding",
+     "search": "luxury wedding venues perth"
+    },
+    {
+     "seed": "luxury wedding",
+     "search": "luxury wedding venues sydney"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding ideas reddit"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues adelaide"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues brisbane"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues charlotte nc"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues melbourne"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues perth"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues sydney"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues washington"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas adelaide"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas brisbane"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas charlotte nc"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas for 10 year old boy"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas for 10 year old girl"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas for 10 year olds"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas for 7 year old"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas melbourne"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas perth"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas sydney"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party for 12"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party for 4 ideas"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party ideas themes"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest dresses plus size"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest hairstyles"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress alterations"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for short women"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops charlotte nc"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops melbourne"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops sydney"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops washington"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses brisbane"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses melbourne"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses perth"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses sydney"
     },
     {
      "seed": "wedding hair",
-     "search": "wedding hair ideas"
+     "search": "wedding hair and makeup charlotte nc"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair and makeup maryland"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair for bridesmaids"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair for medium length"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair ideas for guest"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hairstyles half up half down"
+    }
+   ],
+   "ca": [
+    {
+     "seed": "wedding ideas",
+     "search": "wedding ideas unique"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues calgary"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues charlotte nc"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues edmonton"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale alberta"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale maryland"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale washington"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues washington"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues winnipeg"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue calgary"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue edmonton"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale alberta"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale ontario"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue vancouver"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue vaughan"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues calgary"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues edmonton"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues vancouver"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues washington"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer charlotte nc"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer edmonton"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer montreal"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer toronto"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer vancouver"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer washington"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer winnipeg"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographers calgary"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner charlotte nc"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner maryland"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner montreal"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner toronto"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner vancouver"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners calgary"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners charlotte nc"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners maryland"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners toronto"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers calgary"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers charlotte nc"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers edmonton"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers for church altar"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers ottawa"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers saskatoon"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers toronto"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers vancouver"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering calgary"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering charlotte nc"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering fort myers"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering halifax"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering philadelphia"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering toronto"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering vancouver"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering winnipeg"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band fishing lure"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band for marquise ring"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band for trilogy ring"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band ideas for oval solitaire"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band ring"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands charlotte nc"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands maryland"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj charlotte nc"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj edmonton"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj hamilton"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj maryland"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj montreal"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj toronto"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding cost"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding for 200 guests"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding north carolina"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding south carolina"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination weddings"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in alberta"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in manitoba"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in nova scotia"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in quebec"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in toronto"
+    },
+    {
+     "seed": "wedding budget",
+     "search": "wedding budget for 75 guests"
+    },
+    {
+     "seed": "wedding budget",
+     "search": "wedding budget list"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake for 30 people"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake ideas on a budget"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake ideas rustic"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake sample box"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake tasting box"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake toronto"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes charlotte nc"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes toronto"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes washington"
+    },
+    {
+     "seed": "luxury wedding",
+     "search": "luxury wedding venues toronto"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding ideas reddit"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues charlotte nc"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues edmonton"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues ottawa"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues toronto"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues washington"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues winnipeg"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas calgary"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas charlotte nc"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas edmonton"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas ottawa"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas saskatoon"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas winnipeg"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party cake"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party cake by edd kimber"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party for 6 ideas"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party ideas for 20 people"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party dress for bride"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party guest dress"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party ideas near me"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party outfit"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest dress with sleeves"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest dresses fall"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest dresses toronto"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest for hire"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest for men outfit"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for mature bride"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress preservation"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops charlotte nc"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops washington"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses calgary"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses charlotte nc"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses edmonton"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses toronto"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses washington"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair and makeup calgary"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair and makeup charlotte nc"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair and makeup maryland"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair for bridesmaids"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hairstyles for thin hair medium length"
+    }
+   ],
+   "ae": [
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues abu dhabi"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues dubai"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale maryland"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale washington"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues in bangalore"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues in lebanon"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues in spain"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues lebanon"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues uae"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue mallorca"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues abu dhabi"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues dubai"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues in bangalore"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues in lebanon"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues in spain"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues uae"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer charlotte nc"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer dubai"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer washington"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographers charlotte nc"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographers washington"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner abu dhabi"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner app"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner book"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner excel"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner jobs"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner movie"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner template"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners charlotte nc"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners maryland"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers charlotte nc"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers for church altar"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering charlotte nc"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering fort myers"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering melbourne"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering philadelphia"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band cartier"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band gold"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band ideas for oval solitaire"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band ring"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands dubai"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands for couples"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands for women"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands uae"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj charlotte nc"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj maryland"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding for 200 guests"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding meaning"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding packages"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding spots in kottayam"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in dream meaning in islam"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in uae"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in vegas"
+    },
+    {
+     "seed": "wedding budget",
+     "search": "wedding budget for 75 guests"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake abu dhabi"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake box"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake charlotte nc"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake designs"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake dubai"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake for sale"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake ideas on a budget"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake ideas rustic"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake philadelphia"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake sample box"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake sri lanka"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake strain"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake topper"
+    },
+    {
+     "seed": "luxury wedding",
+     "search": "luxury wedding cards"
+    },
+    {
+     "seed": "luxury wedding",
+     "search": "luxury wedding planner"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding ideas reddit"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues charlotte nc"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues washington"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas charlotte nc"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas dubai"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas for 12 year olds"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party for 12"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party ideas for 20 people"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party recipes"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party gift ideas"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party ideas near me"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest book"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest dresses"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest dresses abu dhabi"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest dresses dubai"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest dresses uae"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest gown"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest hairstyles"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest movie"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest outfit"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress abu dhabi"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress charlotte nc"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress dubai"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for bride"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for girls"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for groom"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for kid boy"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for kids"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for men"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for men kerala"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for women"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for women in pakistan"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress for women indian"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress guest"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress rental dubai"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops dubai"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress uae"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress washington"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses dubai"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses pakistani"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses uae"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair and makeup charlotte nc"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair and makeup maryland"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair style"
+    }
+   ],
+   "in": [
+    {
+     "seed": "wedding ideas",
+     "search": "wedding ideas dress for women"
+    },
+    {
+     "seed": "wedding ideas",
+     "search": "wedding ideas for introverts"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues charlotte nc"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale maryland"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale washington"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues in gurgaon"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues in pune"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue bangalore"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue delhi"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for intimate wedding"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue in noida"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue mumbai"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues in gurgaon"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer bangalore"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer charlotte nc"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer gurgaon"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer kolkata"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer pune"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer washington"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographers bangalore"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner charlotte nc"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner delhi"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner in chandigarh"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner in kolkata"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner in lucknow"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner in patna"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner maryland"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners charlotte nc"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners in bangalore"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners in mumbai"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners maryland"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers charlotte nc"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers for groom"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering bangalore"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering charlotte nc"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering fort myers"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering philadelphia"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering services in bangalore"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering services in chennai"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering services in coimbatore with price list"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band ideas for oval solitaire"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band in agra"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band party near me"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bandi for men"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj charlotte nc"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj maryland"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding for 200 guests"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding in kerala"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding in rishikesh price"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding kya hoti hai"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding meaning in marathi"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding north carolina"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding south carolina"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in denmark"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in dream biblical meaning"
+    },
+    {
+     "seed": "wedding budget",
+     "search": "wedding budget for 75 guests"
+    },
+    {
+     "seed": "wedding budget",
+     "search": "wedding budget planning"
+    },
+    {
+     "seed": "wedding table",
+     "search": "wedding table centerpieces ideas on a budget"
+    },
+    {
+     "seed": "wedding table",
+     "search": "wedding table menu card"
+    },
+    {
+     "seed": "wedding table",
+     "search": "wedding table menu card design"
+    },
+    {
+     "seed": "wedding table",
+     "search": "wedding table piece"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake charlotte nc"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake designs simple"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake for christian"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake ideas on a budget"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake images"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake philadelphia"
+    },
+    {
+     "seed": "luxury wedding",
+     "search": "luxury wedding venues in delhi"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding halls in guruvayoor with price"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding halls near me"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding ideas reddit"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding purse for women"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues near me"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas bangalore"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas charlotte nc"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas for 10 year olds"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas in mumbai"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party for 20 guests at home"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party ideas for 20 people"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party photo"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party hall near me"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party ideas near me"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party look"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party look in saree"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest for hire"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest saree for women"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair style kerala"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hairstyle for bride"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hairstyles traditional"
+    }
+   ],
+   "ie": [
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues charlotte nc"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues cork"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale maryland"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale washington"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues cavan"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues tipperary"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues washington"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer mayo"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer meath"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer wexford"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographers charlotte nc"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographers donegal"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographers kerry"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographers washington"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner charlotte nc"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner cork"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner maryland"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers charlotte nc"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers cork"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers kerry"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers limerick"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering charlotte nc"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering fort myers"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering philadelphia"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band cork"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band ideas for oval solitaire"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands charlotte nc"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands galway"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands maryland"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj meath"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding for 200 guests"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding india"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in denmark for foreigners"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in dublin city hall"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in gibraltar"
+    },
+    {
+     "seed": "wedding budget",
+     "search": "wedding budget for 75 guests"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake for sale"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake ideas on a budget"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake ideas rustic"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake tree ireland"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes charlotte nc"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes cork"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes dublin"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes washington"
+    },
+    {
+     "seed": "luxury wedding",
+     "search": "luxury wedding car hire"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues charlotte nc"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues for 20 guests ireland"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues washington"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues wicklow"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas charlotte nc"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas for 3 year old"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas kildare"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas limerick"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas wexford"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party for 12"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party ideas for 20 people"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party niall horan setlist"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party ideas near me"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest dresses dublin"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops charlotte nc"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops cork"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops washington"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses cork"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hairstyles half up half down"
+    }
+   ],
+   "za": [
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues charlotte nc"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for 100 guests"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues for sale pretoria"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues muldersdrift"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues port elizabeth"
+    },
+    {
+     "seed": "wedding venues",
+     "search": "wedding venues washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue durban"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue for sale johannesburg"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue heidelberg"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue muldersdrift"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue paarl"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venue washington"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues charlotte nc"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues muldersdrift"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues port elizabeth"
+    },
+    {
+     "seed": "wedding venue",
+     "search": "wedding venues washington"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer bloemfontein"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer cape town"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer charlotte nc"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer port elizabeth"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographer washington"
+    },
+    {
+     "seed": "wedding photographer",
+     "search": "wedding photographers durban"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner book pdf free download"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner cape town"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planner prices"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners cape town"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners charlotte nc"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners johannesburg"
+    },
+    {
+     "seed": "wedding planner",
+     "search": "wedding planners maryland"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers charlotte nc"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers for church altar"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers johannesburg"
+    },
+    {
+     "seed": "wedding flowers",
+     "search": "wedding flowers pretoria"
+    },
+    {
+     "seed": "wedding catering",
+     "search": "wedding catering fort myers"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band ideas for oval solitaire"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding band woman"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands cape town"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands charlotte nc"
+    },
+    {
+     "seed": "wedding band",
+     "search": "wedding bands maryland"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding dj zinhle"
+    },
+    {
+     "seed": "wedding dj",
+     "search": "wedding djs in kzn"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding for 200 guests"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding meaning in hindi"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding north carolina"
+    },
+    {
+     "seed": "destination wedding",
+     "search": "destination wedding south carolina"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in denmark"
+    },
+    {
+     "seed": "getting married in",
+     "search": "getting married in islam"
+    },
+    {
+     "seed": "wedding budget",
+     "search": "wedding budget for 75 guests"
+    },
+    {
+     "seed": "wedding budget",
+     "search": "wedding budget tracker"
+    },
+    {
+     "seed": "wedding table",
+     "search": "wedding table layouts"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake for men"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake ideas on a budget"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cake tasting box"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes cape town"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes charlotte nc"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes pretoria"
+    },
+    {
+     "seed": "wedding cake",
+     "search": "wedding cakes washington"
+    },
+    {
+     "seed": "luxury wedding",
+     "search": "luxury wedding invitations"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues cape town"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues charlotte nc"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues durban"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues johannesburg"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues port elizabeth"
+    },
+    {
+     "seed": "small wedding",
+     "search": "small wedding venues washington"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas cape town"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas for 3 year old"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas for 4 year old"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas for 6 year old"
+    },
+    {
+     "seed": "birthday party ideas",
+     "search": "birthday party ideas johannesburg"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party for 12"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party ideas for 20 people"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party starters"
+    },
+    {
+     "seed": "dinner party",
+     "search": "dinner party whatchu bringing"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party ideas near me"
+    },
+    {
+     "seed": "engagement party",
+     "search": "engagement party invite"
+    },
+    {
+     "seed": "wedding guest",
+     "search": "wedding guest dresses cape town"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress hire cape town"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress rental"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dress shops cape town"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses cape town"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses charlotte nc"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses johannesburg"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses pretoria"
+    },
+    {
+     "seed": "wedding dress",
+     "search": "wedding dresses washington"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair and makeup artist"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hair and makeup charlotte nc"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hairstyles for black brides over 50"
+    },
+    {
+     "seed": "wedding hair",
+     "search": "wedding hairstyles for ladies"
     }
    ]
   },
@@ -11048,6 +10335,15 @@
     "summary": "Sarovar Hotels is strengthening its presence across specialised travel segments through targeted campaigns focused on weddings, wildlife holidays and pilgrimage tourism. The initiatives highlight the ...",
     "date": "2026-12-04T03:07:00+00:00",
     "publisher": "ET TravelWorld",
+    "kind": "news",
+    "query": "hospitality weddings"
+   },
+   {
+    "url": "https://www.msn.com/en-in/news/other/inside-rinku-singh-and-priya-sarojs-luxurious-wedding-venue-in-lucknow/ar-AA2iQrdb",
+    "title": "Inside Rinku Singh And Priya Saroj's Luxurious Wedding Venue In Lucknow",
+    "summary": "The 5-star hotel is located along the Kanpur-Lucknow Highway on the outskirts of the city.",
+    "date": "2026-12-04T02:39:00+00:00",
+    "publisher": "NDTV on MSN",
     "kind": "news",
     "query": "hospitality weddings"
    },
@@ -11360,18 +10656,15 @@
     "date": "2026-12-02T17:55:06+00:00",
     "publisher": "Harper's Bazaar",
     "kind": "luxury"
-   },
-   {
-    "url": "https://www.wales247.co.uk/oxwich-bay-hotel-to-remove-beachfront-wedding-marquee-after-2027-season",
-    "title": "Oxwich Bay Hotel to remove beachfront wedding marquee after 2027 season",
-    "summary": "Oxwich Bay Hotel on Gower says 2027 will be the final year for weddings in its beachfront marquee, before it becomes a heritage-led venue for up to 100 guests from 2028.",
-    "date": "2026-12-02T16:00:00+00:00",
-    "publisher": "Wales 247",
-    "kind": "news",
-    "query": "hospitality weddings"
    }
   ],
   "headlines": [
+   {
+    "query": "wedding trends",
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
+   },
    {
     "query": "wedding trends",
     "headline": "The 2027 Wedding Trends That Are In—and Out—for the Year Ahead",
@@ -11388,7 +10681,7 @@
     "query": "wedding trends",
     "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
     "publisher": "Thursd",
-    "date": "2026-11-18T08:00:00+00:00"
+    "date": "2026-11-18T11:47:06+00:00"
    },
    {
     "query": "wedding trends",
@@ -11398,15 +10691,15 @@
    },
    {
     "query": "wedding trends",
-    "headline": "Cat-Eye Necklines, Sculpted Hips, & More Of 2027's Hottest Wedding Dress Trends",
-    "publisher": "Bustle",
-    "date": "2026-11-27T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
     "headline": "Bickleigh wedding barn makes it three years of awards recognition in a row",
     "publisher": "Midweek Herald",
     "date": "2026-11-21T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Cat-Eye Necklines, Sculpted Hips, & More Of 2027's Hottest Wedding Dress Trends",
+    "publisher": "Bustle",
+    "date": "2026-11-27T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -11428,21 +10721,15 @@
    },
    {
     "query": "wedding trends",
-    "headline": "This Who What Wear Editor Bride Wore Semi-Custom Kyha to Marry Her High School Sweetheart in a Fortified Spanish Castle",
-    "publisher": "Who What Wear",
-    "date": "2026-11-20T08:00:00+00:00"
+    "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
+    "publisher": "Brides",
+    "date": "2026-11-13T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
     "headline": "Is This the End of the Wedding Overshare?",
     "publisher": "The New York Times",
     "date": "2026-11-08T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
-    "publisher": "Brides",
-    "date": "2026-11-13T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -11458,12 +10745,6 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Wedding industry representatives raise funds for children's hospital at annual gala",
-    "publisher": "Euronews.com",
-    "date": "2026-11-15T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Birmingham bride says disabled people lack representation in weddings",
     "publisher": "BBC",
     "date": "2026-11-29T01:43:13+00:00"
@@ -11476,9 +10757,33 @@
    },
    {
     "query": "wedding industry",
+    "headline": "Wedding industry representatives raise funds for children's hospital at annual gala",
+    "publisher": "Euronews.com",
+    "date": "2026-11-15T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Colwyn Bay celebrant named regional winner at Wedding Industry Awards",
+    "publisher": "North Wales Pioneer",
+    "date": "2026-12-03T11:20:00+00:00"
+   },
+   {
+    "query": "wedding industry",
     "headline": "Colwick wedding ice cream business wins East Midlands industry award",
     "publisher": "West Bridgford Wire",
     "date": "2026-12-02T16:19:09+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Aisle say! Milton Keynes celebrant wins wedding industry award",
+    "publisher": "MKFM",
+    "date": "2026-11-23T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "South Cheshire Dog Lady wins wedding industry honour",
+    "publisher": "Nantwich News",
+    "date": "2026-11-30T19:34:50+00:00"
    },
    {
     "query": "wedding industry",
@@ -11494,27 +10799,9 @@
    },
    {
     "query": "wedding industry",
-    "headline": "South Cheshire Dog Lady wins wedding industry honour",
-    "publisher": "Nantwich News",
-    "date": "2026-11-30T19:34:50+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Cowdray celebrates highly commended award at Wedding Industry Awards",
     "publisher": "SussexWorld",
     "date": "2026-12-01T13:47:00+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "Norfolk DJ business honoured at awards after nomination from clients",
-    "publisher": "EDP24",
-    "date": "2026-11-20T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
-    "publisher": "Gedling Eye",
-    "date": "2026-12-03T08:01:05+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11536,12 +10823,6 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "‘Stop the Wedding!’ Lyrics & Meaning: Ashe Reveals the Real-Life Story Behind Her Viral Hit",
-    "publisher": "IMDb",
-    "date": "2026-11-13T19:17:18+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "Kim Kardashian Promises Bride Custom Bottle of Discontinued KKW Gardenia Perfume for Wedding",
     "publisher": "Complex",
     "date": "2026-11-20T08:00:00+00:00"
@@ -11551,6 +10832,12 @@
     "headline": "Russian Bride Hanoi wedding causes viral online sensation",
     "publisher": "Báo VietNamNet",
     "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
+    "publisher": "Who What Wear",
+    "date": "2026-12-04T17:35:55+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11590,6 +10877,12 @@
    },
    {
     "query": "wedding Instagram trend",
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
     "headline": "The 2027 Wedding Trends That Are In—and Out—for the Year Ahead",
     "publisher": "Vogue",
     "date": "2026-12-05T16:05:53+00:00"
@@ -11610,7 +10903,7 @@
     "query": "wedding Instagram trend",
     "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
     "publisher": "Thursd",
-    "date": "2026-11-18T08:00:00+00:00"
+    "date": "2026-11-18T11:47:06+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11650,27 +10943,27 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Celebrity weddings 2026: All the stars who got married this year",
-    "publisher": "Page Six",
-    "date": "2026-11-22T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
     "headline": "52 Christmas Nails You’ll Want to Wear All Holiday Season Long",
     "publisher": "Glamour",
     "date": "2026-12-05T16:00:04+00:00"
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "How To Make Money From Pinterest in 2027",
-    "publisher": "Shopify",
-    "date": "2026-11-24T08:00:00+00:00"
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
     "headline": "I Dressed Like My Pinterest Board for a Week",
     "publisher": "Who What Wear",
     "date": "2026-12-06T09:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "How To Make Money From Pinterest in 2027",
+    "publisher": "Shopify",
+    "date": "2026-11-24T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -11686,9 +10979,21 @@
    },
    {
     "query": "luxury wedding venue opening",
+    "headline": "Stonehenge to become wedding venue from next year",
+    "publisher": "London Evening Standard",
+    "date": "2026-12-07T00:04:56+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
     "headline": "Dorset wedding venue named the best in the south west for a third year running",
     "publisher": "Bournemouth Echo",
     "date": "2026-12-04T05:00:00+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
+    "headline": "After 5,000 years, Stonehenge is now open for weddings",
+    "publisher": "The Times",
+    "date": "2026-12-07T00:01:00+00:00"
    },
    {
     "query": "luxury wedding venue opening",
@@ -11710,27 +11015,9 @@
    },
    {
     "query": "luxury wedding venue opening",
-    "headline": "Wetherby wedding venue celebrates milestone 10th award at Yorkshire Wedding Awards 2026",
-    "publisher": "Harrogate Advertiser",
-    "date": "2026-12-03T11:29:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
     "headline": "Hotel near Helensburgh ‘in administration’ as bookings cancelled",
     "publisher": "Helensburgh Advertiser",
     "date": "2026-12-01T10:28:59+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Michelin-Starred Winteringham Fields Up For Sale – But The £400,000 Price Tag Isn't What It Seems The future of one of North Lincolnshire's best-known fine dining destinations is in the spotlight after Winteringham Fields was advertised for sale, with an eye-catching headline price of £400,000. The celebrated luxury hotel and restaurant, located in the village of Winteringham, has attracted considerable attention after appearing on the property market, with the initial asking price leaving diners and hospitality industry observers questioning how such an established business could be available for the figure. However, the £400,000 headline price does not represent the full asking price for the business and freehold property. According to the full sales particulars, offers in the region of £895,000 are expected for the business and freehold, while a separate leasehold option for the premises is being offered for £200,000. The listing is being handled by Bolton-based commercial esta",
-    "publisher": "Facebook",
-    "date": "2026-11-29T10:00:46+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Geilsland Estate in Beith wins top honour at Wedding Industry Awards",
-    "publisher": "Ardrossan and Saltcoats Herald",
-    "date": "2026-11-07T08:00:00+00:00"
    }
   ],
   "pages": {

@@ -41,7 +41,68 @@
  "series": "Journal",
  "date": "2026-12-07T02:10",
  "updated": "2026-12-07T02:10",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Los_Angeles_(California,_USA),_South_Olive_Street_--_2012_--_4847.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-lighting-ideas/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Garden lit up for an evening party",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@4e0e384624ebf0b392f6ae8cfd3f794f3e0ae75c/media/wedding-lighting-ideas/cover.webp"
+  },
+  {
+   "credit": "Photo: DimiTalen, CC0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Banquet_hall,_Royal_Castle,_Laeken,_2026.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "file": "media/wedding-lighting-ideas/1.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Palace ballroom interior",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@4e0e384624ebf0b392f6ae8cfd3f794f3e0ae75c/media/wedding-lighting-ideas/1.webp"
+  },
+  {
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Alte_Brennerei_L%C3%B6hning_--_2015_--_8609-13.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-lighting-ideas/2.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Decorated event hall set for a reception",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@4e0e384624ebf0b392f6ae8cfd3f794f3e0ae75c/media/wedding-lighting-ideas/2.webp"
+  },
+  {
+   "credit": "Photo: Virtual-Pano, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:06047_FIN_Helsinki_Uspenski_cathedral_chandelier_V-P.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-lighting-ideas/3.webp",
+   "width": 1600,
+   "height": 1266,
+   "alt": "Chandelier in a grand room",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@4e0e384624ebf0b392f6ae8cfd3f794f3e0ae75c/media/wedding-lighting-ideas/3.webp"
+  },
+  {
+   "credit": "Photo: JosephAmodio, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:The_iconic_Lija_Belvedere_Tower.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-lighting-ideas/4.webp",
+   "width": 1600,
+   "height": 2000,
+   "alt": "The illuminated Lija Belvedere Tower at night with pink architectural lighting and light trails from traffic.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@4e0e384624ebf0b392f6ae8cfd3f794f3e0ae75c/media/wedding-lighting-ideas/4.webp"
+  }
+ ],
  "categories": [
   "wedding-rentals-and-production"
  ]
