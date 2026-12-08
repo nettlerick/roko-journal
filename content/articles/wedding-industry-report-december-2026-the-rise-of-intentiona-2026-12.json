@@ -88,6 +88,31 @@
  "series": "Reports",
  "date": "2026-12-08T02:04",
  "updated": "2026-12-08T02:04",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/wedding-industry-report-december-2026-the-rise-of-intentiona-2026-12/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Notebook and pen on a planning desk",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@b00f2df93bc48e8eaa99215fc92f0a71d72a93c1/media/wedding-industry-report-december-2026-the-rise-of-intentiona-2026-12/cover.webp"
+  },
+  {
+   "credit": "Photo: Mike1979 Russia, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Bolshiye_Vyazyomy_Manor_House_2025-08-10_6034.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/wedding-industry-report-december-2026-the-rise-of-intentiona-2026-12/1.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Country manor house and courtyard",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@b00f2df93bc48e8eaa99215fc92f0a71d72a93c1/media/wedding-industry-report-december-2026-the-rise-of-intentiona-2026-12/1.webp"
+  }
+ ],
  "period": "2026-12"
 }
