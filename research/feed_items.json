@@ -1,5 +1,29 @@
 [
  {
+  "url": "https://www.hospitalitynet.org/news/4135927/grupo-iberian-unifies-1000-room-hotel-portfolio-on-cloudbeds",
+  "title": "Grupo Iberian unifies 1,000-room hotel portfolio on Cloudbeds",
+  "summary": "Grupo Iberian consolidates 10 hotels and ~1,000 rooms in Guadalajara, Mexico onto the Cloudbeds platform for unified operations, payments, guest experience and revenue management.",
+  "date": "2026-12-08T18:19:24+00:00",
+  "publisher": "Hospitality Net",
+  "kind": "travel"
+ },
+ {
+  "url": "https://www.cntraveller.com/article/inside-conde-nast-traveller-gold-list-party-london-2026",
+  "title": "Inside Condé Nast Traveller's glittering Gold List party in London",
+  "summary": "Condé Nast Traveller celebrated its annual Gold List with a swanky event at The Peninsula London's rooftop bar",
+  "date": "2026-12-08T17:04:38+00:00",
+  "publisher": "Conde Nast Traveller",
+  "kind": "travel"
+ },
+ {
+  "url": "https://www.vogue.com/article/courthouse-wedding-dresses",
+  "title": "The Best Courthouse Wedding Dresses and Sets for a Picture-Perfect Civil Ceremony",
+  "summary": "From minimal midis to sleek blazer dresses and sets, these are the best courthouse wedding dresses and two-piece ensembles to shop for a civil ceremony.",
+  "date": "2026-12-08T16:56:28+00:00",
+  "publisher": "Vogue",
+  "kind": "luxury"
+ },
+ {
   "url": "https://www.harpersbazaar.com/celebrity/latest/a74639706/miley-cyrus-maxx-morando-first-date-night-post-wedding-photos/",
   "title": "Miley Cyrus and Maxx Morando Step Out for Their First Date Night Since Their Wedding",
   "summary": "And the moment served as a sweet nod to Miley’s mom",
@@ -24,6 +48,15 @@
   "kind": "travel"
  },
  {
+  "url": "https://www.msn.com/en-in/money/economy/how-indians-pay-for-weddings-81-use-savings-as-average-budget-hits-rs-41-lakh/ar-AA2j7iSz",
+  "title": "How Indians pay for weddings: 81% use savings as average budget hits Rs 41 lakh",
+  "summary": "Drawing on over 1.4 lakh data points from platform enquiries, couple and vendor surveys, and social media responses, the study finds that households spend an average of 11.5 months of income on ...",
+  "date": "2026-12-08T07:47:55+00:00",
+  "publisher": "NDTV Profit on MSN",
+  "kind": "news",
+  "query": "destination wedding"
+ },
+ {
   "url": "https://www.msn.com/en-in/news/other/indians-spend-nearly-a-years-income-on-weddings-average-cost-rs-409-lakh-report/ar-AA2j6QEF",
   "title": "Indians Spend Nearly A Year's Income On Weddings, Average Cost Rs 40.9 Lakh: Report",
   "summary": "For many families, getting married can mean putting nearly an entire year's household income into a few days of celebrations.",
@@ -38,6 +71,15 @@
   "summary": "For many families, getting married can mean putting nearly an entire year's household income into a few days of celebrations.",
   "date": "2026-12-08T06:56:22+00:00",
   "publisher": "NDTV on MSN",
+  "kind": "news",
+  "query": "wedding guests cost"
+ },
+ {
+  "url": "https://www.ndtv.com/business-news/indians-spend-nearly-a-years-income-on-weddings-average-cost-rs-40-9-lakh-12435712",
+  "title": "Indians Spend Nearly A Year's Income On Weddings, Average Cost Rs 40.9 Lakh: Report",
+  "summary": "For many families, getting married can mean putting nearly an entire year's household income into a few days of celebrations.",
+  "date": "2026-12-08T06:56:00+00:00",
+  "publisher": "NDTV",
   "kind": "news",
   "query": "wedding guests cost"
  },
@@ -97,6 +139,15 @@
  },
  {
   "url": "https://www.msn.com/en-in/lifestyle/other/average-indian-wedding-costs-rs-40-9-lakh-in-2026-here-s-how-couples-are-spending/ar-AA2j5Jyq",
+  "title": "Average Indian wedding costs Rs 40.9 lakh in 2026; here's how couples are spending",
+  "summary": "The average Indian wedding budget has risen to Rs 40.9 lakh in 2026. From staycation weddings to perfume bars, explore India's evolving wedding trends.",
+  "date": "2026-12-07T23:14:22+00:00",
+  "publisher": "News9Live on MSN",
+  "kind": "news",
+  "query": "destination wedding trend"
+ },
+ {
+  "url": "https://www.msn.com/en-in/news/other/average-indian-wedding-costs-rs-409-lakh-in-2026-here-s-how-couples-are-spending/ar-AA2j5Jyq",
   "title": "Average Indian wedding costs Rs 40.9 lakh in 2026; here's how couples are spending",
   "summary": "The average Indian wedding budget has risen to Rs 40.9 lakh in 2026. From staycation weddings to perfume bars, explore India's evolving wedding trends.",
   "date": "2026-12-07T23:14:22+00:00",
@@ -543,6 +594,15 @@
  },
  {
   "url": "https://www.msn.com/en-in/lifestyle/other/the-big-fat-indian-wedding-time-to-trim-the-fat/ar-AA2iTmoB",
+  "title": "The big fat Indian wedding: Time to trim the fat?",
+  "summary": "India, Dec. 4 -- Namrata Kohli ...",
+  "date": "2026-12-04T14:31:00+00:00",
+  "publisher": "The Pioneer on MSN",
+  "kind": "news",
+  "query": "wedding season India"
+ },
+ {
+  "url": "https://www.msn.com/en-in/news/other/the-big-fat-indian-wedding-time-to-trim-the-fat/ar-AA2iTmoB",
   "title": "The big fat Indian wedding: Time to trim the fat?",
   "summary": "India, Dec. 4 -- Namrata Kohli ...",
   "date": "2026-12-04T14:31:00+00:00",
@@ -3812,6 +3872,15 @@
   "summary": "The future of the venue has been confirmed.",
   "date": "2026-11-19T03:01:00+00:00",
   "publisher": "Daily Express on MSN",
+  "kind": "news",
+  "query": "hospitality weddings"
+ },
+ {
+  "url": "https://www.express.co.uk/news/uk/2267558/historic-hotel-wedding-venue-administration",
+  "title": "Historic hotel and wedding venue gives huge update after falling into administration",
+  "summary": "A historic hotel and wedding venue has announced a significant update after falling into administration. Administrators were appointed earlier this month for Cross Hotels Limited.",
+  "date": "2026-11-19T03:01:00+00:00",
+  "publisher": "Daily Express",
   "kind": "news",
   "query": "hospitality weddings"
  },
@@ -7955,14 +8024,5 @@
   "publisher": "AOL",
   "kind": "news",
   "query": "wedding guests cost"
- },
- {
-  "url": "https://www.emirates247.com/entertainment/taylor-swift-wedding-dress-mystery-sparks-rush-among-bridal-brands-for-next-big-trend/4428",
-  "title": "Taylor Swift wedding dress mystery sparks rush among bridal brands for next big trend",
-  "summary": "New York/Hong Kong: Bridal fashion brands are preparing for a potential wave of demand inspired by Taylor Swift's yet-to-be-seen wedding dress, as retailers and designers anticipate that details of ...",
-  "date": "2026-08-10T20:42:00+00:00",
-  "publisher": "Emirates247",
-  "kind": "news",
-  "query": "wedding trends US"
  }
 ]
