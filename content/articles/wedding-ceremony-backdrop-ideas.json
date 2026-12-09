@@ -53,7 +53,68 @@
  "series": "Journal",
  "date": "2026-12-09T02:03",
  "updated": "2026-12-09T02:03",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Holy_Trinity,_Quebec_city,_Canada_001.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "file": "media/wedding-ceremony-backdrop-ideas/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Interior view of the Cathedral of the Holy Trinity with white vaulted ceilings, wooden pews, and columns.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@d54b13c35a14cdba3f12c92d0d0260c1017b91e8/media/wedding-ceremony-backdrop-ideas/cover.webp"
+  },
+  {
+   "credit": "Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Museo_de_la_Catedral_de_Quito,_Quito,_Ecuador,_2015-07-22,_DD_91-93_HDR.JPG",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-ceremony-backdrop-ideas/1.webp",
+   "width": 1600,
+   "height": 975,
+   "alt": "A long historic hall with wood-paneled walls, paintings of bishops, and parquet floors leading to a distant doorway.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@d54b13c35a14cdba3f12c92d0d0260c1017b91e8/media/wedding-ceremony-backdrop-ideas/1.webp"
+  },
+  {
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_St.-Paulus-Dom,_n%C3%B6rdliches_Seitenschiff_--_2019_--_3934-8.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-ceremony-backdrop-ideas/2.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Stained glass windows and intricate stone reliefs inside Münster cathedral.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@d54b13c35a14cdba3f12c92d0d0260c1017b91e8/media/wedding-ceremony-backdrop-ideas/2.webp"
+  },
+  {
+   "credit": "Photo: w_lemay, CC BY-SA 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Sanctuary,_Fourth_Presbyterian_Church,_Michigan_Avenue,_Streeterville,_Chicago,_IL_-_54195905014.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "file": "media/wedding-ceremony-backdrop-ideas/3.webp",
+   "width": 1600,
+   "height": 1200,
+   "alt": "A low-angle interior view of a historic church sanctuary featuring soaring stone arches, stained glass windows, and a pipe organ.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@d54b13c35a14cdba3f12c92d0d0260c1017b91e8/media/wedding-ceremony-backdrop-ideas/3.webp"
+  },
+  {
+   "credit": "Photo: w_lemay, CC BY-SA 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Narthex,_Fourth_Presbyterian_Church,_Michigan_Avenue,_Streeterville,_Chicago,_IL.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "file": "media/wedding-ceremony-backdrop-ideas/4.webp",
+   "width": 1600,
+   "height": 2133,
+   "alt": "A low-angle shot of the vaulted stone ceiling and archways inside Fourth Presbyterian Church in Chicago.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@d54b13c35a14cdba3f12c92d0d0260c1017b91e8/media/wedding-ceremony-backdrop-ideas/4.webp"
+  }
+ ],
  "categories": [
   "wedding-flowers-and-decor",
   "wedding-ceremony"
