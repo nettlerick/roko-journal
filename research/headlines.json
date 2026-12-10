@@ -49,12 +49,6 @@
  },
  {
   "query": "wedding trends",
-  "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
-  "publisher": "The Irish News",
-  "date": "2026-12-05T06:00:01+00:00"
- },
- {
-  "query": "wedding trends",
   "headline": "The biggest floral trends for 2027: Flowers as art",
   "publisher": "FloralDaily",
   "date": "2026-12-03T13:41:26+00:00"
@@ -70,6 +64,12 @@
   "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
   "publisher": "Brides",
   "date": "2026-11-13T08:00:00+00:00"
+ },
+ {
+  "query": "wedding trends",
+  "headline": "Best wedding venues in Leeds: 9 must-see venues for every kind of celebration",
+  "publisher": "SquareMeal",
+  "date": "2026-11-25T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
@@ -211,81 +211,9 @@
  },
  {
   "query": "viral wedding TikTok",
-  "headline": "Video; Burna Boy, Mama Burna light up Lagos wedding floor",
-  "publisher": "Galaxy Television",
-  "date": "2026-11-29T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-  "publisher": "SquareMeal",
-  "date": "2026-11-30T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
-  "publisher": "Vogue",
-  "date": "2026-12-05T16:05:53+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Distraction free weddings are a big trend right now. 'Hilarious' SNL sketch reveals the big downside",
-  "publisher": "Amateur Photographer",
-  "date": "2026-11-14T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Miley Cyrus Debuts Her Sculptural Wedding Band—Jewelers Explain the Design",
-  "publisher": "ELLE",
-  "date": "2026-11-24T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
-  "publisher": "Who What Wear",
-  "date": "2026-12-03T07:24:06+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
-  "publisher": "Thursd",
-  "date": "2026-11-18T11:47:06+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Apparently We're Wearing Lingerie on Our Feet Now",
-  "publisher": "PureWow",
-  "date": "2026-11-13T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "The Message Miley Cyrus’ ‘Streamlined, Sensual’ Wedding Dress Is Sending, According to a Designer",
-  "publisher": "TODAY.com",
-  "date": "2026-11-25T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Bianca Remembers Late Husband Odumegwu-Ojukwu On 32nd Wedding Anniversary",
-  "publisher": "TVC News",
-  "date": "2026-11-12T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Top 10 Trending Songs on Instagram This Week | Dec. 2nd, 2026",
-  "publisher": "Metricool",
-  "date": "2026-12-02T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Australian couple go viral after wedding on cable car roof",
-  "publisher": "The Indian Express",
-  "date": "2026-11-29T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Celebrity weddings 2026: All the stars who got married this year",
-  "publisher": "Page Six",
-  "date": "2026-11-22T08:00:00+00:00"
+  "headline": "A 29 year old spent $680 on a Sony camcorder and $290 on a website; her wedding side hustle generated $36",
+  "publisher": "The Times of India",
+  "date": "2026-12-09T20:25:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -331,9 +259,9 @@
  },
  {
   "query": "Pinterest wedding trends",
-  "headline": "The trends that will define 2027, according to Pinterest",
-  "publisher": "nss magazine",
-  "date": "2026-12-09T16:47:21+00:00"
+  "headline": "Pinterest predicts 2027's top food, fashion and lifestyle trends",
+  "publisher": "RTE.ie",
+  "date": "2026-12-09T18:56:09+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -343,9 +271,9 @@
  },
  {
   "query": "Pinterest wedding trends",
-  "headline": "Pinterest predicts 2027's top food, fashion and lifestyle trends",
-  "publisher": "RTE.ie",
-  "date": "2026-12-09T18:39:24+00:00"
+  "headline": "Charity Lawson’s Wedding Style",
+  "publisher": "The New York Times",
+  "date": "2026-12-08T21:17:02+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -397,12 +325,6 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "With this ring: Stonehenge to become wedding venue",
-  "publisher": "The Telegraph",
-  "date": "2026-12-07T06:22:00+00:00"
- },
- {
-  "query": "luxury wedding venue opening",
   "headline": "Stonehenge to become wedding venue from next year",
   "publisher": "London Evening Standard",
   "date": "2026-12-07T00:04:17+00:00"
@@ -432,6 +354,12 @@
   "date": "2026-11-19T08:00:00+00:00"
  },
  {
+  "query": "luxury wedding venue opening",
+  "headline": "Historic Scottish estate to double wedding business with second venue purchase",
+  "publisher": "Deadline News",
+  "date": "2026-12-07T10:53:06+00:00"
+ },
+ {
   "query": "destination wedding trend",
   "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
   "publisher": "SquareMeal",
@@ -451,6 +379,12 @@
  },
  {
   "query": "destination wedding trend",
+  "headline": "The Hottest Destination Wedding of 2027: Stonehenge",
+  "publisher": "The New York Times",
+  "date": "2026-12-07T12:14:32+00:00"
+ },
+ {
+  "query": "destination wedding trend",
   "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
   "publisher": "Brides",
   "date": "2026-11-13T08:00:00+00:00"
@@ -463,15 +397,15 @@
  },
  {
   "query": "destination wedding trend",
-  "headline": "Couples looking for a monumental wedding vibe will have the chance to get married at one of the world's most famous sites -- inside the stone circle at Stonehenge.",
-  "publisher": "Facebook",
-  "date": "2026-12-08T19:47:08+00:00"
+  "headline": "How to Host a Destination Wedding That Everyone Will Enjoy",
+  "publisher": "The New York Times",
+  "date": "2026-12-07T08:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
-  "headline": "Indian couples spend nearly a year’s household income on weddings",
-  "publisher": "Media India Group",
-  "date": "2026-12-07T12:45:21+00:00"
+  "headline": "Couples looking for a monumental wedding vibe will have the chance to get married at one of the world's most famous sites -- inside the stone circle at Stonehenge.",
+  "publisher": "Facebook",
+  "date": "2026-12-08T19:47:08+00:00"
  },
  {
   "query": "destination wedding trend",
@@ -496,12 +430,6 @@
   "headline": "BW TRAVEL unveils latest issue - special edition on weddings & romance",
   "publisher": "Exchange4Media",
   "date": "2026-11-16T08:00:00+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "Six key bridal trends for 2027",
-  "publisher": "echo live",
-  "date": "2026-11-12T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -531,13 +459,19 @@
   "query": "wedding venue hotel opening",
   "headline": "Hotel near Helensburgh ‘in administration’ as bookings cancelled",
   "publisher": "Helensburgh Advertiser",
-  "date": "2026-12-01T10:28:59+00:00"
+  "date": "2026-12-01T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
   "headline": "People invited to attend Regency Grand Venue’s opening Christmas night",
   "publisher": "Greater Birmingham Chambers of Commerce",
   "date": "2026-12-09T05:22:59+00:00"
+ },
+ {
+  "query": "wedding venue hotel opening",
+  "headline": "Hotel and wedding venue near Reading closes after 33 years",
+  "publisher": "Reading Chronicle",
+  "date": "2026-11-26T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -565,12 +499,6 @@
  },
  {
   "query": "wedding venue hotel opening",
-  "headline": "How to Host a Destination Wedding That Everyone Will Enjoy",
-  "publisher": "The New York Times",
-  "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "wedding venue hotel opening",
   "headline": "Summit Hotels opens 32-room property in Rishikesh, targets wedding and leisure demand",
   "publisher": "ET TravelWorld",
   "date": "2026-11-16T08:00:00+00:00"
@@ -580,6 +508,12 @@
   "headline": "New Report Reveals UK Music Industry Generates Record £8.4 Billion for UK Economy",
   "publisher": "Event Industry News",
   "date": "2026-11-17T08:00:00+00:00"
+ },
+ {
+  "query": "events industry UK",
+  "headline": "MPs warn UK events industry risks losing world status unless red tape is cut",
+  "publisher": "Business Live",
+  "date": "2026-11-25T08:00:00+00:00"
  },
  {
   "query": "events industry UK",
@@ -625,6 +559,12 @@
  },
  {
   "query": "events industry UK",
+  "headline": "UK Events Sector Sees Surge in Mid-Career Switchers From Marketing, HR, and Hospitality, Reports Event Academy",
+  "publisher": "EIN Presswire",
+  "date": "2026-12-08T20:51:00+00:00"
+ },
+ {
+  "query": "events industry UK",
   "headline": "Rethinking Water UK 2026",
   "publisher": "Water Magazine",
   "date": "2026-11-17T08:00:00+00:00"
@@ -636,16 +576,10 @@
   "date": "2026-12-02T09:12:23+00:00"
  },
  {
-  "query": "events industry UK",
-  "headline": "Fast-growing UK location technology company Crowd Connected appoints former MapsPeople CMO to accelerate global events business",
-  "publisher": "Event Industry News",
-  "date": "2026-11-17T08:00:00+00:00"
- },
- {
-  "query": "events industry UK",
-  "headline": "UK Events Sector Sees Surge in Mid-Career Switchers From Marketing, HR, and Hospitality, Reports Event Academy",
-  "publisher": "The National Law Review",
-  "date": "2026-12-08T22:40:39+00:00"
+  "query": "wedding survey UK",
+  "headline": "Julie Perry: how the Rooney wedding planner got started",
+  "publisher": "Business Matters",
+  "date": "2026-12-08T08:19:11+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -703,6 +637,12 @@
  },
  {
   "query": "wedding costs",
+  "headline": "Chinese couples seek brand sponsorships to offset rising wedding costs",
+  "publisher": "South China Morning Post",
+  "date": "2026-11-18T08:00:00+00:00"
+ },
+ {
+  "query": "wedding costs",
   "headline": "Wedding planner's new global platform to help couples take stress out of the big day",
   "publisher": "Chester Standard",
   "date": "2026-12-07T14:26:36+00:00"
@@ -721,15 +661,9 @@
  },
  {
   "query": "wedding costs",
-  "headline": "Joey Graziadei Admits He’s Been Shocked by Sky-High Wedding Costs as Someone Who Is ‘Dangerously Frugal’",
-  "publisher": "People.com",
-  "date": "2026-11-12T08:00:00+00:00"
- },
- {
-  "query": "wedding costs",
-  "headline": "How to Host a Destination Wedding That Everyone Will Enjoy",
-  "publisher": "The New York Times",
-  "date": "2026-12-07T08:00:00+00:00"
+  "headline": "30,000-yen wedding gift not enough? Rising costs put pressure on newlyweds in Japan",
+  "publisher": "毎日新聞",
+  "date": "2026-12-09T22:04:08+00:00"
  },
  {
   "query": "wedding costs",
@@ -739,15 +673,15 @@
  },
  {
   "query": "wedding costs",
-  "headline": "Say 'I do' at Stonehenge after custodians of the ancient stones open site to wedding ceremonies",
-  "publisher": "AP News",
-  "date": "2026-12-07T18:57:00+00:00"
+  "headline": "Joey Graziadei Admits He’s Been Shocked by Sky-High Wedding Costs as Someone Who Is ‘Dangerously Frugal’",
+  "publisher": "People.com",
+  "date": "2026-11-12T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
-  "headline": "Chinese couples seek brand sponsorships to tackle rising wedding costs, planning fatigue",
-  "publisher": "The Star",
-  "date": "2026-11-19T08:00:00+00:00"
+  "headline": "Say 'I do' at Stonehenge after custodians of the ancient stones open site to wedding ceremonies",
+  "publisher": "AP News",
+  "date": "2026-12-07T18:57:00+00:00"
  },
  {
   "query": "wedding costs",
@@ -757,14 +691,14 @@
  },
  {
   "query": "wedding costs",
-  "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
-  "publisher": "Brides",
-  "date": "2026-11-13T08:00:00+00:00"
+  "headline": "How to Host a Destination Wedding That Everyone Will Enjoy",
+  "publisher": "The New York Times",
+  "date": "2026-12-07T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
-  "headline": "Destination wedding costs in India: A look at budgets and expenses",
-  "publisher": "CNBC TV18",
-  "date": "2026-12-06T06:07:57+00:00"
+  "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
+  "publisher": "Brides",
+  "date": "2026-11-13T08:00:00+00:00"
  }
 ]
