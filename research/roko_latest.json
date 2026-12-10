@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T02:01:57+00:00",
+ "generated": "2026-12-10T16:45:59+00:00",
  "stats": {
   "period": "November 2026",
   "searches": 5,
@@ -17,8 +17,13 @@
  },
  "current_month": {
   "period": "December 2026",
-  "searches": 0,
-  "searches_by_category": [],
+  "searches": 6,
+  "searches_by_category": [
+   {
+    "category": "Videographers",
+    "searches": 6
+   }
+  ],
   "searches_by_place": [],
   "searches_by_guest_count": [],
   "searches_by_event_month": [],
