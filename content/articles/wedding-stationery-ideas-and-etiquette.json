@@ -46,7 +46,56 @@
  "series": "Journal",
  "date": "2026-12-10T16:49",
  "updated": "2026-12-10T16:49",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Ezaproszeniaslubne, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Wedding_Invitations.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-stationery-ideas-and-etiquette/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Wedding invitations and stationery",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@23bd6046f0e9cd15504b23d14a5268a142172c90/media/wedding-stationery-ideas-and-etiquette/cover.webp"
+  },
+  {
+   "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Reading_materials_on_a_desk_with_glasses_a_pen_and_an_apple_nearby.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/wedding-stationery-ideas-and-etiquette/1.webp",
+   "width": 1600,
+   "height": 1068,
+   "alt": "Notebook and pen on a planning desk",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@23bd6046f0e9cd15504b23d14a5268a142172c90/media/wedding-stationery-ideas-and-etiquette/1.webp"
+  },
+  {
+   "credit": "Photo: seier+seier, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Interior._hans_christian_hansen,_architect-_tagensbo_kirke_-_church,_copenhagen_1966-1970._(14664718136).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/wedding-stationery-ideas-and-etiquette/2.webp",
+   "width": 1600,
+   "height": 1786,
+   "alt": "Interior view of Tagensbo Kirke in Copenhagen, featuring wooden ceiling, pendant lights and rows of chairs.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@23bd6046f0e9cd15504b23d14a5268a142172c90/media/wedding-stationery-ideas-and-etiquette/2.webp"
+  },
+  {
+   "credit": "Photo: Riversdale Estate, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Riversdale_Estate_garden_urns_and_pathway_with_38ha_vineyard_beyond_2016.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/wedding-stationery-ideas-and-etiquette/3.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "A wide shot of a stone patio with white planters and decorative urns overlooking a vineyard, lake, and mountains.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@23bd6046f0e9cd15504b23d14a5268a142172c90/media/wedding-stationery-ideas-and-etiquette/3.webp"
+  }
+ ],
  "categories": [
   "wedding-stationery"
  ]
