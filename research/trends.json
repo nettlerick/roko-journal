@@ -1,5 +1,11 @@
 [
  {
+  "geo": "IN",
+  "search": "samajwadi party",
+  "date": "2026-12-11T12:00:00-08:00",
+  "context": ""
+ },
+ {
   "geo": "AE",
   "search": "bharatiya janata party",
   "date": "2026-12-08T02:40:00-08:00",
