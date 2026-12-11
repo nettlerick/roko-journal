@@ -53,7 +53,68 @@
  "series": "Journal",
  "date": "2026-12-11T02:03",
  "updated": "2026-12-11T02:03",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Dining_setup_at_a_restaurant_with_glasses_and_utensils_on_tables.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/wedding-dessert-table-ideas/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Dinner table set for guests",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@637df807cff5ab7db24228e4341d70a84df556a2/media/wedding-dessert-table-ideas/cover.webp"
+  },
+  {
+   "credit": "Photo: Category:Government of the United States Virgin Islands, Public domain, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:USVI_IMG_5202_-_Minimalist_desk_with_colorful_pencils_in_a_cardboard_holder_a_cup_holding_pens_and_scissors_and_a_notebook_with_botanical_patterns_all_under_soft_light.jpg",
+   "license": "Public domain",
+   "license_url": "",
+   "file": "media/wedding-dessert-table-ideas/1.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Notebook and pen on a planning desk",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@637df807cff5ab7db24228e4341d70a84df556a2/media/wedding-dessert-table-ideas/1.webp"
+  },
+  {
+   "credit": "Photo: Julien.scavini, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Muscadet_wine_bottle.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-dessert-table-ideas/2.webp",
+   "width": 1600,
+   "height": 2133,
+   "alt": "Drinks served at a table",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@637df807cff5ab7db24228e4341d70a84df556a2/media/wedding-dessert-table-ideas/2.webp"
+  },
+  {
+   "credit": "Photo: Vivaystn, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Wearing_of_engagement_ring.JPG",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-dessert-table-ideas/3.webp",
+   "width": 1600,
+   "height": 1064,
+   "alt": "Wedding rings",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@637df807cff5ab7db24228e4341d70a84df556a2/media/wedding-dessert-table-ideas/3.webp"
+  },
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Entrance_lobby_of_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-dessert-table-ideas/4.webp",
+   "width": 1600,
+   "height": 1010,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@637df807cff5ab7db24228e4341d70a84df556a2/media/wedding-dessert-table-ideas/4.webp"
+  }
+ ],
  "categories": [
   "wedding-desserts",
   "wedding-cakes"
