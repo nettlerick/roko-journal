@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:04:04+00:00",
+ "generated": "2026-12-11T18:02:00+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -7457,7 +7457,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-11T02:01+00:00",
+  "generated": "2026-12-11T18:01+00:00",
   "rising_searches": {
    "date": "2026-12-07",
    "compared_with": "2026-11-30",
@@ -10760,6 +10760,175 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.tatler.com/article/lady-sarah-chatto-the-princess-of-wales-christmas-carol-concert",
+    "title": "Lady Sarah Chatto quietly supports the Princess of Wales at her Together at Christmas carol concert",
+    "summary": "Though she prefers to keep her royal life under the radar, Lady Sarah has joined the Firm for a number of high-profile engagements this year",
+    "date": "2026-12-11T17:15:45+00:00",
+    "publisher": "Tatler",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.tatler.com/article/family-first-the-middletons-step-out-to-support-the-princess-of-wales-for-together-at-christmas-in-a-rare-royal-engagement",
+    "title": "Family first: Carole Middleton leads a family reunion to support the Princess of Wales for Together at Christmas in a rare joint royal engagement",
+    "summary": "James, Michael, Pippa, and Carole Middleton joined royals and A-listers at Catherine's annual carol service",
+    "date": "2026-12-11T16:55:27+00:00",
+    "publisher": "Tatler",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.hospitalitynet.org/casestudy/4136019/the-grand-york-drives-446k-with-unified-guest-data",
+    "title": "The Grand, York drives £446K with unified guest data",
+    "summary": "The Grand, York integrated spa and dining data into Revinate Core to build unified guest profiles, enabling targeted email campaigns that generated £446K in attributed revenue.",
+    "date": "2026-12-11T16:46:22+00:00",
+    "publisher": "Hospitality Net",
+    "kind": "travel"
+   },
+   {
+    "url": "https://www.hospitalitynet.org/casestudy/4136018/how-the-point-hotel-drove-over-aud-460k-through-data-activation-with-sevenrooms-revinate",
+    "title": "How The Point Hotel drove over AUD 460K through data activation with SevenRooms & Revinate",
+    "summary": "The Point Hotel Brisbane unified SevenRooms dining data with Revinate's CDP, generating AUD 464K in room revenue across 7 campaigns without discounting rates.",
+    "date": "2026-12-11T16:44:13+00:00",
+    "publisher": "Hospitality Net",
+    "kind": "travel"
+   },
+   {
+    "url": "https://www.townandcountrymag.com/society/tradition/a74675939/meghan-markle-uniqlo-clare-waight-keller-december-2026-photos/",
+    "title": "Meghan Markle Wears Uniqlo Look by Her Wedding Dress Designer for Invictus Games Outing",
+    "summary": "The Duchess of Sussex chose a navy dress from Clare Waight Keller’s Uniqlo:C collection.",
+    "date": "2026-12-11T14:14:20+00:00",
+    "publisher": "Town & Country",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.tatler.com/article/queen-mary-of-denmark-hospital-queen-margrethe-engagement",
+    "title": "Queen Mary of Denmark returns to the hospital that cared for her mother-in-law, Queen Margrethe, for an emotional engagement",
+    "summary": "The much-loved royal was at the hospital to support a charity that provides social opportunities to young cancer patients",
+    "date": "2026-12-11T13:50:44+00:00",
+    "publisher": "Tatler",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.tatler.com/article/queen-camilla-new-equerry-major-rob-treasure-christmas",
+    "title": "Meet Queen Camilla's new ‘hot equerry’: how Major Rob Treasure won the hearts of royal watchers",
+    "summary": "Major Treasure, indeed! After saying goodbye to Ollie Plunket, Queen Camilla has hired a new equerry who has racked up an impressive fan base and delivered a Disney Prince-worthy showing at Her Majesty's Christmas party",
+    "date": "2026-12-11T13:48:01+00:00",
+    "publisher": "Tatler",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.townandcountrymag.com/style/jewelry-and-watches/a74480495/tiffany-sixteen-stone-ring-schlumberger-archive/",
+    "title": "Tiffany Looks to Its Schlumberger Archives for Its New Sixteen Stone Ring",
+    "summary": "One of jewelry’s greatest platonic love stories inspires a new collection of engagement rings.",
+    "date": "2026-12-11T13:00:00+00:00",
+    "publisher": "Town & Country",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.hospitalitynet.org/news/4136012/2026-us-hotels-led-on-rate-and-guests-spent-more-once-they-arrived",
+    "title": "2026: US hotels led on rate and guests spent more once they arrived",
+    "summary": "Mews data from 1,781 hotels shows US ADR rose 9.7% in 2026 while occupancy fell 1.8%, with hotels using Mews RMS capturing stronger ancillary revenue during the FIFA World Cup.",
+    "date": "2026-12-11T11:45:58+00:00",
+    "publisher": "Hospitality Net",
+    "kind": "travel"
+   },
+   {
+    "url": "https://www.tatler.com/article/prince-george-princess-marina-royal-wedding-anniversary-birthday",
+    "title": "The first ever royal celebrities? How Prince George, Duke of Kent, and Princess Marina's love story revolutionised the House of Windsor – and invented the royal wave",
+    "summary": "Ahead of the anniversary of Princess Marina's birth, Tatler looks back on what might be the most impactful royal wedding in modern British history",
+    "date": "2026-12-11T09:36:35+00:00",
+    "publisher": "Tatler",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.msn.com/en-in/news/other/planning-a-wedding-in-india-costs-now-equal-115-months-of-household-income-here-s-how-couples-can-budget-wisely/ar-AA2jmx7o",
+    "title": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
+    "summary": "The average Indian wedding costs ₹40.9 lakh, equal to 11.5 months of household income, according to a WedMeGood report. Here’s how couples can set a realistic budget, prioritise expenses and manage ...",
+    "date": "2026-12-11T09:00:12+00:00",
+    "publisher": "Mint on MSN",
+    "kind": "news",
+    "query": "wedding guests cost"
+   },
+   {
+    "url": "https://www.msn.com/en-in/money/personal-finance/planning-a-wedding-in-india-costs-now-equal-11-5-months-of-household-income-here-s-how-couples-can-budget-wisely/ar-AA2jmx7o",
+    "title": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
+    "summary": "The average Indian wedding costs ₹40.9 lakh, equal to 11.5 months of household income, according to a WedMeGood report. Here’s how couples can set a realistic budget, prioritise expenses and manage ...",
+    "date": "2026-12-11T09:00:12+00:00",
+    "publisher": "Mint on MSN",
+    "kind": "news",
+    "query": "wedding guests cost"
+   },
+   {
+    "url": "https://www.hospitalitynet.org/opinion/4135883/the-rise-of-experiential-campaigns-why-hotels-are-marketing-moments-more-intentionally",
+    "title": "The Rise of Experiential Campaigns: Why Hotels are Marketing Moments More Intentionally",
+    "summary": "Hotels are shifting marketing focus from rooms to experiences, using events, cultural partnerships, and creator-driven content to drive differentiation, emotional connection, and organic storytelling.",
+    "date": "2026-12-11T08:00:00+00:00",
+    "publisher": "Hospitality Net",
+    "kind": "travel"
+   },
+   {
+    "url": "https://www.msn.com/en-gb/lifestyle/other/sixpenny-bridal-in-clitheroe-wins-north-west-regional-title-in-wedding-industry-awards-2027/ar-AA2jmdwj",
+    "title": "Sixpenny Bridal in Clitheroe wins North West regional title in Wedding Industry Awards 2027",
+    "summary": "Double achievement for Clitheroe based bridal shop less than two years after opening ...",
+    "date": "2026-12-11T05:08:42+00:00",
+    "publisher": "Burnley Express on MSN",
+    "kind": "news",
+    "query": "wedding industry UK"
+   },
+   {
+    "url": "https://www.msn.com/en-gb/news/other/sixpenny-bridal-in-clitheroe-wins-north-west-regional-title-in-wedding-industry-awards-2027/ar-AA2jmdwj",
+    "title": "Sixpenny Bridal in Clitheroe wins North West regional title in Wedding Industry Awards 2027",
+    "summary": "Double achievement for Clitheroe based bridal shop less than two years after opening ...",
+    "date": "2026-12-11T05:08:42+00:00",
+    "publisher": "Burnley Express on MSN",
+    "kind": "news",
+    "query": "wedding industry UK"
+   },
+   {
+    "url": "https://www.msn.com/en-xl/africa/nigeria/dubai-reveals-how-old-non-muslims-must-be-before-getting-married/ar-AA2jl2cf",
+    "title": "Dubai reveals how old non-Muslims must be before getting married",
+    "summary": "Dubai offers civil marriage licences to non-Muslim residents in 24 hours, requiring both partners to be 21 or over and at least one to be a Dubai resident.",
+    "date": "2026-12-11T03:15:42+00:00",
+    "publisher": "Legit.ng on MSN",
+    "kind": "news",
+    "query": "Dubai wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-in/news/other/samsung-announces-wedding-season-offers-in-india-with-up-to-20-percent-cashback-free-soundbar/ar-AA2jlo2Y",
+    "title": "Samsung announces wedding season offers in India with up to 20 percent cashback, free soundbar",
+    "summary": "Samsung announced a new wedding season campaign in India on Friday. The South Korean tech conglomerate is offering discounts and benefits on its range of AI-powered home appliances and Vision AI ...",
+    "date": "2026-12-11T02:47:56+00:00",
+    "publisher": "Gadgets 360 on MSN",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
+    "url": "https://www.msn.com/en-in/lifestyle/other/samsung-announces-wedding-season-offers-in-india-with-up-to-20-percent-cashback-free-soundbar/ar-AA2jlo2Y",
+    "title": "Samsung announces wedding season offers in India with up to 20 percent cashback, free soundbar",
+    "summary": "Samsung announced a new wedding season campaign in India on Friday. The South Korean tech conglomerate is offering discounts and benefits on its range of AI-powered home appliances and Vision AI ...",
+    "date": "2026-12-11T02:47:56+00:00",
+    "publisher": "Gadgets 360 on MSN",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
+    "url": "https://www.msn.com/en-in/lifestyle/other/quote-of-the-day-by-james-baldwin/ar-AA2jklNl",
+    "title": "Quote of the Day by James Baldwin",
+    "summary": "James Baldwin's literature masterfully captures the complexities of love and the sensitivities tied to human relationships. He argues that we often construct emotional façades as safeguards against ...",
+    "date": "2026-12-10T23:24:00+00:00",
+    "publisher": "The Times of India on MSN",
+    "kind": "news",
+    "query": "luxury wedding venue"
+   },
+   {
+    "url": "https://www.vogue.in/content/jewelled-braids-and-mismatched-sets-are-among-the-biggest-bridal-jewellery-trends-for-2027",
+    "title": "Jewelled braids and mismatched sets are among the biggest Indian bridal jewellery trends for 2027",
+    "summary": "Traditional Indian ornaments take on new proportions as brides experiment with where and how they wear their jewellery ...",
+    "date": "2026-12-10T23:23:00+00:00",
+    "publisher": "Vogue India",
+    "kind": "news",
+    "query": "wedding trends"
+   },
+   {
     "url": "https://timesofindia.indiatimes.com/city/kolkata/soon-to-be-married-families-gear-up-for-this-seasons-last-big-fat-weddings/articleshow/136634454.cms",
     "title": "Soon-to-be-married, families gear up for this season’s last big fat weddings",
     "summary": "Ahead of the last auspicious day for hosting weddings this year on Monday (Dec 14), families are gearing up for the big fat celebrations on Friday (Dec 11) and Saturday (Dec 12) — the back-to-back ...",
@@ -10775,6 +10944,15 @@
     "date": "2026-12-10T15:55:25+00:00",
     "publisher": "Tatler",
     "kind": "luxury"
+   },
+   {
+    "url": "https://www.outlookmoney.com/personal-finance/modern-indian-couples-spend-a-years-income-to-spend-better-on-weddings-report",
+    "title": "Modern Indian Couples Spend A Year’s Income To Spend Better On Weddings: Report",
+    "summary": "An average Indian wedding expenditure is around Rs 41 lakh in 2026, whereas for a two-day destination wedding, it’s Rs 58 lakh. Modern couples are opting for non-alcoholic drink detox bars and perfume ...",
+    "date": "2026-12-10T15:18:00+00:00",
+    "publisher": "Outlook Money",
+    "kind": "news",
+    "query": "destination wedding"
    },
    {
     "url": "https://www.vogue.com/slideshow/billy-magnussen-and-erica-firestone-wedding",
@@ -11095,202 +11273,236 @@
     "publisher": "luxe.outlookindia",
     "kind": "news",
     "query": "wedding season India"
-   },
-   {
-    "url": "https://www.cntraveller.com/article/inside-conde-nast-traveller-gold-list-party-london-2026",
-    "title": "Inside Condé Nast Traveller's glittering Gold List party in London",
-    "summary": "Condé Nast Traveller celebrated its annual Gold List with a swanky event at The Peninsula London's rooftop bar",
-    "date": "2026-12-08T17:04:38+00:00",
-    "publisher": "Conde Nast Traveller",
-    "kind": "travel"
-   },
-   {
-    "url": "https://www.vogue.com/article/courthouse-wedding-dresses",
-    "title": "The Best Courthouse Wedding Dresses and Sets for a Picture-Perfect Civil Ceremony",
-    "summary": "From minimal midis to sleek blazer dresses and sets, these are the best courthouse wedding dresses and two-piece ensembles to shop for a civil ceremony.",
-    "date": "2026-12-08T16:56:28+00:00",
-    "publisher": "Vogue",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://www.harpersbazaar.com/celebrity/latest/a74639706/miley-cyrus-maxx-morando-first-date-night-post-wedding-photos/",
-    "title": "Miley Cyrus and Maxx Morando Step Out for Their First Date Night Since Their Wedding",
-    "summary": "And the moment served as a sweet nod to Miley’s mom",
-    "date": "2026-12-08T15:37:32+00:00",
-    "publisher": "Harper's Bazaar",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://www.socialmediatoday.com/news/pinterest-shares-2027-predictions/876755/",
-    "title": "Pinterest shares 2027 predictions",
-    "summary": "The Pinterest Predicts report highlights 21 trends that are likely to see momentum in the year ahead.",
-    "date": "2026-12-08T14:21:16-05:00",
-    "publisher": "Social Media Today",
-    "kind": "social"
-   },
-   {
-    "url": "https://www.hospitalitynet.org/news/4135918/business-travel-finishes-2026-stronger-than-expected-with-growth-set-to-continue-in-2027-according-to-new-gbta-poll",
-    "title": "Business Travel Finishes 2026 Stronger Than Expected, with Growth Set to Continue in 2027, According To New GBTA Poll",
-    "summary": "GBTA's Q4 2026 poll of 472 professionals finds business travel volume, spend and supplier revenue all beat earlier forecasts, with 65% of buyers expecting further growth in 2027 despite inflation and geopolitical concerns.",
-    "date": "2026-12-08T13:20:55+00:00",
-    "publisher": "Hospitality Net",
-    "kind": "travel"
-   },
-   {
-    "url": "https://www.hospitalitynet.org/report/4135908/new-investment-sets-the-stage-for-providences-next-growth-cycle",
-    "title": "New Investment Sets the Stage for Providence's Next Growth Cycle",
-    "summary": "Providence's hotel market posted RevPAR 20.7% above 2019 levels in 2025, with group demand growing and $84M+ in venue investments set to drive further event-led demand.",
-    "date": "2026-12-08T10:40:43+00:00",
-    "publisher": "Hospitality Net",
-    "kind": "travel"
-   },
-   {
-    "url": "https://www.msn.com/en-in/money/economy/how-indians-pay-for-weddings-81-use-savings-as-average-budget-hits-rs-41-lakh/ar-AA2j7iSz",
-    "title": "How Indians pay for weddings: 81% use savings as average budget hits Rs 41 lakh",
-    "summary": "Drawing on over 1.4 lakh data points from platform enquiries, couple and vendor surveys, and social media responses, the study finds that households spend an average of 11.5 months of income on ...",
-    "date": "2026-12-08T07:47:55+00:00",
-    "publisher": "NDTV Profit on MSN",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/indians-spend-nearly-a-years-income-on-weddings-average-cost-rs-409-lakh-report/ar-AA2j6QEF",
-    "title": "Indians Spend Nearly A Year's Income On Weddings, Average Cost Rs 40.9 Lakh: Report",
-    "summary": "For many families, getting married can mean putting nearly an entire year's household income into a few days of celebrations.",
-    "date": "2026-12-08T06:56:22+00:00",
-    "publisher": "NDTV on MSN",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/money/personal-finance/indians-spend-nearly-a-year-s-income-on-weddings-average-cost-rs-40-9-lakh-report/ar-AA2j6QEF",
-    "title": "Indians spend nearly a year's income on weddings, average cost Rs 40.9 lakh: report",
-    "summary": "For many families, getting married can mean putting nearly an entire year's household income into a few days of celebrations.",
-    "date": "2026-12-08T06:56:22+00:00",
-    "publisher": "NDTV on MSN",
-    "kind": "news",
-    "query": "wedding guests cost"
-   },
-   {
-    "url": "https://www.ndtv.com/business-news/indians-spend-nearly-a-years-income-on-weddings-average-cost-rs-40-9-lakh-12435712",
-    "title": "Indians Spend Nearly A Year's Income On Weddings, Average Cost Rs 40.9 Lakh: Report",
-    "summary": "For many families, getting married can mean putting nearly an entire year's household income into a few days of celebrations.",
-    "date": "2026-12-08T06:56:00+00:00",
-    "publisher": "NDTV",
-    "kind": "news",
-    "query": "wedding guests cost"
-   },
-   {
-    "url": "https://www.news18.com/photogallery/lifestyle/travel/forget-the-beach-these-wedding-destinations-bring-the-drama-10457411.html",
-    "title": "Forget The Beach, These Wedding Destinations Bring The Drama",
-    "summary": "From the African savannah and Moroccan gardens to Rajasthan's royal estates and Canada's mountain landscapes, explore extraordinary destinations for a wedding beyond the beach.",
-    "date": "2026-12-08T04:55:00+00:00",
-    "publisher": "News18",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.news9live.com/lifestyle/indian-wedding-trends-2026-average-wedding-budget-40-9-lakh-3031241",
-    "title": "Average Indian wedding costs Rs 40.9 lakh in 2026; here’s how couples are spending",
-    "summary": "The average Indian wedding budget has risen to Rs 40.9 lakh in 2026. From staycation weddings to perfume bars, explore India's evolving wedding trends.",
-    "date": "2026-12-08T04:44:00+00:00",
-    "publisher": "News9Live",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://timesofindia.indiatimes.com/life-style/travel/destinations/why-udaipur-and-rishikesh-are-attracting-attention-as-winter-wedding-destinations/articleshow/136558418.cms",
-    "title": "Why Udaipur and Rishikesh are attracting attention as winter wedding destinations",
-    "summary": "A new phenomenon of the perfect wedding is emerging, and more and more couples are opting for venues that help them make their wedding special and unique. There has been a trend of moving away from ...",
-    "date": "2026-12-08T03:12:00+00:00",
-    "publisher": "The Times of India",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/della-resorts-presents-an-extraordinary-destination-wedding-experience-in-the-heart-of-lonavala/ar-AA2j6U1o",
-    "title": "Della Resorts presents an extraordinary destination wedding experience in the heart of Lonavala",
-    "summary": "Destination weddings are becoming an opportunity for couples and families to create celebrations that go beyond the wedding ceremonies, bringing together memorable experiences, distinctive settings ...",
-    "date": "2026-12-08T03:07:30+00:00",
-    "publisher": "Newspoint on MSN",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/travel/honeymoons-and-getaways/della-resorts-presents-an-extraordinary-destination-wedding-experience-in-the-heart-of-lonavala/ar-AA2j6U1o",
-    "title": "Della Resorts presents an extraordinary destination wedding experience in the heart of Lonavala",
-    "summary": "Destination weddings are becoming an opportunity for couples and families to create celebrations that go beyond the wedding ceremonies, bringing together memorable experiences, distinctive settings ...",
-    "date": "2026-12-08T03:07:30+00:00",
-    "publisher": "Newspoint on MSN",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.vogue.in/content/getting-married-in-2027-these-are-the-bridal-outfit-trends-worth-bookmarking",
-    "title": "Getting married in 2027? These are the bridal outfit trends worth bookmarking",
-    "summary": "Between couture collections and Vogue’s real weddings, this year offered fresh ideas for everything from the cut of a lehenga to the embroidery ...",
-    "date": "2026-12-08T02:19:00+00:00",
-    "publisher": "Vogue India",
-    "kind": "news",
-    "query": "wedding trends"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/average-indian-wedding-costs-rs-409-lakh-in-2026-heres-how-couples-are-spending/ar-AA2j5Jyq",
-    "title": "Average Indian wedding costs Rs 40.9 lakh in 2026; here's how couples are spending",
-    "summary": "The average Indian wedding budget has risen to Rs 40.9 lakh in 2026. From staycation weddings to perfume bars, explore India's evolving wedding trends.",
-    "date": "2026-12-07T23:14:22+00:00",
-    "publisher": "News9Live on MSN",
-    "kind": "news",
-    "query": "destination wedding trend"
-   },
-   {
-    "url": "https://www.msn.com/en-in/lifestyle/other/average-indian-wedding-costs-rs-40-9-lakh-in-2026-here-s-how-couples-are-spending/ar-AA2j5Jyq",
-    "title": "Average Indian wedding costs Rs 40.9 lakh in 2026; here's how couples are spending",
-    "summary": "The average Indian wedding budget has risen to Rs 40.9 lakh in 2026. From staycation weddings to perfume bars, explore India's evolving wedding trends.",
-    "date": "2026-12-07T23:14:22+00:00",
-    "publisher": "News9Live on MSN",
-    "kind": "news",
-    "query": "destination wedding trend"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/average-indian-wedding-costs-rs-409-lakh-in-2026-here-s-how-couples-are-spending/ar-AA2j5Jyq",
-    "title": "Average Indian wedding costs Rs 40.9 lakh in 2026; here's how couples are spending",
-    "summary": "The average Indian wedding budget has risen to Rs 40.9 lakh in 2026. From staycation weddings to perfume bars, explore India's evolving wedding trends.",
-    "date": "2026-12-07T23:14:22+00:00",
-    "publisher": "News9Live on MSN",
-    "kind": "news",
-    "query": "destination wedding trend"
-   },
-   {
-    "url": "https://www.msn.com/en-in/money/economy/average-indian-wedding-costs-rs-40-9-lakh-in-2026-here-s-how-couples-are-spending/ar-AA2j5Jyq",
-    "title": "Average Indian wedding costs Rs 40.9 lakh in 2026; here's how couples are spending",
-    "summary": "The average Indian wedding budget has risen to Rs 40.9 lakh in 2026. From staycation weddings to perfume bars, explore India's evolving wedding trends.",
-    "date": "2026-12-07T23:14:22+00:00",
-    "publisher": "News9Live on MSN",
-    "kind": "news",
-    "query": "wedding guests cost"
-   },
-   {
-    "url": "https://skift.com/2026/12/07/allegiant-targets-more-credit-card-revenue-says-expedia-deal-added-15-million/",
-    "title": "Allegiant Targets More Credit Card Revenue, Says Expedia Deal Added $15 Million",
-    "summary": "Allegiant's path to mid-teens margins depends more on its credit card than on its fares.",
-    "date": "2026-12-07T21:44:21+00:00",
-    "publisher": "Skift",
-    "kind": "travel"
    }
   ],
   "headlines": [
    {
-    "query": "Pinterest wedding trends",
+    "query": "wedding industry",
+    "headline": "National Wedding Industry Awards 2026: a night at the Culloden for NI’s wedding trade",
+    "publisher": "LoveBelfast",
+    "date": "2026-11-19T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Calderdale wedding venue celebrates success at Wedding Industry Awards",
+    "publisher": "Halifax Courier",
+    "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Birmingham bride says disabled people lack representation in weddings",
+    "publisher": "BBC",
+    "date": "2026-11-29T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Wedding industry representatives raise funds for children's hospital at annual gala",
+    "publisher": "Euronews.com",
+    "date": "2026-11-15T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Drenagh Estate wins two awards at National Wedding Industry Awards 2026",
+    "publisher": "www.limavadynow.co.uk",
+    "date": "2026-12-03T14:28:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Margate wedding cake designer takes top regional title at industry awards",
+    "publisher": "The Isle of Thanet News",
+    "date": "2026-11-26T16:05:45+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Cowdray celebrates highly commended award at Wedding Industry Awards",
+    "publisher": "SussexWorld",
+    "date": "2026-12-01T13:47:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Carrickfergus husband and wife team celebrate success at National Wedding Industry Awards of Northern Ireland",
+    "publisher": "NorthernIrelandWorld",
+    "date": "2026-11-17T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Yeovil wedding planner wins South West award after bold rebrand",
+    "publisher": "Somerset County Gazette",
+    "date": "2026-12-10T05:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
+    "publisher": "Keighley News",
+    "date": "2026-12-05T03:30:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
+    "publisher": "Gedling Eye",
+    "date": "2026-12-03T08:01:05+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Stourbridge celebrant wins regional newcomer award and reaches national final",
+    "publisher": "Stourbridge News",
+    "date": "2026-11-29T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Woman forced to shout at 'rude' guests to 'shut up' from altar during her own wedding",
+    "publisher": "Wales Online",
+    "date": "2026-12-08T13:31:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Bride disgusted after finding groom's mum breastfeeding him before wedding",
+    "publisher": "Indy100",
+    "date": "2026-11-22T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Woman Questions Whether Her Husband Should Leave Her Alone At 36 Weeks Pregnant With Twins For A Wedding In Viral Video",
+    "publisher": "Yahoo News Singapore",
+    "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Kim Kardashian Promises Bride Custom Bottle of Discontinued KKW Gardenia Perfume for Wedding",
+    "publisher": "Complex",
+    "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
+    "publisher": "MadameNoire",
+    "date": "2026-12-08T23:15:01+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
+    "publisher": "Who What Wear",
+    "date": "2026-12-04T17:35:55+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "California woman pays $30 to crash a random couple's wedding",
+    "publisher": "The Mary Sue",
+    "date": "2026-11-16T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Russian Bride Hanoi wedding causes viral online sensation",
+    "publisher": "Báo VietNamNet",
+    "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "A 29 year old spent $680 on a Sony camcorder and $290 on a website; her wedding side hustle generated $36",
+    "publisher": "The Times of India",
+    "date": "2026-12-09T20:25:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
+    "publisher": "MARCA",
+    "date": "2026-11-24T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "‘Nightmare’ wedding ends in arrest as underage guests raid open bar: ‘It was a f- -king bad situation’",
+    "publisher": "New York Post",
+    "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "MrBeast",
+    "publisher": "Britannica",
+    "date": "2026-12-10T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
     "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
     "publisher": "SquareMeal",
     "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
+    "publisher": "Vogue",
+    "date": "2026-12-05T16:05:53+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Distraction free weddings are a big trend right now. 'Hilarious' SNL sketch reveals the big downside",
+    "publisher": "Amateur Photographer",
+    "date": "2026-11-14T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
+    "publisher": "Who What Wear",
+    "date": "2026-12-02T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "10 Fresh December Nail Designs To Try, From Chestnut Brown To Pearl Glaze",
+    "publisher": "ELLE",
+    "date": "2026-12-01T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
+    "publisher": "Thursd",
+    "date": "2026-11-18T11:47:06+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "I’m getting married.",
+    "publisher": "The Up and Up | Rachel Janfaza",
+    "date": "2026-12-10T16:08:48+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Top 10 Trending Songs on Instagram This Week | Dec. 2nd, 2026",
+    "publisher": "Metricool",
+    "date": "2026-12-02T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Instagram Hashtags: How to Use Hashtags in 2027",
+    "publisher": "Shopify",
+    "date": "2026-12-09T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Australian couple go viral after wedding on cable car roof",
+    "publisher": "The Indian Express",
+    "date": "2026-11-29T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Bianca Remembers Late Husband Odumegwu-Ojukwu On 32nd Wedding Anniversary",
+    "publisher": "TVC News",
+    "date": "2026-11-12T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Celebrity weddings 2026: All the stars who got married this year",
+    "publisher": "Page Six",
+    "date": "2026-11-22T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
     "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
     "publisher": "Mamabella",
     "date": "2026-12-08T22:24:52+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -11324,15 +11536,21 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Charity Lawson’s Wedding Style",
-    "publisher": "The New York Times",
-    "date": "2026-12-08T21:17:02+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
     "headline": "The trends that will define 2027, according to Pinterest",
     "publisher": "nss magazine",
     "date": "2026-12-09T16:46:59+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "ASOS Manchester pop-up taps Pinterest 'Extradressed' trend",
+    "publisher": "FashionNetwork France",
+    "date": "2026-12-08T12:17:17+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "Pinterest Just Revealed Its 2027 Trend Forecast—and Apparently, the Older Your Home Looks, the Better",
+    "publisher": "Real Simple",
+    "date": "2026-12-08T11:01:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -11345,12 +11563,6 @@
     "headline": "Pinterest predicts 2027's top food, fashion and lifestyle trends",
     "publisher": "RTE.ie",
     "date": "2026-12-09T18:56:09+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
-    "headline": "Our Favourite Trend From The Pinterest Predicts 2027 Report",
-    "publisher": "29Secrets",
-    "date": "2026-12-08T13:18:52+00:00"
    },
    {
     "query": "luxury wedding venue opening",
@@ -11366,27 +11578,21 @@
    },
    {
     "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to hold weddings inside stone circle from 2027",
-    "publisher": "BBC",
-    "date": "2026-12-07T12:49:50+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
     "headline": "Stonehenge for the super-rich? £15,000 weddings spark debate over access to Britain’s prehistoric heritage",
     "publisher": "HeritageDaily",
     "date": "2026-12-07T15:28:31+00:00"
    },
    {
     "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to become an official wedding venue in 2027 — but there's a catch",
-    "publisher": "Metro.co.uk",
-    "date": "2026-12-07T09:16:00+00:00"
+    "headline": "Stonehenge to hold weddings inside stone circle from 2027",
+    "publisher": "BBC",
+    "date": "2026-12-07T12:49:50+00:00"
    },
    {
     "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to become wedding venue from next year",
-    "publisher": "LBC",
-    "date": "2026-12-07T05:16:57+00:00"
+    "headline": "Stonehenge to become an official wedding venue in 2027 — but there's a catch",
+    "publisher": "Metro.co.uk",
+    "date": "2026-12-07T09:16:00+00:00"
    },
    {
     "query": "luxury wedding venue opening",
@@ -11408,9 +11614,9 @@
    },
    {
     "query": "luxury wedding venue opening",
-    "headline": "Hotel near Helensburgh ‘in administration’ as bookings cancelled",
-    "publisher": "Helensburgh Advertiser",
-    "date": "2026-12-01T08:00:00+00:00"
+    "headline": "‘Incredibly chic’: how town hall weddings went from scandalous to super fashionable",
+    "publisher": "The Guardian",
+    "date": "2026-12-11T15:18:00+00:00"
    },
    {
     "query": "luxury wedding venue opening",
@@ -11420,153 +11626,15 @@
    },
    {
     "query": "luxury wedding venue opening",
+    "headline": "Louis Vuitton Hong Kong Opens As Luxury Group’s Largest Store",
+    "publisher": "Forbes",
+    "date": "2026-12-10T18:11:16+00:00"
+   },
+   {
+    "query": "luxury wedding venue opening",
     "headline": "With this ring: Stonehenge to become wedding venue",
     "publisher": "Yahoo",
     "date": "2026-12-07T06:22:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-    "publisher": "SquareMeal",
-    "date": "2026-11-30T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
-    "publisher": "Vogue Adria",
-    "date": "2026-11-21T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
-    "publisher": "Vogue",
-    "date": "2026-12-05T16:05:53+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "The Hottest Destination Wedding of 2027: Stonehenge",
-    "publisher": "The New York Times",
-    "date": "2026-12-07T12:14:32+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Wedding Dress Shopping Online Is the New Way—Here’s Where to Find the Chicest Looks",
-    "publisher": "Brides",
-    "date": "2026-11-13T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Rs 41 Lakh On A Wedding? Why Indian Households Spend Nearly A Year's Income On One Event",
-    "publisher": "NDTV Profit",
-    "date": "2026-12-10T08:46:34+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Beyond the Big Day: Destination Weddings with Hilton",
-    "publisher": "Stories From Hilton",
-    "date": "2026-11-24T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "How to Host a Destination Wedding That Everyone Will Enjoy",
-    "publisher": "The New York Times",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Indian couples spend nearly a year’s household income on weddings",
-    "publisher": "Media India Group",
-    "date": "2026-12-07T12:45:21+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Indian Wedding Food Trends 2026: How The Shaadi Buffet Is Finding Its Own Identity",
-    "publisher": "Slurrp",
-    "date": "2026-12-04T13:21:42+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Couples looking for a monumental wedding vibe will have the chance to get married at one of the world's most famous sites -- inside the stone circle at Stonehenge.",
-    "publisher": "Facebook",
-    "date": "2026-12-08T19:47:08+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Indian wedding budgets rise to ₹40.9 lakh as couples rethink celebrations",
-    "publisher": "Business Standard",
-    "date": "2026-12-07T11:28:33+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "New Report Reveals UK Music Industry Generates Record £8.4 Billion for UK Economy",
-    "publisher": "Event Industry News",
-    "date": "2026-11-17T08:00:00+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "MPs warn UK events industry risks losing world status unless red tape is cut",
-    "publisher": "Business Live",
-    "date": "2026-11-25T08:00:00+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "UKEVENTS welcomes Select Committee Report and urges Government to incorporate recommendations in the UK National Events Strategy",
-    "publisher": "Prestige Events Magazine",
-    "date": "2026-11-30T15:39:13+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "Economic Crime Congress 2026 - Leading the Collective Response to a Global Threat",
-    "publisher": "UK Finance",
-    "date": "2026-12-03T08:00:00+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "Future of Regulation and Access UK | BIA – Events",
-    "publisher": "Morgan Lewis",
-    "date": "2026-12-03T18:12:26+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "Major sporting and cultural events: MPs urge new government approach to protect standing on world stage",
-    "publisher": "UK Parliament",
-    "date": "2026-11-25T08:00:00+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "UK events at risk if not 'set free' from red tape, say MPs",
-    "publisher": "C&IT",
-    "date": "2026-11-25T08:00:00+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "Cannabis Events UK: Dates for Clinicians and Industry in 2026–2027",
-    "publisher": "cannabishealthnews.co.uk",
-    "date": "2026-11-17T08:00:00+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "New service improves digital adverse event reporting for the animal medicines industry",
-    "publisher": "GOV.UK",
-    "date": "2026-12-01T09:38:08+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "APPG for Events to hold dedicated evidence session into the exhibition sector",
-    "publisher": "Exhibition News",
-    "date": "2026-12-04T13:05:17+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "UK Events Sector Sees Surge in Mid-Career Switchers From Marketing, HR, and Hospitality, Reports Event Academy",
-    "publisher": "EIN Presswire",
-    "date": "2026-12-08T20:51:00+00:00"
-   },
-   {
-    "query": "events industry UK",
-    "headline": "Rethinking Water UK 2026",
-    "publisher": "Water Magazine",
-    "date": "2026-11-17T08:00:00+00:00"
    }
   ],
   "pages": {
