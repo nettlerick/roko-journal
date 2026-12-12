@@ -61,7 +61,68 @@
  "series": "Journal",
  "date": "2026-12-12T02:03",
  "updated": "2026-12-12T02:03",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: COEBZTAFA lanmi MWIC, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:HK_ND_%E5%8C%97%E5%8D%80_North_District_%E4%B8%8A%E6%B0%B4_Sheung_Shui_%E9%9B%99%E9%AD%9A%E6%B2%B3%E9%84%89%E6%9D%91%E6%9C%83%E6%89%80_Beas_River_Country_Club_%E9%A6%99%E6%B8%AF%E8%B3%BD%E9%A6%AC%E6%9C%83_HKJC_Hong_Kong_Jockey_Club_outdoor_dinner_party_September_2022_Px3_10.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/micro-wedding-ideas/cover.webp",
+   "width": 1920,
+   "height": 1080,
+   "alt": "Dinner table set for guests",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@8c47dd06779ec897d751e92ae3636734103dc508/media/micro-wedding-ideas/cover.webp"
+  },
+  {
+   "credit": "Photo: Petar Milošević, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Wedding_ring_with_heart_shadow.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/micro-wedding-ideas/1.webp",
+   "width": 1600,
+   "height": 1829,
+   "alt": "Wedding rings",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@8c47dd06779ec897d751e92ae3636734103dc508/media/micro-wedding-ideas/1.webp"
+  },
+  {
+   "credit": "Photo: Joel Aguilar antonioflores89, CC0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Table_of_wine_and_snacks_(Unsplash).jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "file": "media/micro-wedding-ideas/2.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Drinks served at a table",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@8c47dd06779ec897d751e92ae3636734103dc508/media/micro-wedding-ideas/2.webp"
+  },
+  {
+   "credit": "Photo: ermell, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Boesendorfer-5075415.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/micro-wedding-ideas/3.webp",
+   "width": 1600,
+   "height": 1149,
+   "alt": "Musical instrument ready for a performance",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@8c47dd06779ec897d751e92ae3636734103dc508/media/micro-wedding-ideas/3.webp"
+  },
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Entrance_lobby_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/micro-wedding-ideas/4.webp",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@8c47dd06779ec897d751e92ae3636734103dc508/media/micro-wedding-ideas/4.webp"
+  }
+ ],
  "categories": [
   "wedding-venues"
  ]
