@@ -67,7 +67,56 @@
  "series": "Journal",
  "date": "2026-12-13T02:04",
  "updated": "2026-12-13T02:04",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/barn-wedding-venues/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@63642dc2173ab3ea7145a9046fa4d286f9b33d59/media/barn-wedding-venues/cover.webp"
+  },
+  {
+   "credit": "Photo: Mike1979 Russia, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Bolshiye_Vyazyomy_Manor_House_2025-08-10_6035.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/barn-wedding-venues/1.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Country manor house and courtyard",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@63642dc2173ab3ea7145a9046fa4d286f9b33d59/media/barn-wedding-venues/1.webp"
+  },
+  {
+   "credit": "Photo: Юрий Д.К., CC BY 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Grand_Kremlin_Palace_in_summer_sunset_light_2025-8.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "file": "media/barn-wedding-venues/2.webp",
+   "width": 1600,
+   "height": 1146,
+   "alt": "Palace ballroom interior",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@63642dc2173ab3ea7145a9046fa4d286f9b33d59/media/barn-wedding-venues/2.webp"
+  },
+  {
+   "credit": "Photo: Notafly, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:BagniDiLucca_(22).JPG",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/barn-wedding-venues/3.webp",
+   "width": 1600,
+   "height": 1068,
+   "alt": "Italian villa and gardens",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@63642dc2173ab3ea7145a9046fa4d286f9b33d59/media/barn-wedding-venues/3.webp"
+  }
+ ],
  "categories": [
   "wedding-barns-and-farms"
  ]
