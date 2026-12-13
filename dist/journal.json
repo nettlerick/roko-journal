@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:54:25+00:00",
+ "generated": "2026-12-13T19:53:29+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -7782,7 +7782,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-13T15:54+00:00",
+  "generated": "2026-12-13T19:53+00:00",
   "rising_searches": {
    "date": "2026-12-07",
    "compared_with": "2026-11-30",
@@ -11365,6 +11365,15 @@
     "query": "hospitality weddings"
    },
    {
+    "url": "https://www.msn.com/en-us/news/other/wedding-dress-styles-that-have-outlasted-the-trends/vi-AA2aDI8f",
+    "title": "Wedding dress styles that have outlasted the trends",
+    "summary": "Martha Stewart Weddings explores bridal dress trends that continue to stay stylish through the years. From flattering peplum silhouettes and elegant sleeves to romantic lace and modern one-shoulder ...",
+    "date": "2026-12-11T01:27:18+00:00",
+    "publisher": "Martha Stewart Weddings on MSN",
+    "kind": "news",
+    "query": "wedding trends"
+   },
+   {
     "url": "https://www.msn.com/en-in/lifestyle/other/quote-of-the-day-by-james-baldwin/ar-AA2jklNl",
     "title": "Quote of the Day by James Baldwin",
     "summary": "James Baldwin's literature masterfully captures the complexities of love and the sensitivities tied to human relationships. He argues that we often construct emotional façades as safeguards against ...",
@@ -11594,14 +11603,6 @@
     "date": "2026-12-09T14:09:35+00:00",
     "publisher": "Vogue",
     "kind": "luxury"
-   },
-   {
-    "url": "https://skift.com/2026/12/09/how-live-events-are-changing-travel-booking-patterns-in-asia/",
-    "title": "How Live Events Are Changing Travel Booking Patterns in Asia",
-    "summary": "Event presales can shift travel demand in days, putting pressure on travel companies to anticipate event-driven peaks. Trip.com Group’s Bo Sun explains what new research with Live Nation Asia reveals about fans across six Asian markets and how travel providers can prepare.",
-    "date": "2026-12-09T14:00:00+00:00",
-    "publisher": "Skift",
-    "kind": "travel"
    }
   ],
   "headlines": [
@@ -11610,6 +11611,12 @@
     "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
     "publisher": "Vogue",
     "date": "2026-12-05T16:05:53+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -11649,6 +11656,12 @@
    },
    {
     "query": "wedding trends",
+    "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
+    "publisher": "The Irish News",
+    "date": "2026-12-05T06:00:01+00:00"
+   },
+   {
+    "query": "wedding trends",
     "headline": "Getting married in 2027? These are the bridal outfit trends worth bookmarking",
     "publisher": "Vogue India",
     "date": "2026-12-08T10:19:35+00:00"
@@ -11664,18 +11677,6 @@
     "headline": "8 wedding trends that prove couples have completely lost the plot",
     "publisher": "Yahoo",
     "date": "2026-12-03T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "Something Old, Something New: China’s Young Couples Rethink Traditional Weddings",
-    "publisher": "The World of Chinese",
-    "date": "2026-12-09T07:35:30+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "Top 10 Wedding Season Wellness Trends That Could Put Your Health At Risk",
-    "publisher": "NDTV",
-    "date": "2026-11-21T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -11704,7 +11705,7 @@
    {
     "query": "wedding industry",
     "headline": "Wedding industry representatives raise funds for children's hospital at annual gala",
-    "publisher": "Euronews.com",
+    "publisher": "Euronews",
     "date": "2026-11-15T08:00:00+00:00"
    },
    {
@@ -11729,7 +11730,7 @@
     "query": "wedding industry",
     "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
     "publisher": "Keighley News",
-    "date": "2026-12-05T03:30:00+00:00"
+    "date": "2026-12-05T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -11751,15 +11752,15 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Woman Questions Whether Her Husband Should Leave Her Alone At 36 Weeks Pregnant With Twins For A Wedding In Viral Video",
-    "publisher": "Yahoo News Singapore",
-    "date": "2026-11-20T08:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "Bride disgusted after finding groom's mum breastfeeding him before wedding",
     "publisher": "Indy100",
     "date": "2026-11-22T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Woman Questions Whether Her Husband Should Leave Her Alone At 36 Weeks Pregnant With Twins For A Wedding In Viral Video",
+    "publisher": "Yahoo News Singapore",
+    "date": "2026-11-20T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11769,15 +11770,15 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
-    "publisher": "Who What Wear",
-    "date": "2026-12-04T08:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
     "publisher": "MadameNoire",
     "date": "2026-12-08T23:15:01+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
+    "publisher": "Who What Wear",
+    "date": "2026-12-04T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11787,9 +11788,9 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "California woman pays $30 to crash a random couple's wedding",
-    "publisher": "The Mary Sue",
-    "date": "2026-11-16T08:00:00+00:00"
+    "headline": "A 29 year old spent $680 on a Sony camcorder and $290 on a website; her wedding side hustle generated $36",
+    "publisher": "The Times of India",
+    "date": "2026-12-09T20:25:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11805,9 +11806,9 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "A 29 year old spent $680 on a Sony camcorder and $290 on a website; her wedding side hustle generated $36",
-    "publisher": "The Times of India",
-    "date": "2026-12-09T20:25:00+00:00"
+    "headline": "California woman pays $30 to crash a random couple's wedding",
+    "publisher": "The Mary Sue",
+    "date": "2026-11-16T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11823,12 +11824,6 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-    "publisher": "SquareMeal",
-    "date": "2026-11-30T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
     "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
     "publisher": "Vogue",
     "date": "2026-12-05T16:05:53+00:00"
@@ -11841,15 +11836,15 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
-    "publisher": "Who What Wear",
-    "date": "2026-12-02T08:00:00+00:00"
+    "headline": "10 Fresh December Nail Designs To Try, From Chestnut Brown To Pearl Glaze",
+    "publisher": "ELLE",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Big fat Indian wedding goes bigger: Temple-inspired mandaps, dancing robots and double-decker DJ set-ups on wheels trend across India | Hindustan Times",
-    "publisher": "Hindustan Times",
-    "date": "2026-11-23T08:00:00+00:00"
+    "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
+    "publisher": "Who What Wear",
+    "date": "2026-12-02T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11859,21 +11854,21 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "10 Fresh December Nail Designs To Try, From Chestnut Brown To Pearl Glaze",
-    "publisher": "ELLE",
-    "date": "2026-11-30T08:00:00+00:00"
+    "headline": "Big fat Indian wedding goes bigger: Temple-inspired mandaps, dancing robots and double-decker DJ set-ups on wheels trend across India | Hindustan Times",
+    "publisher": "Hindustan Times",
+    "date": "2026-11-23T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "I’m getting married.",
+    "publisher": "The Up and Up | Rachel Janfaza",
+    "date": "2026-12-10T16:08:48+00:00"
    },
    {
     "query": "wedding Instagram trend",
     "headline": "Top 10 Trending Songs on Instagram This Week | Dec. 2nd, 2026",
     "publisher": "Metricool",
     "date": "2026-12-02T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Everything You Need to Know About Miley Cyrus’s New Husband, Maxx Morando",
-    "publisher": "Harper's BAZAAR",
-    "date": "2026-11-23T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11889,9 +11884,15 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Celebrity weddings 2026: All the stars who got married this year",
-    "publisher": "Page Six",
-    "date": "2026-11-22T08:00:00+00:00"
+    "headline": "10 trending Telugu songs for Instagram Reels and YouTube Shorts",
+    "publisher": "Hyderabad Mail",
+    "date": "2026-12-09T10:20:03+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "AFL bride Abbey Gelmi leads major off-season wedding trend",
+    "publisher": "Herald Sun",
+    "date": "2026-11-28T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
