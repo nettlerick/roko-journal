@@ -65,7 +65,56 @@
  "series": "Journal",
  "date": "2026-12-14T17:27",
  "updated": "2026-12-14T17:27",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg,_Festung_Marienberg,_Blick_auf_die_Altstadt_--_2018_--_0317-22.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/castle-wedding-venues/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Panoramic view of Wuerzburg city and river seen from Festung Marienberg castle.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@fd10da0f4815ab2e55ca20dc44bb295da0d04124/media/castle-wedding-venues/cover.webp"
+  },
+  {
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg,_Festung_Marienberg,_Blick_auf_die_Altstadt_--_2018_--_0327.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/castle-wedding-venues/1.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "High-angle view of the historic city of Würzburg with a river and castle surroundings under a cloudy sky.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@fd10da0f4815ab2e55ca20dc44bb295da0d04124/media/castle-wedding-venues/1.webp"
+  },
+  {
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg,_Festung_Marienberg,_Blick_auf_die_Altstadt_--_2018_--_0337.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/castle-wedding-venues/2.webp",
+   "width": 1600,
+   "height": 1096,
+   "alt": "Panoramic view of Würzburg with historic buildings, a river and dramatic cloudy sky from Festung Marienberg.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@fd10da0f4815ab2e55ca20dc44bb295da0d04124/media/castle-wedding-venues/2.webp"
+  },
+  {
+   "credit": "Photo: Pedro Ribeiro Simões from Lisboa, Portugal, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Torre_de_Belem_-Belem_Tower-_(Detail)_(47286446831).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/castle-wedding-venues/3.webp",
+   "width": 1600,
+   "height": 1651,
+   "alt": "Close-up black and white photo of ornate stone turrets and cross emblems on the Belem Tower.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@fd10da0f4815ab2e55ca20dc44bb295da0d04124/media/castle-wedding-venues/3.webp"
+  }
+ ],
  "categories": [
   "wedding-castles-and-estates"
  ]
