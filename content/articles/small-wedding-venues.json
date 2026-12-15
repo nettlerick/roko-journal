@@ -68,7 +68,56 @@
  "series": "Journal",
  "date": "2026-12-15T02:03",
  "updated": "2026-12-15T02:03",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Terragio67, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Livorno_-_Hotel_Palazzo,_visto_da_Terrazza_Mascagni_-_2026-09-16_20-24-13_001.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/small-wedding-venues/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Italian villa and gardens",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@83c5f9f21ca55a570f282556deece255f9588e52/media/small-wedding-venues/cover.webp"
+  },
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Lounge_at_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/small-wedding-venues/1.webp",
+   "width": 1600,
+   "height": 1143,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@83c5f9f21ca55a570f282556deece255f9588e52/media/small-wedding-venues/1.webp"
+  },
+  {
+   "credit": "Photo: Jakub Hałun, CC BY 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:1st_courtyard_of_%C4%8Cesk%C3%BD_Krumlov_Castle,_20250504_1300_8873.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "file": "media/small-wedding-venues/2.webp",
+   "width": 1600,
+   "height": 1068,
+   "alt": "Country manor house and courtyard",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@83c5f9f21ca55a570f282556deece255f9588e52/media/small-wedding-venues/2.webp"
+  },
+  {
+   "credit": "Photo: Llez, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Ludwigsburg_Palace_05.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/small-wedding-venues/3.webp",
+   "width": 1600,
+   "height": 917,
+   "alt": "Palace ballroom interior",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@83c5f9f21ca55a570f282556deece255f9588e52/media/small-wedding-venues/3.webp"
+  }
+ ],
  "categories": [
   "wedding-venues",
   "wedding-restaurants"
