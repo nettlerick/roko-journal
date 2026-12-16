@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T13:26:11+00:00",
+ "generated": "2026-12-16T15:57:14+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -8305,7 +8305,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-16T13:26+00:00",
+  "generated": "2026-12-16T15:57+00:00",
   "rising_searches": {
    "date": "2026-12-14",
    "compared_with": "2026-12-07",
@@ -10504,6 +10504,15 @@
     "kind": "travel"
    },
    {
+    "url": "https://www.msn.com/en-in/news/other/the-new-indian-wedding-bar-has-mixologists-margaritas-and-absolutely-no-alcohol/ar-AA2jG5ha",
+    "title": "The New Indian Wedding Bar Has Mixologists, Margaritas And Absolutely No Alcohol",
+    "summary": "Alcohol-free bars are growing in popularity at high-budget weddings, especially for daytime events, with crafted drinks and specialised staff.",
+    "date": "2026-12-16T03:26:49+00:00",
+    "publisher": "NDTV Food on MSN",
+    "kind": "news",
+    "query": "wedding trends"
+   },
+   {
     "url": "https://food.ndtv.com/food-drinks/the-new-indian-wedding-bar-has-mixologists-margaritas-and-absolutely-no-alcohol-12472576",
     "title": "The New Indian Wedding Bar Has Mixologists, Margaritas And Absolutely No Alcohol",
     "summary": "Alcohol-free bars are growing in popularity at high-budget weddings, especially for daytime events, with crafted drinks and specialised staff.",
@@ -10919,6 +10928,15 @@
     "kind": "travel"
    },
    {
+    "url": "https://www.news18.com/topics/latest-wedding-trends-in-india/",
+    "title": "latest wedding trends in india",
+    "summary": "In-India only on News18.com. Read Politics news, current affairs and news headlines online on Latest Wedding-Trends-In-India News today.",
+    "date": "2026-12-11T15:59:00+00:00",
+    "publisher": "News18",
+    "kind": "news",
+    "query": "wedding trends"
+   },
+   {
     "url": "https://www.townandcountrymag.com/society/tradition/a74675939/meghan-markle-uniqlo-clare-waight-keller-december-2026-photos/",
     "title": "Meghan Markle Wears Uniqlo Look by Her Wedding Dress Designer for Invictus Games Outing",
     "summary": "The Duchess of Sussex chose a navy dress from Clare Waight Keller’s Uniqlo:C collection.",
@@ -10974,24 +10992,6 @@
     "date": "2026-12-11T09:36:35+00:00",
     "publisher": "Tatler",
     "kind": "luxury"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/planning-a-wedding-in-india-costs-now-equal-115-months-of-household-income-here-s-how-couples-can-budget-wisely/ar-AA2jmx7o",
-    "title": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
-    "summary": "The average Indian wedding costs ₹40.9 lakh, equal to 11.5 months of household income, according to a WedMeGood report. Here’s how couples can set a realistic budget, prioritise expenses and manage ...",
-    "date": "2026-12-11T09:00:12+00:00",
-    "publisher": "Mint on MSN",
-    "kind": "news",
-    "query": "wedding guests cost"
-   },
-   {
-    "url": "https://www.msn.com/en-in/money/personal-finance/planning-a-wedding-in-india-costs-now-equal-11-5-months-of-household-income-here-s-how-couples-can-budget-wisely/ar-AA2jmx7o",
-    "title": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
-    "summary": "The average Indian wedding costs ₹40.9 lakh, equal to 11.5 months of household income, according to a WedMeGood report. Here’s how couples can set a realistic budget, prioritise expenses and manage ...",
-    "date": "2026-12-11T09:00:12+00:00",
-    "publisher": "Mint on MSN",
-    "kind": "news",
-    "query": "wedding guests cost"
    }
   ],
   "headlines": [
@@ -11003,15 +11003,15 @@
    },
    {
     "query": "wedding trends",
-    "headline": "The 5 Wedding Flower Trends Florists Say Will Be Everywhere in 2027",
-    "publisher": "ELLE",
-    "date": "2026-12-07T17:07:31+00:00"
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
-    "headline": "Best wedding venues in Leeds: 9 must-see venues for every kind of celebration",
-    "publisher": "SquareMeal",
-    "date": "2026-11-25T08:00:00+00:00"
+    "headline": "The 5 Wedding Flower Trends Florists Say Will Be Everywhere in 2027",
+    "publisher": "ELLE",
+    "date": "2026-12-07T17:07:31+00:00"
    },
    {
     "query": "wedding trends",
@@ -11069,12 +11069,6 @@
    },
    {
     "query": "wedding industry",
-    "headline": "National Wedding Industry Awards 2026: a night at the Culloden for NI’s wedding trade",
-    "publisher": "Love Belfast",
-    "date": "2026-11-19T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Birmingham bride says disabled people lack representation in weddings",
     "publisher": "BBC",
     "date": "2026-11-29T08:00:00+00:00"
@@ -11087,15 +11081,15 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Wedding content creator highly commended in two award categories",
-    "publisher": "Basingstoke Gazette",
-    "date": "2026-11-30T08:00:00+00:00"
+    "headline": "National Wedding Industry Awards 2026: a night at the Culloden for NI’s wedding trade",
+    "publisher": "Love Belfast",
+    "date": "2026-11-19T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
-    "headline": "Aisle say! Milton Keynes celebrant wins wedding industry award",
-    "publisher": "MKFM",
-    "date": "2026-11-23T08:00:00+00:00"
+    "headline": "Wedding content creator highly commended in two award categories",
+    "publisher": "Basingstoke Gazette",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -11105,9 +11099,9 @@
    },
    {
     "query": "wedding industry",
-    "headline": "South Cheshire Dog Lady wins wedding industry honour",
-    "publisher": "Nantwich News",
-    "date": "2026-11-30T08:00:00+00:00"
+    "headline": "Carrickfergus husband and wife team celebrate success at National Wedding Industry Awards of Northern Ireland",
+    "publisher": "NorthernIrelandWorld",
+    "date": "2026-11-17T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -11117,9 +11111,9 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Carrickfergus husband and wife team celebrate success at National Wedding Industry Awards of Northern Ireland",
-    "publisher": "NorthernIrelandWorld",
-    "date": "2026-11-17T08:00:00+00:00"
+    "headline": "Stourbridge celebrant wins regional newcomer award and reaches national final",
+    "publisher": "Stourbridge News",
+    "date": "2026-11-29T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -11129,15 +11123,21 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Stourbridge celebrant wins regional newcomer award and reaches national final",
-    "publisher": "Stourbridge News",
-    "date": "2026-11-29T08:00:00+00:00"
+    "headline": "Historic Oakham Castle named among best wedding spots in the region",
+    "publisher": "Oakham Nub News",
+    "date": "2026-11-27T12:16:34+00:00"
    },
    {
     "query": "wedding industry",
     "headline": "Norfolk DJ business honoured at awards after nomination from clients",
     "publisher": "EDP24",
     "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Cowdray celebrates highly commended award at Wedding Industry Awards",
+    "publisher": "SussexWorld",
+    "date": "2026-12-01T13:47:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11159,27 +11159,27 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "What We Can Learn From TikTok's \"Stop the Wedding\" Trend",
-    "publisher": "NewsBreak: Local News & Alerts",
-    "date": "2026-11-18T05:49:20+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "Kim Kardashian Promises Bride Custom Bottle of Discontinued KKW Gardenia Perfume for Wedding",
     "publisher": "Complex",
     "date": "2026-11-20T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
-    "publisher": "MadameNoire",
-    "date": "2026-12-08T23:15:01+00:00"
+    "headline": "Bride Says She's Done Trying Not to Upset Anyone a Month Before Her Wedding: 'More People Need to Be Afraid'",
+    "publisher": "The Daily Dot",
+    "date": "2026-12-15T17:49:15+00:00"
    },
    {
     "query": "viral wedding TikTok",
     "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
     "publisher": "Who What Wear",
     "date": "2026-12-04T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
+    "publisher": "MadameNoire",
+    "date": "2026-12-08T23:15:01+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11201,27 +11201,27 @@
    },
    {
     "query": "viral wedding TikTok",
+    "headline": "MrBeast",
+    "publisher": "Britannica",
+    "date": "2026-12-10T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
     "headline": "The Nationwide Ground Stop Led to an Impromptu Airport Wedding: 'Even the FAA Couldn't Stop the Wedding'",
     "publisher": "PYOK",
     "date": "2026-11-20T08:00:00+00:00"
    },
    {
-    "query": "viral wedding TikTok",
-    "headline": "MrBeast",
-    "publisher": "Britannica",
-    "date": "2026-12-10T08:00:00+00:00"
+    "query": "wedding Instagram trend",
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
     "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
     "publisher": "Vogue",
     "date": "2026-12-05T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "'No-launch' is the latest Instagram dating trend",
-    "publisher": "Mashable",
-    "date": "2026-12-12T09:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11285,6 +11285,12 @@
    },
    {
     "query": "Pinterest wedding trends",
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
     "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
     "publisher": "Mamabella",
     "date": "2026-12-08T22:24:52+00:00"
@@ -11335,7 +11341,7 @@
     "query": "Pinterest wedding trends",
     "headline": "Pinterest Says We’re About to Decorate Like We Live in Palaces and Ancient Cities (I’m Not Mad About It)",
     "publisher": "Apartment Therapy",
-    "date": "2026-12-08T11:00:00+00:00"
+    "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -11348,12 +11354,6 @@
     "headline": "Pigeoncore is coming: Why we’re all transforming into birds",
     "publisher": "Nine.com.au",
     "date": "2026-12-09T23:46:14+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
-    "headline": "The biggest 2027 lifestyle trends: From bold fashion to hobby holidays",
-    "publisher": "IOL",
-    "date": "2026-12-12T09:00:00+00:00"
    }
   ],
   "pages": {
