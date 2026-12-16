@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T02:01:48+00:00",
+ "generated": "2026-12-16T13:26:11+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -8305,7 +8305,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-16T02:01+00:00",
+  "generated": "2026-12-16T13:26+00:00",
   "rising_searches": {
    "date": "2026-12-14",
    "compared_with": "2026-12-07",
@@ -10488,12 +10488,82 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.vogue.com/article/fashion-girl-wedding-brands",
+    "title": "23 Fashion Girl-Approved Wedding Brands to Shop for Your Big Day",
+    "summary": "Shop the fashion girl-approved wedding brands crafting bridal styles that are a far cry from your traditional gown and veil.",
+    "date": "2026-12-16T11:00:00+00:00",
+    "publisher": "Vogue",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://skift.com/2026/12/16/how-southern-oman-is-building-tourism-around-its-summer-monsoon/",
+    "title": "How Southern Oman Is Building Tourism Around Its Summer Monsoon",
+    "summary": "Oman has built a tourism economy in Salalah centered on a three-month summer monsoon, and visitor spending has more than doubled since 2017. This year, Omanis kept the season growing, but hotels lost revenue. Salalah's future depends on stretching the season and giving travelers reasons to visit in winter and spring.",
+    "date": "2026-12-16T09:05:23+00:00",
+    "publisher": "Skift",
+    "kind": "travel"
+   },
+   {
+    "url": "https://food.ndtv.com/food-drinks/the-new-indian-wedding-bar-has-mixologists-margaritas-and-absolutely-no-alcohol-12472576",
+    "title": "The New Indian Wedding Bar Has Mixologists, Margaritas And Absolutely No Alcohol",
+    "summary": "Alcohol-free bars are growing in popularity at high-budget weddings, especially for daytime events, with crafted drinks and specialised staff.",
+    "date": "2026-12-16T03:26:00+00:00",
+    "publisher": "NDTV Food",
+    "kind": "news",
+    "query": "wedding trends"
+   },
+   {
+    "url": "https://www.msn.com/en-in/news/other/tattoo-artist-at-an-indian-wedding-viral-video-has-internet-calling-it-the-next-big-wedding-trend-watch/ar-AA2jFZmm",
+    "title": "Tattoo artist at an Indian wedding? Viral video has internet calling it the next big wedding trend (watch)",
+    "summary": "A Delhi tattoo artist set a viral trend by setting up a live inking station at a wedding party to offer guests permanent wedding favors. While the unique concept received overwhelmingly enthusiastic ...",
+    "date": "2026-12-16T02:47:25+00:00",
+    "publisher": "Asianet Newsable on MSN",
+    "kind": "news",
+    "query": "Instagram wedding trend"
+   },
+   {
+    "url": "https://www.msn.com/en-in/lifestyle/other/tattoo-artist-at-an-indian-wedding-viral-video-has-internet-calling-it-the-next-big-wedding-trend-watch/ar-AA2jFZmm",
+    "title": "Tattoo artist at an Indian wedding? Viral video has internet calling it the next big wedding trend (watch)",
+    "summary": "A Delhi tattoo artist set a viral trend by setting up a live inking station at a wedding party to offer guests permanent wedding favors. While the unique concept received overwhelmingly enthusiastic ...",
+    "date": "2026-12-16T02:47:25+00:00",
+    "publisher": "Asianet Newsable on MSN",
+    "kind": "news",
+    "query": "Instagram wedding trend"
+   },
+   {
+    "url": "https://newsable.asianetnews.com/india/tattoo-artist-at-an-delhi-wedding-viral-video-has-internet-calling-it-the-next-big-wedding-trend-netizens-react-watch-articleshow-2hri60g",
+    "title": "Tattoo Artist at an Indian Wedding? Viral Video Has Internet Calling It the Next Big Wedding Trend (WATCH)",
+    "summary": "A Delhi tattoo artist set a viral trend by setting up a live inking station at a wedding party to offer guests permanent wedding favors. While the unique concept received overwhelmingly enthusiastic ...",
+    "date": "2026-12-16T02:47:00+00:00",
+    "publisher": "Asianet Newsable",
+    "kind": "news",
+    "query": "Instagram wedding trend"
+   },
+   {
+    "url": "https://hospibuz.com/home-interviews/hotels-opinion/indias-destination-wedding-boom-the-growing-opportunity-for-luxury-resorts-and-hospitality-brands-12914435",
+    "title": "India's Destination Wedding Boom: The Growing Opportunity for Luxury Resorts and Hospitality Brands",
+    "summary": "Explore India’s destination wedding boom and the growing opportunity it creates for luxury resorts and hospitality brands seeking to attract discerning couples and guests.",
+    "date": "2026-12-15T23:18:00+00:00",
+    "publisher": "HospiBuz",
+    "kind": "news",
+    "query": "luxury wedding venue"
+   },
+   {
     "url": "https://www.vogue.com/slideshow/samuel-hine-and-emma-kate-sayer-wedding",
     "title": "Samuel Hine and Emma Kate Sayer’s “80s Opulence” NYC Wedding Went From City Hall to a Chinese Restaurant",
     "summary": "From the fall 2009 Balenciaga courthouse look to the bespoke Dunhill dinner jacket—and a dance floor DJed by The Dare—the Calvin Klein merchandising director and New York Magazine senior men’s style editor threw a quintessentially New York celebration.",
     "date": "2026-12-15T16:58:16+00:00",
     "publisher": "Vogue",
     "kind": "luxury"
+   },
+   {
+    "url": "https://hotelierbuzz.com/clarks-udaipur-opens-six-wedding-venues-aravallis/",
+    "title": "Clarks Udaipur Opens in the Aravallis with Six Venues for Destination Weddings",
+    "summary": "IHCL opens Clarks Udaipur, a 75-key resort between Udaipur and Kumbhalgarh, featuring six wedding venues, accommodation, dining and leisure facilities.",
+    "date": "2026-12-15T16:00:00+00:00",
+    "publisher": "hotelierbuzz",
+    "kind": "news",
+    "query": "destination wedding"
    },
    {
     "url": "https://www.tatler.com/article/duchess-of-edinburgh-her-sparkling-highness",
@@ -10721,6 +10791,15 @@
     "query": "destination wedding"
    },
    {
+    "url": "https://www.techjuice.pk/tiktok-2027-trends-pakistan-creators-brands-discovery/",
+    "title": "Here Are All the Trends to Look for on TikTok in 2027",
+    "summary": "TikTok's 2027 trends forecast signals a shift in content discovery, with major opportunities for Pakistani creators and brands.",
+    "date": "2026-12-13T16:00:00+00:00",
+    "publisher": "TechJuice",
+    "kind": "news",
+    "query": "TikTok wedding trend"
+   },
+   {
     "url": "https://www.vogue.com/article/bridal-pajamas",
     "title": "24 Best Bridal Pajamas for the Wedding, Honeymoon, and Beyond",
     "summary": "You have the dress—now, shop Vogue’s edit of the best bridal pajamas, sets, and robes to ensure you start your wedding day on the right foot.",
@@ -10913,86 +10992,6 @@
     "publisher": "Mint on MSN",
     "kind": "news",
     "query": "wedding guests cost"
-   },
-   {
-    "url": "https://www.livemint.com/money/personal-finance/planning-a-wedding-in-india-costs-now-equal-11-5-months-of-household-income-here-s-how-couples-can-budget-wisely-11797006867935.html",
-    "title": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
-    "summary": "The average Indian wedding costs ₹40.9 lakh, equal to 11.5 months of household income, according to a WedMeGood report. Here’s how couples can set a realistic budget, prioritise expenses and manage ...",
-    "date": "2026-12-11T09:00:00+00:00",
-    "publisher": "Mint",
-    "kind": "news",
-    "query": "wedding season India"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/meet-the-woman-who-helped-74000-trafficking-survivors-rebuild-br-br/ar-AA2jn3PQ",
-    "title": "Meet the woman who helped 74,000 trafficking survivors rebuild",
-    "summary": "Hasina Kharbhih became first recipient of IOM's Crossroads Award, honour marking the agency's seventy-fifth anniversary. IOM Director General Amy Pope presented the award in Geneva after Kharbhih was ...",
-    "date": "2026-12-11T08:17:00+00:00",
-    "publisher": "The Times of India on MSN",
-    "kind": "news",
-    "query": "luxury wedding venue"
-   },
-   {
-    "url": "https://www.hospitalitynet.org/opinion/4135883/the-rise-of-experiential-campaigns-why-hotels-are-marketing-moments-more-intentionally",
-    "title": "The Rise of Experiential Campaigns: Why Hotels are Marketing Moments More Intentionally",
-    "summary": "Hotels are shifting marketing focus from rooms to experiences, using events, cultural partnerships, and creator-driven content to drive differentiation, emotional connection, and organic storytelling.",
-    "date": "2026-12-11T08:00:00+00:00",
-    "publisher": "Hospitality Net",
-    "kind": "travel"
-   },
-   {
-    "url": "https://www.msn.com/en-gb/lifestyle/other/sixpenny-bridal-in-clitheroe-wins-north-west-regional-title-in-wedding-industry-awards-2027/ar-AA2jmdwj",
-    "title": "Sixpenny Bridal in Clitheroe wins North West regional title in Wedding Industry Awards 2027",
-    "summary": "Double achievement for Clitheroe based bridal shop less than two years after opening ...",
-    "date": "2026-12-11T05:08:42+00:00",
-    "publisher": "Burnley Express on MSN",
-    "kind": "news",
-    "query": "wedding industry UK"
-   },
-   {
-    "url": "https://www.msn.com/en-gb/news/other/sixpenny-bridal-in-clitheroe-wins-north-west-regional-title-in-wedding-industry-awards-2027/ar-AA2jmdwj",
-    "title": "Sixpenny Bridal in Clitheroe wins North West regional title in Wedding Industry Awards 2027",
-    "summary": "Double achievement for Clitheroe based bridal shop less than two years after opening ...",
-    "date": "2026-12-11T05:08:42+00:00",
-    "publisher": "Burnley Express on MSN",
-    "kind": "news",
-    "query": "wedding industry UK"
-   },
-   {
-    "url": "https://www.msn.com/en-xl/africa/nigeria/dubai-reveals-how-old-non-muslims-must-be-before-getting-married/ar-AA2jl2cf",
-    "title": "Dubai reveals how old non-Muslims must be before getting married",
-    "summary": "Dubai offers civil marriage licences to non-Muslim residents in 24 hours, requiring both partners to be 21 or over and at least one to be a Dubai resident.",
-    "date": "2026-12-11T03:15:42+00:00",
-    "publisher": "Legit.ng on MSN",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/california-almonds-become-gifting-partner-of-band-baajaa-bride-season-10-bringing-flavour-of-badam-into-every-wedding-moment/ar-AA2jltn7",
-    "title": "California Almonds become gifting partner of Band Baajaa Bride Season 10, bringing flavour of badam into every wedding moment",
-    "summary": "From the wedding invite to the shagun to the thank-you gift, and the bride's own daily handful, California Almonds, as Gifting Partner of Band Baajaa Bride, finds new ways for badam to be part of the ...",
-    "date": "2026-12-11T03:02:36+00:00",
-    "publisher": "India.com on MSN",
-    "kind": "news",
-    "query": "wedding season India"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/samsung-announces-wedding-season-offers-in-india-with-up-to-20-percent-cashback-free-soundbar/ar-AA2jlo2Y",
-    "title": "Samsung announces wedding season offers in India with up to 20 percent cashback, free soundbar",
-    "summary": "Samsung announced a new wedding season campaign in India on Friday. The South Korean tech conglomerate is offering discounts and benefits on its range of AI-powered home appliances and Vision AI ...",
-    "date": "2026-12-11T02:47:56+00:00",
-    "publisher": "Gadgets 360 on MSN",
-    "kind": "news",
-    "query": "wedding season India"
-   },
-   {
-    "url": "https://www.msn.com/en-in/lifestyle/other/samsung-announces-wedding-season-offers-in-india-with-up-to-20-percent-cashback-free-soundbar/ar-AA2jlo2Y",
-    "title": "Samsung announces wedding season offers in India with up to 20 percent cashback, free soundbar",
-    "summary": "Samsung announced a new wedding season campaign in India on Friday. The South Korean tech conglomerate is offering discounts and benefits on its range of AI-powered home appliances and Vision AI ...",
-    "date": "2026-12-11T02:47:56+00:00",
-    "publisher": "Gadgets 360 on MSN",
-    "kind": "news",
-    "query": "wedding season India"
    }
   ],
   "headlines": [
@@ -11004,15 +11003,15 @@
    },
    {
     "query": "wedding trends",
-    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-    "publisher": "SquareMeal",
-    "date": "2026-11-30T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
     "headline": "The 5 Wedding Flower Trends Florists Say Will Be Everywhere in 2027",
     "publisher": "ELLE",
     "date": "2026-12-07T17:07:31+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Best wedding venues in Leeds: 9 must-see venues for every kind of celebration",
+    "publisher": "SquareMeal",
+    "date": "2026-11-25T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -11031,12 +11030,6 @@
     "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
     "publisher": "Vogue Adria",
     "date": "2026-11-21T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
-    "publisher": "Thursd",
-    "date": "2026-11-18T11:47:06+00:00"
    },
    {
     "query": "wedding trends",
@@ -11069,10 +11062,10 @@
     "date": "2026-12-10T16:08:48+00:00"
    },
    {
-    "query": "wedding industry",
-    "headline": "Birmingham bride says disabled people lack representation in weddings",
-    "publisher": "BBC",
-    "date": "2026-11-29T08:00:00+00:00"
+    "query": "wedding trends",
+    "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
+    "publisher": "Thursd",
+    "date": "2026-11-18T11:47:06+00:00"
    },
    {
     "query": "wedding industry",
@@ -11082,9 +11075,9 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Drenagh Estate wins two awards at National Wedding Industry Awards 2026",
-    "publisher": "www.limavadynow.co.uk",
-    "date": "2026-12-03T14:28:00+00:00"
+    "headline": "Birmingham bride says disabled people lack representation in weddings",
+    "publisher": "BBC",
+    "date": "2026-11-29T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -11094,15 +11087,27 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Cowdray celebrates highly commended award at Wedding Industry Awards",
-    "publisher": "SussexWorld",
-    "date": "2026-12-01T13:47:00+00:00"
+    "headline": "Wedding content creator highly commended in two award categories",
+    "publisher": "Basingstoke Gazette",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
-    "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
-    "publisher": "Gedling Eye",
-    "date": "2026-12-03T08:01:05+00:00"
+    "headline": "Aisle say! Milton Keynes celebrant wins wedding industry award",
+    "publisher": "MKFM",
+    "date": "2026-11-23T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Yeovil wedding planner wins South West award after bold rebrand",
+    "publisher": "Somerset County Gazette",
+    "date": "2026-12-10T05:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "South Cheshire Dog Lady wins wedding industry honour",
+    "publisher": "Nantwich News",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -11118,9 +11123,9 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Yeovil wedding planner wins South West award 18 months after launch",
-    "publisher": "Chard and Ilminster News",
-    "date": "2026-12-10T05:00:00+00:00"
+    "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
+    "publisher": "Gedling Eye",
+    "date": "2026-12-03T08:01:05+00:00"
    },
    {
     "query": "wedding industry",
@@ -11135,16 +11140,10 @@
     "date": "2026-11-20T08:00:00+00:00"
    },
    {
-    "query": "wedding industry",
-    "headline": "Historic Oakham Castle named among best wedding spots in the region",
-    "publisher": "Oakham Nub News",
-    "date": "2026-11-27T12:16:34+00:00"
-   },
-   {
     "query": "viral wedding TikTok",
     "headline": "Review: Viral single Stop the Wedding! breaks societal expectations",
     "publisher": "Voice Magazine",
-    "date": "2026-12-01T04:38:29+00:00"
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11178,12 +11177,6 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "California woman pays $30 to crash a random couple's wedding",
-    "publisher": "The Mary Sue",
-    "date": "2026-11-16T08:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
     "publisher": "Who What Wear",
     "date": "2026-12-04T08:00:00+00:00"
@@ -11208,15 +11201,15 @@
    },
    {
     "query": "viral wedding TikTok",
+    "headline": "The Nationwide Ground Stop Led to an Impromptu Airport Wedding: 'Even the FAA Couldn't Stop the Wedding'",
+    "publisher": "PYOK",
+    "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
     "headline": "MrBeast",
     "publisher": "Britannica",
     "date": "2026-12-10T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-    "publisher": "SquareMeal",
-    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11226,27 +11219,27 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Trending Wedding Products to Sell Online",
-    "publisher": "Shopify",
-    "date": "2026-12-02T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
-    "publisher": "Thursd",
-    "date": "2026-11-18T11:47:06+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Big fat Indian wedding goes bigger: Temple-inspired mandaps, dancing robots and double-decker DJ set-ups on wheels trend across India | Hindustan Times",
-    "publisher": "Hindustan Times",
-    "date": "2026-11-23T08:00:00+00:00"
+    "headline": "'No-launch' is the latest Instagram dating trend",
+    "publisher": "Mashable",
+    "date": "2026-12-12T09:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
     "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
     "publisher": "Who What Wear",
     "date": "2026-12-02T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Trending Wedding Products to Sell Online",
+    "publisher": "Shopify",
+    "date": "2026-12-02T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Big fat Indian wedding goes bigger: Temple-inspired mandaps, dancing robots and double-decker DJ set-ups on wheels trend across India | Hindustan Times",
+    "publisher": "Hindustan Times",
+    "date": "2026-11-23T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11262,9 +11255,9 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Mumbai couple skips big fat wedding, ties the knot with just 8 guests by the seaside",
-    "publisher": "India Today",
-    "date": "2026-11-21T08:00:00+00:00"
+    "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
+    "publisher": "Legit.ng",
+    "date": "2026-12-06T18:28:33+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11280,21 +11273,21 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Top 10 Trending Songs on Instagram This Week | Dec. 2nd, 2026",
-    "publisher": "Metricool",
-    "date": "2026-12-02T08:00:00+00:00"
+    "headline": "Mumbai couple skips big fat wedding, ties the knot with just 8 guests by the seaside",
+    "publisher": "India Today",
+    "date": "2026-11-21T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
+    "publisher": "Thursd",
+    "date": "2026-11-18T11:47:06+00:00"
    },
    {
     "query": "Pinterest wedding trends",
     "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
     "publisher": "Mamabella",
     "date": "2026-12-08T22:24:52+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
-    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-    "publisher": "SquareMeal",
-    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -11306,7 +11299,7 @@
     "query": "Pinterest wedding trends",
     "headline": "Pinterest Predicts 2027",
     "publisher": "Pinterest Newsroom",
-    "date": "2026-12-08T11:05:38+00:00"
+    "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -11318,7 +11311,7 @@
     "query": "Pinterest wedding trends",
     "headline": "Pinterest Just Revealed Its 2027 Trend Forecast—and Apparently, the Older Your Home Looks, the Better",
     "publisher": "Real Simple",
-    "date": "2026-12-08T11:01:00+00:00"
+    "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -11340,21 +11333,27 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Pinterest shares 2027 predictions",
-    "publisher": "Social Media Today | News",
-    "date": "2026-12-09T06:04:25+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
     "headline": "Pinterest Says We’re About to Decorate Like We Live in Palaces and Ancient Cities (I’m Not Mad About It)",
     "publisher": "Apartment Therapy",
     "date": "2026-12-08T11:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Pinterest Just Revealed the Biggest Home Design and Hosting Trends for 2027",
-    "publisher": "Martha Stewart",
-    "date": "2026-12-08T11:00:00+00:00"
+    "headline": "Pinterest 2027 Trend Report: Old homes and analog are back",
+    "publisher": "RochesterFirst",
+    "date": "2026-12-10T18:42:39+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "Pigeoncore is coming: Why we’re all transforming into birds",
+    "publisher": "Nine.com.au",
+    "date": "2026-12-09T23:46:14+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "The biggest 2027 lifestyle trends: From bold fashion to hobby holidays",
+    "publisher": "IOL",
+    "date": "2026-12-12T09:00:00+00:00"
    }
   ],
   "pages": {
