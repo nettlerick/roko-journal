@@ -73,7 +73,56 @@
  "series": "Journal",
  "date": "2026-12-16T01:07",
  "updated": "2026-12-16T01:07",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: P e z i, CC BY-SA 3.0 at, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Parkhotel_Schoenbrunn_Ballsaal_DSC_5115w.jpg",
+   "license": "CC BY-SA 3.0 at",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "file": "media/outdoor-wedding-venues/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Palace ballroom interior",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@09c5f1a49311cdee732a03100b5970c72202c9d2/media/outdoor-wedding-venues/cover.webp"
+  },
+  {
+   "credit": "Photo: Anna.Massini, CC BY 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Villa_Formenti_-_Saltino_(Reggello).jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "file": "media/outdoor-wedding-venues/1.webp",
+   "width": 1600,
+   "height": 969,
+   "alt": "Italian villa and gardens",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@09c5f1a49311cdee732a03100b5970c72202c9d2/media/outdoor-wedding-venues/1.webp"
+  },
+  {
+   "credit": "Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:20191207_City_Palace,_Mohan_Temple_and_Lake_Pichola,_Udaipur,_1523_7262.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/outdoor-wedding-venues/2.webp",
+   "width": 1600,
+   "height": 1063,
+   "alt": "Lakeside palaces in Udaipur",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@09c5f1a49311cdee732a03100b5970c72202c9d2/media/outdoor-wedding-venues/2.webp"
+  },
+  {
+   "credit": "Photo: Ermell, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Bad_Kissingen_Regentenbau_Foyer_0417RM0625_-HDR.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/outdoor-wedding-venues/3.webp",
+   "width": 1600,
+   "height": 1196,
+   "alt": "Chandelier in a grand room",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@09c5f1a49311cdee732a03100b5970c72202c9d2/media/outdoor-wedding-venues/3.webp"
+  }
+ ],
  "categories": [
   "wedding-gardens-and-outdoor-venues"
  ]
