@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-16T15:57+00:00",
+ "generated": "2026-12-17T02:01+00:00",
  "feed_items": [
+  {
+   "url": "https://skift.com/2026/12/16/prisms-motel-6-is-growing-revenue-twice-as-fast-as-room-sales/",
+   "title": "Prism’s Motel 6 Is Growing Revenue Twice as Fast as Room Sales",
+   "summary": "Prism, the Oyo parent heading to an IPO, is reporting more from every dollar of Motel 6 and Studio 6 room sales than it did a year ago. But it isn't clear how.",
+   "date": "2026-12-16T19:48:30+00:00",
+   "publisher": "Skift",
+   "kind": "travel"
+  },
+  {
+   "url": "https://skift.com/2026/12/16/marriott-splits-tech-and-revenue-job-in-two-as-drew-pinto-retires/",
+   "title": "Marriott Splits Tech and Revenue Job in Two as Drew Pinto Retires",
+   "summary": "Drew Pinto said Marriott needed \"industrial strength AI.\" His successors inherit the harder assignment: proving it makes money.",
+   "date": "2026-12-16T18:17:43+00:00",
+   "publisher": "Skift",
+   "kind": "travel"
+  },
   {
    "url": "https://www.vogue.com/article/fashion-girl-wedding-brands",
    "title": "23 Fashion Girl-Approved Wedding Brands to Shop for Your Big Day",
@@ -78,6 +94,15 @@
    "date": "2026-12-15T16:58:16+00:00",
    "publisher": "Vogue",
    "kind": "luxury"
+  },
+  {
+   "url": "https://travellingforbusiness.co.uk/content/destination-weddings-how-to-create-a-wedding-invitation-video-for-guests-traveling-from-afar/",
+   "title": "Destination Weddings: How to Create a Wedding Invitation Video for Guests Traveling from Afar",
+   "summary": "Planning a wedding in another city or country comes with a challenge that couples sometimes overlook: their guests need time to make arrangements.",
+   "date": "2026-12-15T16:30:00+00:00",
+   "publisher": "travellingforbusiness",
+   "kind": "news",
+   "query": "destination wedding"
   },
   {
    "url": "https://hotelierbuzz.com/clarks-udaipur-opens-six-wedding-venues-aravallis/",
@@ -1705,32 +1730,6 @@
    "publisher": "The Pioneer on MSN",
    "kind": "news",
    "query": "wedding season India"
-  },
-  {
-   "url": "https://www.msn.com/en-in/news/other/the-big-fat-indian-wedding-time-to-trim-the-fat/ar-AA2iTmoB",
-   "title": "The big fat Indian wedding: Time to trim the fat?",
-   "summary": "India, Dec. 4 -- Namrata Kohli ...",
-   "date": "2026-12-04T14:31:00+00:00",
-   "publisher": "The Pioneer on MSN",
-   "kind": "news",
-   "query": "wedding season India"
-  },
-  {
-   "url": "https://www.townandcountrymag.com/the-scene/parties/a74612219/alvin-ailey-gala-2026/",
-   "title": "Was the Alvin Ailey Opening Night Gala the Most Fun Party of the Season?",
-   "summary": "A Luther Vandross tribute brought the house down, and the joy carried straight onto the dance floor.",
-   "date": "2026-12-04T14:26:19+00:00",
-   "publisher": "Town & Country",
-   "kind": "luxury"
-  },
-  {
-   "url": "https://elle.in/wedding/300-guests-40-days-and-a-change-of-destination-how-event-casa-reimagined-a-mediterranean-wedding-98-12861789",
-   "title": "300 Guests, 40 Days And A Change Of Destination: How Event Casa Reimagined A Mediterranean Wedding",
-   "summary": "When Bahrain fell through, Event Casa had 40 days to rebuild. The result: the first Indian wedding in North Cyprus, with mountains and sea in one frame ...",
-   "date": "2026-12-04T06:19:00+00:00",
-   "publisher": "Elle India",
-   "kind": "news",
-   "query": "destination wedding"
   }
  ],
  "rising_searches": {
@@ -3924,15 +3923,15 @@
   },
   {
    "query": "wedding trends",
-   "headline": "Cat-Eye Necklines, Sculpted Hips, & More Of 2027's Hottest Wedding Dress Trends",
-   "publisher": "Bustle",
-   "date": "2026-11-27T08:00:00+00:00"
-  },
-  {
-   "query": "wedding trends",
    "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
    "publisher": "Vogue Adria",
    "date": "2026-11-21T08:00:00+00:00"
+  },
+  {
+   "query": "wedding trends",
+   "headline": "Cat-Eye Necklines, Sculpted Hips, & More Of 2027's Hottest Wedding Dress Trends",
+   "publisher": "Bustle",
+   "date": "2026-11-27T08:00:00+00:00"
   },
   {
    "query": "wedding trends",
@@ -3942,15 +3941,15 @@
   },
   {
    "query": "wedding trends",
-   "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
-   "publisher": "The Irish News",
-   "date": "2026-12-05T06:00:01+00:00"
-  },
-  {
-   "query": "wedding trends",
    "headline": "Jewelled braids and mismatched sets are among the biggest Indian bridal jewellery trends for 2027",
    "publisher": "Vogue India",
    "date": "2026-12-11T07:23:54+00:00"
+  },
+  {
+   "query": "wedding trends",
+   "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
+   "publisher": "The Irish News",
+   "date": "2026-12-05T06:00:01+00:00"
   },
   {
    "query": "wedding trends",
@@ -3966,9 +3965,9 @@
   },
   {
    "query": "wedding trends",
-   "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
-   "publisher": "Thursd",
-   "date": "2026-11-18T11:47:06+00:00"
+   "headline": "This Who What Wear Editor Bride Wore Semi-Custom Kyha to Marry Her High School Sweetheart in a Fortified Spanish Castle",
+   "publisher": "Who What Wear",
+   "date": "2026-11-20T08:00:00+00:00"
   },
   {
    "query": "wedding industry",
@@ -3996,6 +3995,12 @@
   },
   {
    "query": "wedding industry",
+   "headline": "Colwick wedding ice cream business wins East Midlands industry award",
+   "publisher": "West Bridgford Wire",
+   "date": "2026-12-02T16:19:09+00:00"
+  },
+  {
+   "query": "wedding industry",
    "headline": "Yeovil wedding planner wins South West award after bold rebrand",
    "publisher": "Somerset County Gazette",
    "date": "2026-12-10T05:00:00+00:00"
@@ -4014,21 +4019,15 @@
   },
   {
    "query": "wedding industry",
-   "headline": "Stourbridge celebrant wins regional newcomer award and reaches national final",
-   "publisher": "Stourbridge News",
-   "date": "2026-11-29T08:00:00+00:00"
-  },
-  {
-   "query": "wedding industry",
    "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
    "publisher": "Gedling Eye",
    "date": "2026-12-03T08:01:05+00:00"
   },
   {
    "query": "wedding industry",
-   "headline": "Historic Oakham Castle named among best wedding spots in the region",
-   "publisher": "Oakham Nub News",
-   "date": "2026-11-27T12:16:34+00:00"
+   "headline": "Stourbridge celebrant wins regional newcomer award and reaches national final",
+   "publisher": "Stourbridge News",
+   "date": "2026-11-29T08:00:00+00:00"
   },
   {
    "query": "wedding industry",
@@ -4068,21 +4067,15 @@
   },
   {
    "query": "viral wedding TikTok",
-   "headline": "Bride Says She's Done Trying Not to Upset Anyone a Month Before Her Wedding: 'More People Need to Be Afraid'",
-   "publisher": "The Daily Dot",
-   "date": "2026-12-15T17:49:15+00:00"
+   "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
+   "publisher": "MadameNoire",
+   "date": "2026-12-08T23:15:01+00:00"
   },
   {
    "query": "viral wedding TikTok",
    "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
    "publisher": "Who What Wear",
    "date": "2026-12-04T08:00:00+00:00"
-  },
-  {
-   "query": "viral wedding TikTok",
-   "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
-   "publisher": "MadameNoire",
-   "date": "2026-12-08T23:15:01+00:00"
   },
   {
    "query": "viral wedding TikTok",
@@ -4104,15 +4097,21 @@
   },
   {
    "query": "viral wedding TikTok",
+   "headline": "The Nationwide Ground Stop Led to an Impromptu Airport Wedding: 'Even the FAA Couldn't Stop the Wedding'",
+   "publisher": "PYOK",
+   "date": "2026-11-20T08:00:00+00:00"
+  },
+  {
+   "query": "viral wedding TikTok",
    "headline": "MrBeast",
    "publisher": "Britannica",
    "date": "2026-12-10T08:00:00+00:00"
   },
   {
    "query": "viral wedding TikTok",
-   "headline": "The Nationwide Ground Stop Led to an Impromptu Airport Wedding: 'Even the FAA Couldn't Stop the Wedding'",
-   "publisher": "PYOK",
-   "date": "2026-11-20T08:00:00+00:00"
+   "headline": "Video; Burna Boy, Mama Burna light up Lagos wedding floor",
+   "publisher": "Galaxy Television",
+   "date": "2026-11-29T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
@@ -4125,6 +4124,12 @@
    "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
    "publisher": "Vogue",
    "date": "2026-12-05T08:00:00+00:00"
+  },
+  {
+   "query": "wedding Instagram trend",
+   "headline": "Top 10 Trending Songs on Instagram This Week | Dec. 2nd, 2026",
+   "publisher": "Metricool",
+   "date": "2026-12-02T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
@@ -4146,12 +4151,6 @@
   },
   {
    "query": "wedding Instagram trend",
-   "headline": "I’m getting married.",
-   "publisher": "The Up and Up | Rachel Janfaza",
-   "date": "2026-12-10T16:08:48+00:00"
-  },
-  {
-   "query": "wedding Instagram trend",
    "headline": "11 Best Frosty Winter Nail Designs To Elevate Your December Manicure, From 'Snow Chrome' To 'Cranberry Red'",
    "publisher": "ELLE",
    "date": "2026-12-04T08:00:00+00:00"
@@ -4160,13 +4159,7 @@
    "query": "wedding Instagram trend",
    "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
    "publisher": "Legit.ng",
-   "date": "2026-12-06T18:28:33+00:00"
-  },
-  {
-   "query": "wedding Instagram trend",
-   "headline": "Australian couple go viral after wedding on cable car roof",
-   "publisher": "The Indian Express",
-   "date": "2026-11-29T08:00:00+00:00"
+   "date": "2026-12-06T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
@@ -4176,15 +4169,27 @@
   },
   {
    "query": "wedding Instagram trend",
-   "headline": "Mumbai couple skips big fat wedding, ties the knot with just 8 guests by the seaside",
-   "publisher": "India Today",
-   "date": "2026-11-21T08:00:00+00:00"
+   "headline": "Australian couple go viral after wedding on cable car roof",
+   "publisher": "The Indian Express",
+   "date": "2026-11-29T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
    "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
    "publisher": "Thursd",
    "date": "2026-11-18T11:47:06+00:00"
+  },
+  {
+   "query": "wedding Instagram trend",
+   "headline": "Mumbai couple skips big fat wedding, ties the knot with just 8 guests by the seaside",
+   "publisher": "India Today",
+   "date": "2026-11-21T08:00:00+00:00"
+  },
+  {
+   "query": "Pinterest wedding trends",
+   "headline": "Pinterest Predicts 2027",
+   "publisher": "Pinterest Newsroom",
+   "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "query": "Pinterest wedding trends",
@@ -4203,12 +4208,6 @@
    "headline": "Pinterest predicts 2027 beauty trends: the colours, styles and techniques set to shape the industry",
    "publisher": "Professional Beauty",
    "date": "2026-12-08T16:51:52+00:00"
-  },
-  {
-   "query": "Pinterest wedding trends",
-   "headline": "Pinterest Predicts 2027",
-   "publisher": "Pinterest Newsroom",
-   "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "query": "Pinterest wedding trends",
@@ -4266,6 +4265,12 @@
   },
   {
    "query": "luxury wedding venue opening",
+   "headline": "‘Grand re-opening’ of historic manor in Warwick as exclusive-use wedding venue",
+   "publisher": "Warwick Nub News",
+   "date": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "query": "luxury wedding venue opening",
    "headline": "Scottish estate celebrated by Robert Burns expands its luxury wedding business",
    "publisher": "ScottishNews.com",
    "date": "2026-12-07T21:19:09+00:00"
@@ -4278,9 +4283,15 @@
   },
   {
    "query": "luxury wedding venue opening",
+   "headline": "Stonehenge to Become a Luxury Wedding Venue",
+   "publisher": "The Wild Hunt",
+   "date": "2026-12-16T20:00:27+00:00"
+  },
+  {
+   "query": "luxury wedding venue opening",
    "headline": "Stonehenge to become an official wedding venue in 2027 — but there's a catch",
    "publisher": "Metro.co.uk",
-   "date": "2026-12-07T09:16:00+00:00"
+   "date": "2026-12-07T08:00:00+00:00"
   },
   {
    "query": "luxury wedding venue opening",
@@ -4290,15 +4301,15 @@
   },
   {
    "query": "luxury wedding venue opening",
-   "headline": "Whitchurch couple who built successful wedding venue take on major new project",
-   "publisher": "Whitchurch Herald",
-   "date": "2026-12-15T14:41:59+00:00"
-  },
-  {
-   "query": "luxury wedding venue opening",
    "headline": "Stonehenge to become wedding venue",
    "publisher": "London Evening Standard",
    "date": "2026-12-06T08:00:00+00:00"
+  },
+  {
+   "query": "luxury wedding venue opening",
+   "headline": "Whitchurch couple who built successful wedding venue take on major new project",
+   "publisher": "Whitchurch Herald",
+   "date": "2026-12-15T14:41:59+00:00"
   },
   {
    "query": "luxury wedding venue opening",
@@ -4314,21 +4325,9 @@
   },
   {
    "query": "luxury wedding venue opening",
-   "headline": "‘Incredibly chic’: how town hall weddings went from scandalous to super fashionable",
-   "publisher": "The Guardian",
-   "date": "2026-12-11T14:00:00+00:00"
-  },
-  {
-   "query": "luxury wedding venue opening",
    "headline": "Wetherby wedding venue celebrates milestone 10th award at Yorkshire Wedding Awards 2026",
    "publisher": "Harrogate Advertiser",
-   "date": "2026-12-03T11:29:00+00:00"
-  },
-  {
-   "query": "luxury wedding venue opening",
-   "headline": "Hotel near Helensburgh ‘in administration’ as bookings cancelled",
-   "publisher": "Helensburgh Advertiser",
-   "date": "2026-12-01T08:00:00+00:00"
+   "date": "2026-12-03T08:00:00+00:00"
   },
   {
    "query": "destination wedding trend",
@@ -4356,21 +4355,21 @@
   },
   {
    "query": "destination wedding trend",
-   "headline": "Beyond the Big Day: Destination Weddings with Hilton",
-   "publisher": "Stories From Hilton",
-   "date": "2026-11-24T08:00:00+00:00"
-  },
-  {
-   "query": "destination wedding trend",
    "headline": "Rs 41 Lakh On A Wedding? Why Indian Households Spend Nearly A Year's Income On One Event",
    "publisher": "NDTV Profit",
    "date": "2026-12-10T08:46:34+00:00"
   },
   {
    "query": "destination wedding trend",
-   "headline": "How to Host a Destination Wedding That Everyone Will Enjoy",
-   "publisher": "The New York Times",
-   "date": "2026-12-07T08:00:00+00:00"
+   "headline": "Beyond the Big Day: Destination Weddings with Hilton",
+   "publisher": "Stories From Hilton",
+   "date": "2026-11-24T08:00:00+00:00"
+  },
+  {
+   "query": "destination wedding trend",
+   "headline": "Wedding Event Trends That Are Making Celebrations More Meaningful",
+   "publisher": "Yonkers Times",
+   "date": "2026-12-01T08:00:00+00:00"
   },
   {
    "query": "destination wedding trend",
@@ -4386,15 +4385,15 @@
   },
   {
    "query": "destination wedding trend",
-   "headline": "Destination weddings to boost Guj’s economy by Rs 40,000 crore",
-   "publisher": "Ahmedabad Mirror",
-   "date": "2026-11-28T08:00:00+00:00"
-  },
-  {
-   "query": "destination wedding trend",
    "headline": "Wedding services order bookings cross INR 250 crore as The Wedding Company expands into Kerala",
    "publisher": "ET TravelWorld",
    "date": "2026-12-03T08:00:00+00:00"
+  },
+  {
+   "query": "destination wedding trend",
+   "headline": "A Wedding Keepsake You Can Hold — and Read",
+   "publisher": "The New York Times",
+   "date": "2026-12-12T10:00:38+00:00"
   },
   {
    "query": "destination wedding trend",
@@ -4404,15 +4403,15 @@
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "Stonehenge to hold weddings inside stone circle from 2027",
-   "publisher": "BBC",
-   "date": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "query": "wedding venue hotel opening",
    "headline": "From wedding aisle to lunchtime table: Willington Hall is opening its doors to a new generation of guests",
    "publisher": "About Manchester",
    "date": "2026-12-16T10:32:17+00:00"
+  },
+  {
+   "query": "wedding venue hotel opening",
+   "headline": "Flintshire wedding venue set to re-open with new owners and new name in 2027",
+   "publisher": "Leader Live",
+   "date": "2026-12-15T13:46:03+00:00"
   },
   {
    "query": "wedding venue hotel opening",
@@ -4422,9 +4421,15 @@
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "Flintshire wedding venue set to re-open with new owners and new name in 2027",
-   "publisher": "Leader Live",
-   "date": "2026-12-15T13:46:03+00:00"
+   "headline": "Northamptonshire luxury hotel crowned best wedding venue in the East Midlands",
+   "publisher": "Northamptonshire Telegraph",
+   "date": "2026-11-24T08:00:00+00:00"
+  },
+  {
+   "query": "wedding venue hotel opening",
+   "headline": "Beloved hotel near Edinburgh issues update after plunging into administration",
+   "publisher": "Edinburgh Live",
+   "date": "2026-11-19T08:00:00+00:00"
   },
   {
    "query": "wedding venue hotel opening",
@@ -4440,9 +4445,9 @@
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "Northamptonshire luxury hotel crowned best wedding venue in the East Midlands",
-   "publisher": "Northamptonshire Telegraph",
-   "date": "2026-11-24T08:00:00+00:00"
+   "headline": "8 of the best wedding venues in Sheffield",
+   "publisher": "SquareMeal",
+   "date": "2026-11-30T08:00:00+00:00"
   },
   {
    "query": "wedding venue hotel opening",
@@ -4452,171 +4457,21 @@
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "Andy and Kim Murray opens doors to their luxury Scottish hotel in new TV series tonight",
-   "publisher": "ScottishNews.com",
-   "date": "2026-12-06T08:00:00+00:00"
+   "headline": "Alan Carr advertises his £3.3m Scottish castle as a wedding venue",
+   "publisher": "Daily Mail",
+   "date": "2026-11-25T08:00:00+00:00"
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "8 of the best wedding venues in Sheffield",
-   "publisher": "SquareMeal",
+   "headline": "'Extraordinary' Leicestershire hotel and theatre sold after '25 rollercoaster years'",
+   "publisher": "Leicester Mercury",
    "date": "2026-11-30T08:00:00+00:00"
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "The best five-star hotels in London",
-   "publisher": "Luxury London",
-   "date": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "query": "wedding venue hotel opening",
-   "headline": "Body found in search for missing boy, 5, near wedding venue | ITV News",
-   "publisher": "ITVX",
-   "date": "2026-12-15T16:29:18+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "MPs warn UK events industry risks losing world status unless red tape is cut",
-   "publisher": "Business Live",
-   "date": "2026-11-25T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "New Report Reveals UK Music Industry Generates Record £8.4 Billion for UK Economy",
-   "publisher": "Event Industry News",
-   "date": "2026-11-17T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Major sporting and cultural events: MPs urge new government approach to protect standing on world stage",
-   "publisher": "UK Parliament",
-   "date": "2026-11-25T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Economic Crime Congress 2026 - Leading the Collective Response to a Global Threat",
-   "publisher": "UK Finance",
-   "date": "2026-12-03T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "UK events at risk if not 'set free' from red tape, say MPs",
-   "publisher": "C&IT",
-   "date": "2026-11-25T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Cannabis Events UK: Dates for Clinicians and Industry in 2026–2027",
-   "publisher": "cannabishealthnews.co.uk",
-   "date": "2026-11-17T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "New service improves digital adverse event reporting for the animal medicines industry",
-   "publisher": "GOV.UK",
-   "date": "2026-12-01T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "The AHDB Big Scottish Crops Conference",
-   "publisher": "AHDB",
-   "date": "2026-12-10T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "ITRE mission to United Kingdom, 26-28/10/2026 | Missions | Events | ITRE | Committees",
-   "publisher": "European Parliament",
-   "date": "2026-12-01T11:20:55+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Rethinking Water UK 2026",
-   "publisher": "Water Magazine",
-   "date": "2026-11-17T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Events industry must challenge convention in 2027 predicts, Lemon Lane",
-   "publisher": "StandOut Magazine",
-   "date": "2026-12-15T11:44:40+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
-   "publisher": "IMechE",
-   "date": "2026-12-10T06:23:48+00:00"
-  },
-  {
-   "query": "wedding survey UK",
-   "headline": "Inside Cameron Norrie And Louise Jacobi’s Christmastime Wedding At Kensington Palace",
-   "publisher": "British Vogue",
-   "date": "2026-12-10T11:29:48+00:00"
-  },
-  {
-   "query": "wedding survey UK",
-   "headline": "What are Britons doing for Christmas in 2026?",
-   "publisher": "YouGov",
-   "date": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "query": "wedding survey UK",
-   "headline": "Speak Now Or Forever Hold Your Cringe: 80 Mortifying Wedding Moments",
-   "publisher": "AOL.co.uk",
-   "date": "2026-12-06T08:00:00+00:00"
-  },
-  {
-   "query": "wedding survey UK",
-   "headline": "Who is Roman Kemp's 'wife' Carmen Gaggero? All the details from secret wedding revealed",
-   "publisher": "Cosmopolitan",
-   "date": "2026-12-09T11:31:20+00:00"
-  },
-  {
-   "query": "wedding survey UK",
-   "headline": "Cheshire wedding expert launches free planning platform",
-   "publisher": "Yahoo News UK",
-   "date": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "query": "wedding survey UK",
-   "headline": "Skittles “Wedding” voted 2026 Audio Ad of the Year",
-   "publisher": "Campaign UK",
-   "date": "2026-12-15T11:38:51+00:00"
-  },
-  {
-   "query": "wedding survey UK",
-   "headline": "North Wales castle tops survey - and it's not in Caernarfon or Conwy",
-   "publisher": "North Wales Live",
-   "date": "2026-11-21T08:00:00+00:00"
-  },
-  {
-   "query": "wedding survey UK",
-   "headline": "Matt Damon Picks Zendaya’s Wedding Over Taylor Swift’s",
-   "publisher": "AOL.co.uk",
-   "date": "2026-12-03T08:00:00+00:00"
-  },
-  {
-   "query": "wedding costs",
-   "headline": "Chinese couples seek brand sponsorships to offset rising wedding costs",
-   "publisher": "South China Morning Post",
-   "date": "2026-11-18T08:00:00+00:00"
-  },
-  {
-   "query": "wedding costs",
-   "headline": "Rising Wedding Costs Push Indian Families To Rethink Guest Lists, Venues & Celebrations",
-   "publisher": "Everything Experiential",
-   "date": "2026-11-24T08:00:00+00:00"
-  },
-  {
-   "query": "wedding costs",
-   "headline": "Cheshire wedding expert launches free planning platform",
-   "publisher": "Warrington Guardian",
-   "date": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "query": "wedding costs",
-   "headline": "“90210 ”Alum AnnaLynne McCord Responds to Wedding Registry Criticism and Shares the Important Lesson She Learned",
-   "publisher": "AOL.co.uk",
-   "date": "2026-12-15T21:10:35+00:00"
+   "headline": "Scottish hotel and wedding venue issues update after falling into administration",
+   "publisher": "Daily Record",
+   "date": "2026-11-19T08:00:00+00:00"
   }
  ],
  "page_changes": [
