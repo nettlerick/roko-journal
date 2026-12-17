@@ -73,7 +73,56 @@
  "series": "Journal",
  "date": "2026-12-17T02:04",
  "updated": "2026-12-17T02:04",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/exclusive-use-wedding-venues-explained/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@385fc0aca95c317ec81dcf3469222179f55b0420/media/exclusive-use-wedding-venues-explained/cover.webp"
+  },
+  {
+   "credit": "Photo: This Photo was taken by Wolfgang Moroder . Feel free to use my photos, but please mention me as the author and send me a, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Villa_Igiea_a_Palermo_salone.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/exclusive-use-wedding-venues-explained/1.webp",
+   "width": 1600,
+   "height": 985,
+   "alt": "Palace ballroom interior",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@385fc0aca95c317ec81dcf3469222179f55b0420/media/exclusive-use-wedding-venues-explained/1.webp"
+  },
+  {
+   "credit": "Photo: Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Villa_La_Petraia_garden_(81851p).jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/exclusive-use-wedding-venues-explained/2.webp",
+   "width": 1600,
+   "height": 771,
+   "alt": "Italian villa and gardens",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@385fc0aca95c317ec81dcf3469222179f55b0420/media/exclusive-use-wedding-venues-explained/2.webp"
+  },
+  {
+   "credit": "Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_C%C3%A1diz,_Espa%C3%B1a,_2015-12-08,_DD_69-71_HDR.JPG",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/exclusive-use-wedding-venues-explained/3.webp",
+   "width": 1600,
+   "height": 882,
+   "alt": "Chandelier in a grand room",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@385fc0aca95c317ec81dcf3469222179f55b0420/media/exclusive-use-wedding-venues-explained/3.webp"
+  }
+ ],
  "categories": [
   "wedding-castles-and-estates",
   "wedding-hotels-and-resorts"
