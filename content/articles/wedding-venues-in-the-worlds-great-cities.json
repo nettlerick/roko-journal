@@ -68,7 +68,56 @@
  "series": "Journal",
  "date": "2026-12-18T02:03",
  "updated": "2026-12-18T02:03",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Matti Blume, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Chandelier_(_1030220).jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-venues-in-the-worlds-great-cities/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Chandelier in a grand room",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@0ab3501d62d6cc22c11e371ef6680bb014d7d66d/media/wedding-venues-in-the-worlds-great-cities/cover.webp"
+  },
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Reception_lounge_at_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-venues-in-the-worlds-great-cities/1.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@0ab3501d62d6cc22c11e371ef6680bb014d7d66d/media/wedding-venues-in-the-worlds-great-cities/1.webp"
+  },
+  {
+   "credit": "Photo: Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Villa_Monteoriolo_(92174p)2.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-venues-in-the-worlds-great-cities/2.webp",
+   "width": 1600,
+   "height": 667,
+   "alt": "Italian villa and gardens",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@0ab3501d62d6cc22c11e371ef6680bb014d7d66d/media/wedding-venues-in-the-worlds-great-cities/2.webp"
+  },
+  {
+   "credit": "Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:20191207_City_Palace,_Udaipur_1701_7325.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-venues-in-the-worlds-great-cities/3.webp",
+   "width": 1600,
+   "height": 910,
+   "alt": "Lakeside palaces in Udaipur",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@0ab3501d62d6cc22c11e371ef6680bb014d7d66d/media/wedding-venues-in-the-worlds-great-cities/3.webp"
+  }
+ ],
  "categories": [
   "wedding-venues"
  ]
