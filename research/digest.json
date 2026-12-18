@@ -1,6 +1,24 @@
 {
- "generated": "2026-12-18T02:01+00:00",
+ "generated": "2026-12-18T08:04+00:00",
  "feed_items": [
+  {
+   "url": "https://www.albawaba.com/business/pr/community-development-authority-dubai-1643665",
+   "title": "The Community Development Authority in Dubai and flydubai Strengthen Support for Emirati Families Through ‘Dubai Weddings’",
+   "summary": "The Community Development Authority (CDA) in Dubai and flydubai have signed a Memorandum of Understanding (MoU) to expand their collaboration in support ...",
+   "date": "2026-12-17T21:54:00+00:00",
+   "publisher": "Al Bawaba",
+   "kind": "news",
+   "query": "Dubai wedding"
+  },
+  {
+   "url": "https://www.financialexpress.com/business/industry-hotel-stocks-ihcl-itc-hotels-leela-chalet-hotels-nomura-buy-4413772/",
+   "title": "Hotel stocks: Wedding boom to drive growth, Nomura bullish on IHCL, ITC Hotels",
+   "summary": "Nomura sees India hotel growth from FY28 weddings, MICE events and tight supply, with Buy calls on IHCL and ITC Hotels. See key drivers.",
+   "date": "2026-12-17T21:43:00+00:00",
+   "publisher": "The Financial Express",
+   "kind": "news",
+   "query": "hospitality weddings"
+  },
   {
    "url": "https://www.hospitalitynet.org/news/4136132/planhotel-hospitality-group-modernizes-luxury-all-inclusive-stays-and-grows-upsell-revenue-with-canary-technologies",
    "title": "Planhotel Hospitality Group Modernizes Luxury All-Inclusive Stays and Grows Upsell Revenue with Canary Technologies",
@@ -53,6 +71,15 @@
    "publisher": "Moneycontrol",
    "kind": "news",
    "query": "destination wedding"
+  },
+  {
+   "url": "https://www.voguearabia.com/article/wedding-dress-trends-2027-according-to-designers",
+   "title": "The Wedding Dress Trends Defining 2027, According to Designers",
+   "summary": "As a new generation of brides embraces a more fashion-conscious approach to wedding dressing, bridalwear is finding a fresh balance between heritage and contemporary design. And nowhere is this more ...",
+   "date": "2026-12-16T21:48:00+00:00",
+   "publisher": "voguearabia.com",
+   "kind": "news",
+   "query": "Instagram wedding trend"
   },
   {
    "url": "https://www.msn.com/en-in/news/other/mehendi-to-reception-try-your-wedding-season-hairstyles-on-a-photo-first/ar-AA2jJVMv",
@@ -1704,31 +1731,6 @@
    "summary": "Destination weddings in India see rising costs. Learn how to budget for accommodation, logistics, vendor fees, and hidden expenses to avoid overspending.",
    "date": "2026-12-05T22:07:00+00:00",
    "publisher": "CNBCTV18",
-   "kind": "news",
-   "query": "destination wedding"
-  },
-  {
-   "url": "https://www.harpersbazaar.com/celebrity/latest/a60650699/elle-fanning-gus-wenner-relationship-timeline/",
-   "title": "Elle Fanning and Gus Wenner’s Full Relationship Timeline",
-   "summary": "From their first date to their engagement",
-   "date": "2026-12-05T20:11:00+00:00",
-   "publisher": "Harper's Bazaar",
-   "kind": "luxury"
-  },
-  {
-   "url": "https://www.vogue.com/article/wedding-trends-2027",
-   "title": "The 2027 Wedding Trends That Are In—and Out—for the Year Ahead",
-   "summary": "Top planners share the 2027 wedding trends that will define celebrations this year. See what's in—and out—in the world of weddings.",
-   "date": "2026-12-05T16:05:53+00:00",
-   "publisher": "Vogue",
-   "kind": "luxury"
-  },
-  {
-   "url": "https://risingnepaldaily.com/news/89423",
-   "title": "Nepal’s Wedding Tourism",
-   "summary": "Home Minister Sudhan Gurung's recent wedding has sparked a positive debate about destination weddings. Nepal has many natural wonders waiting to be visited by many around the world. Destination weddi ...",
-   "date": "2026-12-05T16:01:00+00:00",
-   "publisher": "risingnepaldaily",
    "kind": "news",
    "query": "destination wedding"
   }
@@ -3924,15 +3926,15 @@
   },
   {
    "query": "wedding trends",
-   "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
-   "publisher": "Vogue Adria",
-   "date": "2026-11-21T08:00:00+00:00"
-  },
-  {
-   "query": "wedding trends",
    "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
    "publisher": "Vogue Arabia",
    "date": "2026-12-17T05:48:49+00:00"
+  },
+  {
+   "query": "wedding trends",
+   "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
+   "publisher": "Vogue Adria",
+   "date": "2026-11-21T08:00:00+00:00"
   },
   {
    "query": "wedding trends",
@@ -4104,15 +4106,15 @@
   },
   {
    "query": "viral wedding TikTok",
-   "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
-   "publisher": "MARCA",
-   "date": "2026-11-24T08:00:00+00:00"
-  },
-  {
-   "query": "viral wedding TikTok",
    "headline": "Matching outfits spark marriage rumours about Audrey Cyril and Mr Presh",
    "publisher": "Legit.ng",
    "date": "2026-12-14T07:41:51+00:00"
+  },
+  {
+   "query": "viral wedding TikTok",
+   "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
+   "publisher": "MARCA",
+   "date": "2026-11-24T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
@@ -4137,12 +4139,6 @@
    "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
    "publisher": "Who What Wear",
    "date": "2026-12-02T08:00:00+00:00"
-  },
-  {
-   "query": "wedding Instagram trend",
-   "headline": "I’m getting married.",
-   "publisher": "The Up and Up | Rachel Janfaza",
-   "date": "2026-12-10T16:08:48+00:00"
   },
   {
    "query": "wedding Instagram trend",
@@ -4176,14 +4172,20 @@
   },
   {
    "query": "wedding Instagram trend",
-   "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
-   "publisher": "Thursd",
-   "date": "2026-11-18T11:47:06+00:00"
+   "headline": "Mumbai couple skips big fat wedding, ties the knot with just 8 guests by the seaside",
+   "publisher": "India Today",
+   "date": "2026-11-21T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
-   "headline": "Mumbai couple skips big fat wedding, ties the knot with just 8 guests by the seaside",
-   "publisher": "India Today",
+   "headline": "Miley Cyrus Wedding Pics: Singer Gets Teary-Eyed While Exchanging Vows With Maxx Murando, Dances With Dad Billy",
+   "publisher": "Outlook India",
+   "date": "2026-11-24T11:42:17+00:00"
+  },
+  {
+   "query": "wedding Instagram trend",
+   "headline": "👌 Trending Wedding Invitation Video Editing in Alightmotion Telugu editing Like And share",
+   "publisher": "YouTube",
    "date": "2026-11-21T08:00:00+00:00"
   },
   {
@@ -4224,6 +4226,12 @@
   },
   {
    "query": "Pinterest wedding trends",
+   "headline": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
+   "publisher": "BeautyMatter",
+   "date": "2026-12-08T08:00:00+00:00"
+  },
+  {
+   "query": "Pinterest wedding trends",
    "headline": "Pinterest Trends Report 2027: Maximalist Looks, Feathered Friends",
    "publisher": "nationaljeweler.com",
    "date": "2026-12-17T19:03:57+00:00"
@@ -4253,16 +4261,10 @@
    "date": "2026-12-08T08:00:00+00:00"
   },
   {
-   "query": "Pinterest wedding trends",
-   "headline": "Pinterest's 2027 forecast: 21 trends, 189 numbers and no time frame",
-   "publisher": "PPC Land",
-   "date": "2026-12-09T08:00:00+00:00"
-  },
-  {
    "query": "luxury wedding venue opening",
-   "headline": "Best luxury wedding venues in London: 22 places for a high-end celebration",
+   "headline": "Best wedding venues in Leeds: 9 must-see venues for every kind of celebration",
    "publisher": "SquareMeal",
-   "date": "2026-11-18T08:00:00+00:00"
+   "date": "2026-11-25T08:00:00+00:00"
   },
   {
    "query": "luxury wedding venue opening",
@@ -4320,15 +4322,15 @@
   },
   {
    "query": "luxury wedding venue opening",
-   "headline": "Best wedding venues in Leeds: 9 must-see venues for every kind of celebration",
-   "publisher": "SquareMeal",
-   "date": "2026-11-25T08:00:00+00:00"
-  },
-  {
-   "query": "luxury wedding venue opening",
    "headline": "Ceredigion hotel wins wedding venue award",
    "publisher": "Cambrian News",
    "date": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "query": "luxury wedding venue opening",
+   "headline": "8 of the best wedding venues in Sheffield",
+   "publisher": "SquareMeal",
+   "date": "2026-11-30T08:00:00+00:00"
   },
   {
    "query": "destination wedding trend",
@@ -4370,7 +4372,7 @@
    "query": "destination wedding trend",
    "headline": "No one is telling India’s rich what to spend on weddings. But must they be so vulgar?",
    "publisher": "ThePrint",
-   "date": "2026-12-17T05:42:53+00:00"
+   "date": "2026-12-17T09:52:15+00:00"
   },
   {
    "query": "destination wedding trend",
@@ -4404,15 +4406,15 @@
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "From wedding aisle to lunchtime table: Willington Hall is opening its doors to a new generation of guests",
-   "publisher": "About Manchester",
-   "date": "2026-12-16T10:32:17+00:00"
-  },
-  {
-   "query": "wedding venue hotel opening",
    "headline": "New Village Hotel applies for marriage licence ahead of opening",
    "publisher": "The Star",
    "date": "2026-12-17T09:13:00+00:00"
+  },
+  {
+   "query": "wedding venue hotel opening",
+   "headline": "From wedding aisle to lunchtime table: Willington Hall is opening its doors to a new generation of guests",
+   "publisher": "About Manchester",
+   "date": "2026-12-16T10:32:17+00:00"
   },
   {
    "query": "wedding venue hotel opening",
@@ -4452,27 +4454,27 @@
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "8 of the best wedding venues in Sheffield",
-   "publisher": "SquareMeal",
-   "date": "2026-11-30T08:00:00+00:00"
-  },
-  {
-   "query": "wedding venue hotel opening",
    "headline": "Stonehenge to become wedding venue from next year",
    "publisher": "Hampshire Chronicle",
    "date": "2026-12-08T00:01:20+00:00"
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "Scottish hotel and wedding venue issues update after falling into administration",
-   "publisher": "Daily Record",
-   "date": "2026-11-19T08:00:00+00:00"
-  },
-  {
-   "query": "wedding venue hotel opening",
    "headline": "Body found in search for missing boy, 5, near wedding venue | ITV News",
    "publisher": "ITVX",
    "date": "2026-12-15T16:29:18+00:00"
+  },
+  {
+   "query": "wedding venue hotel opening",
+   "headline": "'Extraordinary' Leicestershire hotel and theatre sold after '25 rollercoaster years'",
+   "publisher": "Leicester Mercury",
+   "date": "2026-11-30T08:00:00+00:00"
+  },
+  {
+   "query": "wedding venue hotel opening",
+   "headline": "Andy and Kim Murray opens doors to their luxury Scottish hotel in new TV series tonight",
+   "publisher": "ScottishNews.com",
+   "date": "2026-12-06T08:00:00+00:00"
   },
   {
    "query": "events industry UK",
@@ -4491,6 +4493,12 @@
    "headline": "Economic Crime Congress 2026 - Leading the Collective Response to a Global Threat",
    "publisher": "UK Finance",
    "date": "2026-12-03T08:00:00+00:00"
+  },
+  {
+   "query": "events industry UK",
+   "headline": "Event industry trends 2027: 9 predictions to plan around",
+   "publisher": "SquareMeal",
+   "date": "2026-12-09T08:00:00+00:00"
   },
   {
    "query": "events industry UK",
@@ -4524,15 +4532,9 @@
   },
   {
    "query": "events industry UK",
-   "headline": "Silverstone launches foundation to support UK charities",
-   "publisher": "Event Industry News",
-   "date": "2026-11-18T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
    "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
    "publisher": "IMechE",
-   "date": "2026-12-09T08:00:00+00:00"
+   "date": "2026-12-01T08:00:00+00:00"
   },
   {
    "query": "events industry UK",
@@ -4547,76 +4549,76 @@
    "date": "2026-12-15T11:44:40+00:00"
   },
   {
-   "query": "wedding costs",
-   "headline": "Chinese couples seek brand sponsorships to offset rising wedding costs",
-   "publisher": "South China Morning Post",
-   "date": "2026-11-18T08:00:00+00:00"
+   "query": "wedding survey UK",
+   "headline": "Inside Cameron Norrie And Louise Jacobi’s Christmastime Wedding At Kensington Palace",
+   "publisher": "British Vogue",
+   "date": "2026-12-10T11:29:48+00:00"
   },
   {
-   "query": "wedding costs",
-   "headline": "Rising Wedding Costs Push Indian Families To Rethink Guest Lists, Venues & Celebrations",
-   "publisher": "Everything Experiential",
-   "date": "2026-11-24T08:00:00+00:00"
-  },
-  {
-   "query": "wedding costs",
-   "headline": "Wedding planner's new global platform to help couples take stress out of the big day",
-   "publisher": "Chester Standard",
+   "query": "wedding survey UK",
+   "headline": "What are Britons doing for Christmas in 2026?",
+   "publisher": "YouGov",
    "date": "2026-12-07T08:00:00+00:00"
   },
   {
-   "query": "wedding costs",
-   "headline": "Cheshire wedding expert launches free planning platform",
-   "publisher": "Warrington Guardian",
-   "date": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "query": "wedding costs",
-   "headline": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
-   "publisher": "Livemint",
-   "date": "2026-12-11T17:00:12+00:00"
-  },
-  {
-   "query": "wedding costs",
-   "headline": "“90210 ”Alum AnnaLynne McCord Responds to Wedding Registry Criticism and Shares the Important Lesson She Learned",
+   "query": "wedding survey UK",
+   "headline": "Speak Now Or Forever Hold Your Cringe: 80 Mortifying Wedding Moments",
    "publisher": "AOL.co.uk",
-   "date": "2026-12-15T21:10:35+00:00"
+   "date": "2026-12-06T08:00:00+00:00"
   },
   {
-   "query": "wedding costs",
-   "headline": "A season for giving: how to pass on wealth tax-efficiently",
-   "publisher": "St Albans Times",
-   "date": "2026-12-16T18:30:56+00:00"
+   "query": "wedding survey UK",
+   "headline": "Cheshire wedding expert launches free planning platform",
+   "publisher": "Yahoo News UK",
+   "date": "2026-12-07T08:00:00+00:00"
   },
   {
-   "query": "wedding costs",
-   "headline": "Hundreds of thousands of rubles for a wedding weigh heavily on young families in Kabardino-Balkaria.",
-   "publisher": "Caucasian Knot",
-   "date": "2026-11-26T08:00:00+00:00"
+   "query": "wedding survey UK",
+   "headline": "Who is Roman Kemp's 'wife' Carmen Gaggero? All the details from secret wedding revealed",
+   "publisher": "Cosmopolitan",
+   "date": "2026-12-09T08:00:00+00:00"
   },
   {
-   "query": "wedding costs",
-   "headline": "Cheshire’s Yvonne Dixon launches The Wedding Editors",
-   "publisher": "Business Up North",
+   "query": "wedding survey UK",
+   "headline": "North Wales castle tops survey - and it's not in Caernarfon or Conwy",
+   "publisher": "North Wales Live",
+   "date": "2026-11-21T08:00:00+00:00"
+  },
+  {
+   "query": "wedding survey UK",
+   "headline": "Event industry trends 2027: 9 predictions to plan around",
+   "publisher": "SquareMeal",
+   "date": "2026-12-09T08:00:00+00:00"
+  },
+  {
+   "query": "wedding survey UK",
+   "headline": "5-year-old boy found dead after being reported missing on UK parents’ wedding day",
+   "publisher": "MLive.com",
+   "date": "2026-12-17T12:06:00+00:00"
+  },
+  {
+   "query": "wedding survey UK",
+   "headline": "Who is Jill Scott's new wife, Shelly Unitt? As pair celebrate wedding after 6-year engagement",
+   "publisher": "Cosmopolitan",
+   "date": "2026-12-17T12:01:39+00:00"
+  },
+  {
+   "query": "wedding survey UK",
+   "headline": "Matt Damon Picks Zendaya’s Wedding Over Taylor Swift’s",
+   "publisher": "AOL.co.uk",
    "date": "2026-12-03T08:00:00+00:00"
   },
   {
-   "query": "wedding costs",
-   "headline": "Say 'I do' at Stonehenge after custodians of the ancient stones open site to wedding ceremonies",
-   "publisher": "AP News",
-   "date": "2026-12-07T08:00:00+00:00"
+   "query": "wedding survey UK",
+   "headline": "UK jobs market weakens again, recruiters say",
+   "publisher": "NST Online",
+   "date": "2026-12-06T08:00:00+00:00"
   },
   {
-   "query": "wedding costs",
-   "headline": "30,000-yen wedding gift not enough? Rising costs put pressure on newlyweds in Japan",
-   "publisher": "毎日新聞",
-   "date": "2026-12-09T22:04:08+00:00"
-  },
-  {
-   "query": "wedding costs",
-   "headline": "Band, baja, inflation: How rising prices are reshaping this wedding season",
-   "publisher": "Business Standard",
-   "date": "2026-11-23T08:00:00+00:00"
+   "query": "wedding survey UK",
+   "headline": "The dopamine hits tucked inside everyday notifications, according to 5,000 consumers",
+   "publisher": "Baxter Bulletin",
+   "date": "2026-12-16T18:26:22+00:00"
   }
  ],
  "page_changes": [
