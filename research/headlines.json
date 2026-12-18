@@ -51,7 +51,7 @@
   "query": "wedding trends",
   "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
   "publisher": "The Irish News",
-  "date": "2026-12-05T06:00:01+00:00"
+  "date": "2026-12-05T08:00:00+00:00"
  },
  {
   "query": "wedding trends",
@@ -169,6 +169,12 @@
  },
  {
   "query": "viral wedding TikTok",
+  "headline": "The Internet Is Roasting Bride’s Unhinged Wedding Guest Rules Sent Three Days Before Ceremony",
+  "publisher": "Bored Panda",
+  "date": "2026-11-20T08:00:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
   "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
   "publisher": "MadameNoire",
   "date": "2026-12-08T23:15:01+00:00"
@@ -178,6 +184,12 @@
   "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
   "publisher": "Who What Wear",
   "date": "2026-12-04T08:00:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "G20 leaders’ Miami family photo sparks wave of memes on TikTok and Instagram",
+  "publisher": "UkrMedia News",
+  "date": "2026-12-17T15:03:39+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -199,21 +211,9 @@
  },
  {
   "query": "viral wedding TikTok",
-  "headline": "G20 Miami family photo sparks viral memes on social media",
-  "publisher": "UkrMedia News",
-  "date": "2026-12-17T15:03:39+00:00"
- },
- {
-  "query": "viral wedding TikTok",
   "headline": "Matching outfits spark marriage rumours about Audrey Cyril and Mr Presh",
   "publisher": "Legit.ng",
   "date": "2026-12-14T07:41:51+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
-  "publisher": "MARCA",
-  "date": "2026-11-24T08:00:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -289,15 +289,15 @@
  },
  {
   "query": "Pinterest wedding trends",
-  "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
-  "publisher": "Mamabella",
-  "date": "2026-12-08T08:00:00+00:00"
- },
- {
-  "query": "Pinterest wedding trends",
   "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
   "publisher": "SquareMeal",
   "date": "2026-11-30T08:00:00+00:00"
+ },
+ {
+  "query": "Pinterest wedding trends",
+  "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
+  "publisher": "Mamabella",
+  "date": "2026-12-08T08:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -457,15 +457,15 @@
  },
  {
   "query": "destination wedding trend",
-  "headline": "Beyond the Big Day: Destination Weddings with Hilton",
-  "publisher": "Stories From Hilton",
-  "date": "2026-11-24T08:00:00+00:00"
- },
- {
-  "query": "destination wedding trend",
   "headline": "Rs 41 Lakh On A Wedding? Why Indian Households Spend Nearly A Year's Income On One Event",
   "publisher": "NDTV Profit",
   "date": "2026-12-10T08:46:34+00:00"
+ },
+ {
+  "query": "destination wedding trend",
+  "headline": "Beyond the Big Day: Destination Weddings with Hilton",
+  "publisher": "Stories From Hilton",
+  "date": "2026-11-24T08:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
@@ -553,9 +553,9 @@
  },
  {
   "query": "wedding venue hotel opening",
-  "headline": "Stonehenge to become wedding venue from next year",
-  "publisher": "Hampshire Chronicle",
-  "date": "2026-12-08T00:01:20+00:00"
+  "headline": "8 of the best wedding venues in Sheffield",
+  "publisher": "SquareMeal",
+  "date": "2026-11-30T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -633,7 +633,7 @@
   "query": "events industry UK",
   "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
   "publisher": "IMechE",
-  "date": "2026-12-01T08:00:00+00:00"
+  "date": "2026-12-16T08:00:00+00:00"
  },
  {
   "query": "events industry UK",
@@ -643,15 +643,15 @@
  },
  {
   "query": "events industry UK",
-  "headline": "Events industry must challenge convention in 2027 predicts, Lemon Lane",
-  "publisher": "StandOut Magazine",
-  "date": "2026-12-15T11:44:40+00:00"
+  "headline": "What Can Event Organisers Learn from an Event That Has Lasted 250 Years?",
+  "publisher": "Event Industry News",
+  "date": "2026-12-08T12:32:10+00:00"
  },
  {
   "query": "wedding survey UK",
   "headline": "Inside Cameron Norrie And Louise Jacobi’s Christmastime Wedding At Kensington Palace",
   "publisher": "British Vogue",
-  "date": "2026-12-10T11:29:48+00:00"
+  "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -685,6 +685,12 @@
  },
  {
   "query": "wedding survey UK",
+  "headline": "UK Man Goes To Pakistan To Marry, Relatives Kill Him Two Days After Wedding",
+  "publisher": "NDTV",
+  "date": "2026-12-18T09:37:56+00:00"
+ },
+ {
+  "query": "wedding survey UK",
   "headline": "Event industry trends 2027: 9 predictions to plan around",
   "publisher": "SquareMeal",
   "date": "2026-12-09T08:00:00+00:00"
@@ -706,12 +712,6 @@
   "headline": "Matt Damon Picks Zendaya’s Wedding Over Taylor Swift’s",
   "publisher": "AOL.co.uk",
   "date": "2026-12-03T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "UK jobs market weakens again, recruiters say",
-  "publisher": "NST Online",
-  "date": "2026-12-06T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -781,14 +781,14 @@
  },
  {
   "query": "wedding costs",
-  "headline": "Band, baja, inflation: How rising prices are reshaping this wedding season",
-  "publisher": "Business Standard",
-  "date": "2026-11-23T08:00:00+00:00"
+  "headline": "Hana Financial's free wedding halls prompt calls for rival banks to follow suit",
+  "publisher": "The Korea Times",
+  "date": "2026-12-18T06:15:03+00:00"
  },
  {
   "query": "wedding costs",
-  "headline": "Rs 41 Lakh On A Wedding? Why Indian Households Spend Nearly A Year's Income On One Event",
-  "publisher": "NDTV Profit",
-  "date": "2026-12-10T08:46:34+00:00"
+  "headline": "Band, baja, inflation: How rising prices are reshaping this wedding season",
+  "publisher": "Business Standard",
+  "date": "2026-11-23T08:00:00+00:00"
  }
 ]
