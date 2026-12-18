@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:04:23+00:00",
+ "generated": "2026-12-18T11:13:44+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -8665,7 +8665,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-18T08:04+00:00",
+  "generated": "2026-12-18T11:13+00:00",
   "rising_searches": {
    "date": "2026-12-14",
    "compared_with": "2026-12-07",
@@ -10848,6 +10848,22 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.vogue.com/article/the-best-bachelorette-party-destinations",
+    "title": "The 15 Best Bachelorette Party Destinations for Every Type of Bride",
+    "summary": "Searching for the best bachelorette party destinations? Here are a few of our favorites, from international party hubs to stateside wellness retreats.",
+    "date": "2026-12-18T11:00:00+00:00",
+    "publisher": "Vogue",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.vogue.com/article/winter-wedding-dress-styling-ideas",
+    "title": "3 Winter Wedding Styling Ideas We’re Copying from Vogue Brides",
+    "summary": "From bridal white boots to flowy capes, these winter wedding dress ideas are inspired by real Vogue brides—here's how to make each look your own.",
+    "date": "2026-12-18T11:00:00+00:00",
+    "publisher": "Vogue",
+    "kind": "luxury"
+   },
+   {
     "url": "https://www.albawaba.com/business/pr/community-development-authority-dubai-1643665",
     "title": "The Community Development Authority in Dubai and flydubai Strengthen Support for Emirati Families Through ‘Dubai Weddings’",
     "summary": "The Community Development Authority (CDA) in Dubai and flydubai have signed a Memorandum of Understanding (MoU) to expand their collaboration in support ...",
@@ -10979,6 +10995,15 @@
    },
    {
     "url": "https://www.msn.com/en-us/money/personalfinance/woman-spent-3-000-on-friend-s-destination-wedding-but-bride-wanted-more/ar-AA2jH8Tq",
+    "title": "Woman spent $3,000 on friend’s destination wedding but bride wanted more",
+    "summary": "After spending more than $3,000 on her friend's wedding, a bridesmaid received an unexpected text.",
+    "date": "2026-12-16T08:28:30+00:00",
+    "publisher": "Newsweek on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-us/news/other/woman-spent-3-000-on-friend-s-destination-wedding-but-bride-wanted-more/ar-AA2jH8Tq",
     "title": "Woman spent $3,000 on friend’s destination wedding but bride wanted more",
     "summary": "After spending more than $3,000 on her friend's wedding, a bridesmaid received an unexpected text.",
     "date": "2026-12-16T08:28:30+00:00",
@@ -11334,33 +11359,6 @@
     "publisher": "Zee News on MSN",
     "kind": "news",
     "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/travel/honeymoons-and-getaways/beautiful-wedding-destinations-in-india-for-a-dream-destination-wedding/ar-AA2jL14y",
-    "title": "Beautiful wedding destinations in India for a dream destination wedding",
-    "summary": "From royal palace celebrations to beachside ceremonies, explore five beautiful Indian destinations for a memorable wedding surrounded by stunning settings.",
-    "date": "2026-12-13T06:34:29+00:00",
-    "publisher": "Zee News on MSN",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/travel/general/beautiful-wedding-destinations-in-india-for-a-dream-destination-wedding/ar-AA2jL14y",
-    "title": "Beautiful wedding destinations in India for a dream destination wedding",
-    "summary": "From royal palace celebrations to beachside ceremonies, explore five beautiful Indian destinations for a memorable wedding surrounded by stunning settings.",
-    "date": "2026-12-13T06:34:29+00:00",
-    "publisher": "Zee News on MSN",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/food-and-drink/beverages/delhi-govt-cancels-fssai-licences-of-2-establishments-for-violating-food-safety-norms/ar-AA2jrOXN",
-    "title": "Delhi govt cancels FSSAI licences of 2 establishments for violating food-safety norms",
-    "summary": "New Delhi, Dec 13 (PTI) The Delhi government has cancelled the licences of two establishments for violating food-safety norms during a drive undertaken in the ongoing wedding season, a statement said ...",
-    "date": "2026-12-13T04:44:00+00:00",
-    "publisher": "Press Trust of India on MSN",
-    "kind": "news",
-    "query": "wedding season India"
    }
   ],
   "headlines": [
@@ -11416,7 +11414,7 @@
     "query": "wedding trends",
     "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
     "publisher": "The Irish News",
-    "date": "2026-12-05T06:00:01+00:00"
+    "date": "2026-12-05T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -11534,6 +11532,12 @@
    },
    {
     "query": "viral wedding TikTok",
+    "headline": "The Internet Is Roasting Bride’s Unhinged Wedding Guest Rules Sent Three Days Before Ceremony",
+    "publisher": "Bored Panda",
+    "date": "2026-11-20T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
     "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
     "publisher": "MadameNoire",
     "date": "2026-12-08T23:15:01+00:00"
@@ -11543,6 +11547,12 @@
     "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
     "publisher": "Who What Wear",
     "date": "2026-12-04T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "G20 leaders’ Miami family photo sparks wave of memes on TikTok and Instagram",
+    "publisher": "UkrMedia News",
+    "date": "2026-12-17T15:03:39+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -11564,21 +11574,9 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "G20 Miami family photo sparks viral memes on social media",
-    "publisher": "UkrMedia News",
-    "date": "2026-12-17T15:03:39+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "Matching outfits spark marriage rumours about Audrey Cyril and Mr Presh",
     "publisher": "Legit.ng",
     "date": "2026-12-14T07:41:51+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
-    "publisher": "MARCA",
-    "date": "2026-11-24T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11654,15 +11652,15 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
-    "publisher": "Mamabella",
-    "date": "2026-12-08T08:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
     "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
     "publisher": "SquareMeal",
     "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
+    "publisher": "Mamabella",
+    "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
