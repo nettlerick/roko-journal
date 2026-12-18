@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T02:05:02+00:00",
+ "generated": "2026-12-18T08:04:23+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -8665,7 +8665,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-18T02:01+00:00",
+  "generated": "2026-12-18T08:04+00:00",
   "rising_searches": {
    "date": "2026-12-14",
    "compared_with": "2026-12-07",
@@ -10848,6 +10848,24 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.albawaba.com/business/pr/community-development-authority-dubai-1643665",
+    "title": "The Community Development Authority in Dubai and flydubai Strengthen Support for Emirati Families Through ‘Dubai Weddings’",
+    "summary": "The Community Development Authority (CDA) in Dubai and flydubai have signed a Memorandum of Understanding (MoU) to expand their collaboration in support ...",
+    "date": "2026-12-17T21:54:00+00:00",
+    "publisher": "Al Bawaba",
+    "kind": "news",
+    "query": "Dubai wedding"
+   },
+   {
+    "url": "https://www.financialexpress.com/business/industry-hotel-stocks-ihcl-itc-hotels-leela-chalet-hotels-nomura-buy-4413772/",
+    "title": "Hotel stocks: Wedding boom to drive growth, Nomura bullish on IHCL, ITC Hotels",
+    "summary": "Nomura sees India hotel growth from FY28 weddings, MICE events and tight supply, with Buy calls on IHCL and ITC Hotels. See key drivers.",
+    "date": "2026-12-17T21:43:00+00:00",
+    "publisher": "The Financial Express",
+    "kind": "news",
+    "query": "hospitality weddings"
+   },
+   {
     "url": "https://www.hospitalitynet.org/news/4136132/planhotel-hospitality-group-modernizes-luxury-all-inclusive-stays-and-grows-upsell-revenue-with-canary-technologies",
     "title": "Planhotel Hospitality Group Modernizes Luxury All-Inclusive Stays and Grows Upsell Revenue with Canary Technologies",
     "summary": "Planhotel’s Diamonds Resorts brand is deploying Canary’s AI platform across properties in the Maldives, Zanzibar and Kenya to automate check-in, upselling and guest communication.",
@@ -10899,6 +10917,15 @@
     "publisher": "Moneycontrol",
     "kind": "news",
     "query": "destination wedding"
+   },
+   {
+    "url": "https://www.voguearabia.com/article/wedding-dress-trends-2027-according-to-designers",
+    "title": "The Wedding Dress Trends Defining 2027, According to Designers",
+    "summary": "As a new generation of brides embraces a more fashion-conscious approach to wedding dressing, bridalwear is finding a fresh balance between heritage and contemporary design. And nowhere is this more ...",
+    "date": "2026-12-16T21:48:00+00:00",
+    "publisher": "voguearabia.com",
+    "kind": "news",
+    "query": "Instagram wedding trend"
    },
    {
     "url": "https://www.msn.com/en-in/news/other/mehendi-to-reception-try-your-wedding-season-hairstyles-on-a-photo-first/ar-AA2jJVMv",
@@ -11334,33 +11361,6 @@
     "publisher": "Press Trust of India on MSN",
     "kind": "news",
     "query": "wedding season India"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/world-of-anaar-rethinks-indian-wedding-footwear-with-juttis-and-contemporary-heels/ar-AA2jrG2J",
-    "title": "World of Anaar rethinks Indian wedding footwear with juttis and contemporary heels",
-    "summary": "Indian weddings are a marathon of outfit changes, dance floors and back-to-back celebrations. And your footwear needs to keep up. With its AW26 Wedding Season Edit, World of Anaar looks beyond the ...",
-    "date": "2026-12-12T23:05:25+00:00",
-    "publisher": "Indulgexpress on MSN",
-    "kind": "news",
-    "query": "wedding season India"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/ethel-caterham-dies-at-117-how-worlds-oldest-person-lived-through-world-wars-survived-covid-19/ar-AA2jqeOT",
-    "title": "Ethel Caterham dies at 117: How World's oldest person lived through World Wars, survived COVID-19",
-    "summary": "Ethel Caterham, the world’s oldest living person from 2025, died in Surrey on December 10, 2026, aged 117, LongeviQuest confirmed. Born in 1909, she travelled alone to India at 18 and later lived ...",
-    "date": "2026-12-12T17:09:00+00:00",
-    "publisher": "The Times of India on MSN",
-    "kind": "news",
-    "query": "luxury wedding venue"
-   },
-   {
-    "url": "https://www.thehindu.com/business/Industry/sun-siyam-bets-on-resort-upgrades-eyes-indias-luxury-traveler-weddings-open-to-asset-light-global-expansion/article71781358.ece",
-    "title": "Sun Siyam bets on resort upgrades, eyes India’s luxury traveler, weddings; open to asset-light global expansion",
-    "summary": "Sun Siyam boosts resort upgrades, targets India’s luxury travelers and weddings, with asset-light expansion and tiered Indian markets.",
-    "date": "2026-12-12T17:00:00+00:00",
-    "publisher": "The Hindu",
-    "kind": "news",
-    "query": "hospitality weddings"
    }
   ],
   "headlines": [
@@ -11390,15 +11390,15 @@
    },
    {
     "query": "wedding trends",
-    "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
-    "publisher": "Vogue Adria",
-    "date": "2026-11-21T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
     "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
     "publisher": "Vogue Arabia",
     "date": "2026-12-17T05:48:49+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
+    "publisher": "Vogue Adria",
+    "date": "2026-11-21T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -11570,15 +11570,15 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
-    "publisher": "MARCA",
-    "date": "2026-11-24T08:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "Matching outfits spark marriage rumours about Audrey Cyril and Mr Presh",
     "publisher": "Legit.ng",
     "date": "2026-12-14T07:41:51+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
+    "publisher": "MARCA",
+    "date": "2026-11-24T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11603,12 +11603,6 @@
     "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
     "publisher": "Who What Wear",
     "date": "2026-12-02T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "I’m getting married.",
-    "publisher": "The Up and Up | Rachel Janfaza",
-    "date": "2026-12-10T16:08:48+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -11642,14 +11636,20 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "What Flowers Are Best for Winter Weddings for the Desired Experience?",
-    "publisher": "Thursd",
-    "date": "2026-11-18T11:47:06+00:00"
+    "headline": "Mumbai couple skips big fat wedding, ties the knot with just 8 guests by the seaside",
+    "publisher": "India Today",
+    "date": "2026-11-21T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Mumbai couple skips big fat wedding, ties the knot with just 8 guests by the seaside",
-    "publisher": "India Today",
+    "headline": "Miley Cyrus Wedding Pics: Singer Gets Teary-Eyed While Exchanging Vows With Maxx Murando, Dances With Dad Billy",
+    "publisher": "Outlook India",
+    "date": "2026-11-24T11:42:17+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "👌 Trending Wedding Invitation Video Editing in Alightmotion Telugu editing Like And share",
+    "publisher": "YouTube",
     "date": "2026-11-21T08:00:00+00:00"
    },
    {
@@ -11690,6 +11690,12 @@
    },
    {
     "query": "Pinterest wedding trends",
+    "headline": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
+    "publisher": "BeautyMatter",
+    "date": "2026-12-08T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
     "headline": "Pinterest Trends Report 2027: Maximalist Looks, Feathered Friends",
     "publisher": "nationaljeweler.com",
     "date": "2026-12-17T19:03:57+00:00"
@@ -11717,12 +11723,6 @@
     "headline": "Pinterest Says We’re About to Decorate Like We Live in Palaces and Ancient Cities (I’m Not Mad About It)",
     "publisher": "Apartment Therapy",
     "date": "2026-12-08T08:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
-    "headline": "Pinterest's 2027 forecast: 21 trends, 189 numbers and no time frame",
-    "publisher": "PPC Land",
-    "date": "2026-12-09T08:00:00+00:00"
    }
   ],
   "pages": {
