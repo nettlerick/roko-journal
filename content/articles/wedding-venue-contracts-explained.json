@@ -63,7 +63,55 @@
  "series": "Journal",
  "date": "2026-12-19T02:04",
  "updated": "2026-12-19T02:04",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: The Leader",
+   "credit_url": "https://www.leaderlive.co.uk/news/26820127.hafod-house-wedding-venue-set-open-next-august/",
+   "license": "Image from the cited website",
+   "file": "media/wedding-venue-contracts-explained/cover.webp",
+   "width": 1120,
+   "height": 630,
+   "alt": "Aerial evening view of Hafod House wedding venue illuminated with string lights and exterior uplighting.",
+   "source": "website",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@5dc049ae9609da607690a0eb7128e070412ead1a/media/wedding-venue-contracts-explained/cover.webp"
+  },
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Reception_lounge_of_the_spa_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-venue-contracts-explained/1.webp",
+   "width": 1600,
+   "height": 1264,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@5dc049ae9609da607690a0eb7128e070412ead1a/media/wedding-venue-contracts-explained/1.webp"
+  },
+  {
+   "credit": "Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:20191207_Lake_Pichola,_City_Palace,_Udaipur,_1516_7254.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-venue-contracts-explained/2.webp",
+   "width": 1600,
+   "height": 1064,
+   "alt": "Lakeside palaces in Udaipur",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@5dc049ae9609da607690a0eb7128e070412ead1a/media/wedding-venue-contracts-explained/2.webp"
+  },
+  {
+   "credit": "Photo: Marrakechriads, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Beautiful_riad_in_the_heart_of_Marrakech.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/wedding-venue-contracts-explained/3.webp",
+   "width": 1600,
+   "height": 1063,
+   "alt": "Courtyard of a riad in Marrakech",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@5dc049ae9609da607690a0eb7128e070412ead1a/media/wedding-venue-contracts-explained/3.webp"
+  }
+ ],
  "categories": [
   "wedding-venues-and-accommodation",
   "wedding-venues"
