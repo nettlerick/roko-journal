@@ -55,12 +55,6 @@
  },
  {
   "query": "wedding trends",
-  "headline": "This Couple's Rock and Roll Wedding Was Officiated by Feist",
-  "publisher": "The Kit",
-  "date": "2026-11-30T22:02:58+00:00"
- },
- {
-  "query": "wedding trends",
   "headline": "Miley Cyrus’s Wedding Dress Is Setting Trends: Inside the Saint Laurent Design Everyone Is Talking About",
   "publisher": "IMDb",
   "date": "2026-12-04T19:04:42+00:00"
@@ -72,10 +66,10 @@
   "date": "2026-12-10T16:08:48+00:00"
  },
  {
-  "query": "wedding industry",
-  "headline": "National Wedding Industry Awards 2026: a night at the Culloden for NI’s wedding trade",
-  "publisher": "LoveBelfast",
-  "date": "2026-11-19T08:00:00+00:00"
+  "query": "wedding trends",
+  "headline": "Miley Cyrus Switched From Bridal Whites to Dark After-Party Glamour on Her Wedding Day",
+  "publisher": "WWD",
+  "date": "2026-11-24T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
@@ -97,21 +91,15 @@
  },
  {
   "query": "wedding industry",
-  "headline": "Wedding content creator highly commended in two award categories",
-  "publisher": "Basingstoke Gazette",
-  "date": "2026-11-30T08:00:00+00:00"
- },
- {
-  "query": "wedding industry",
-  "headline": "Yeovil wedding planner wins South West award after bold rebrand",
-  "publisher": "Somerset County Gazette",
-  "date": "2026-12-10T05:00:00+00:00"
- },
- {
-  "query": "wedding industry",
   "headline": "Colwick wedding ice cream business wins East Midlands industry award",
   "publisher": "West Bridgford Wire",
   "date": "2026-12-02T16:19:09+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Yeovil wedding planner wins South West award 18 months after launch",
+  "publisher": "Chard and Ilminster News",
+  "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
@@ -142,6 +130,18 @@
   "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
   "publisher": "Gedling Eye",
   "date": "2026-12-03T08:01:05+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Bournemouth bridal boutique named among the best in the south west",
+  "publisher": "Bournemouth Echo",
+  "date": "2026-12-10T05:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
+  "publisher": "Telegraph and Argus",
+  "date": "2026-12-05T08:00:00+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -211,9 +211,9 @@
  },
  {
   "query": "viral wedding TikTok",
-  "headline": "Woman Says Her Best Friend Disappeared After Her Fiance Called Off Their Wedding 2 Months Out, in a TikTok With 3.5 Million Views",
-  "publisher": "NewsBreak: Local News & Alerts",
-  "date": "2026-12-18T03:46:32+00:00"
+  "headline": "Access Asia - Same-sex marriage in France becomes legal in Japan for first time",
+  "publisher": "France 24",
+  "date": "2026-12-11T15:18:17+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -232,6 +232,12 @@
   "headline": "Top 10 Trending Songs on Instagram This Week | Dec. 2nd, 2026",
   "publisher": "Metricool",
   "date": "2026-12-02T08:00:00+00:00"
+ },
+ {
+  "query": "wedding Instagram trend",
+  "headline": "Everyone is filming the Big Indian Wedding. Only a few brands make it into the reel",
+  "publisher": "Storyboard18",
+  "date": "2026-12-19T06:31:02+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -280,12 +286,6 @@
   "headline": "Mumbai couple skips big fat wedding, ties the knot with just 8 guests by the seaside",
   "publisher": "India Today",
   "date": "2026-11-21T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Miley Cyrus Wedding Pics: Singer Gets Teary-Eyed While Exchanging Vows With Maxx Murando, Dances With Dad Billy",
-  "publisher": "Outlook India",
-  "date": "2026-11-24T11:42:17+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -361,9 +361,9 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Best wedding venues in Leeds: 9 must-see venues for every kind of celebration",
+  "headline": "Best wedding venues in Leeds: 10 must-see venues for every kind of celebration",
   "publisher": "SquareMeal",
-  "date": "2026-11-25T08:00:00+00:00"
+  "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "luxury wedding venue opening",
@@ -403,15 +403,9 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Scottish estate celebrated by Robert Burns expands its luxury wedding business",
-  "publisher": "ScottishNews.com",
-  "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "luxury wedding venue opening",
-  "headline": "National Wedding Industry Awards 2026: a night at the Culloden for NI’s wedding trade",
-  "publisher": "LoveBelfast",
-  "date": "2026-11-19T08:00:00+00:00"
+  "headline": "Stunningly transformed south Essex wedding venue scoops two prestigious awards",
+  "publisher": "Southend Echo",
+  "date": "2026-12-01T08:00:00+00:00"
  },
  {
   "query": "luxury wedding venue opening",
@@ -424,6 +418,12 @@
   "headline": "Ceredigion hotel wins wedding venue award",
   "publisher": "Cambrian News",
   "date": "2026-11-26T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Scottish estate celebrated by Robert Burns expands its luxury wedding business",
+  "publisher": "ScottishNews.com",
+  "date": "2026-12-07T08:00:00+00:00"
  },
  {
   "query": "luxury wedding venue opening",
@@ -524,7 +524,7 @@
  {
   "query": "wedding venue hotel opening",
   "headline": "Flintshire wedding venue set to re-open with new owners and new name in 2027",
-  "publisher": "The Leader Wrexham",
+  "publisher": "Leader Live",
   "date": "2026-12-15T13:46:03+00:00"
  },
  {
@@ -535,9 +535,15 @@
  },
  {
   "query": "wedding venue hotel opening",
-  "headline": "Beloved hotel near Edinburgh issues update after plunging into administration",
-  "publisher": "Edinburgh Live",
-  "date": "2026-11-19T08:00:00+00:00"
+  "headline": "Ceredigion hotel wins wedding venue award",
+  "publisher": "Cambrian News",
+  "date": "2026-11-26T08:00:00+00:00"
+ },
+ {
+  "query": "wedding venue hotel opening",
+  "headline": "8 of the best wedding venues in Sheffield",
+  "publisher": "SquareMeal",
+  "date": "2026-11-30T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -568,12 +574,6 @@
   "headline": "Marriott Hotels Introduces Exceptional Hospitality to Vietnam’s Central Coast with the Opening of Hoi An Marriott Resort & Spa",
   "publisher": "Travelling for Business",
   "date": "2026-12-15T06:33:19+00:00"
- },
- {
-  "query": "wedding venue hotel opening",
-  "headline": "New Gibbon Bridge Hotel owners seek legal status for outdoor dining facilities",
-  "publisher": "Lancashire Telegraph",
-  "date": "2026-12-09T08:00:00+00:00"
  },
  {
   "query": "events industry UK",
