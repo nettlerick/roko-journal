@@ -58,7 +58,56 @@
  "series": "Journal",
  "date": "2026-12-20T02:05",
  "updated": "2026-12-20T02:05",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Antonin Rémond from Tours, France, USA, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Tower_on_the_rock_-_Flickr_-_antonin_remond.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/getting-married-in-france/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "A medieval stone tower perched on a large rock under a dramatic cloudy sky.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@052b5ea57f334534120cd417dd3a9a548bea1240/media/getting-married-in-france/cover.webp"
+  },
+  {
+   "credit": "Photo: High Contrast, CC BY 3.0 de, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Albufeira_coast_in_Portugal.JPG",
+   "license": "CC BY 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+   "file": "media/getting-married-in-france/1.webp",
+   "width": 1600,
+   "height": 1143,
+   "alt": "Rocky Atlantic coastline",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@052b5ea57f334534120cd417dd3a9a548bea1240/media/getting-married-in-france/1.webp"
+  },
+  {
+   "credit": "Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Batu_Bolong_Temple,_Tanah_Lot,_Bali,_Indonesia,_20220827_1010_1163.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/getting-married-in-france/2.webp",
+   "width": 1600,
+   "height": 1068,
+   "alt": "Sea temple on the coast of Bali",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@052b5ea57f334534120cd417dd3a9a548bea1240/media/getting-married-in-france/2.webp"
+  },
+  {
+   "credit": "Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:20191207_Pa%C5%82ac_Miejski_w_Udajpurze_1412_7159.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/getting-married-in-france/3.webp",
+   "width": 1600,
+   "height": 1064,
+   "alt": "Lakeside palaces in Udaipur",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@052b5ea57f334534120cd417dd3a9a548bea1240/media/getting-married-in-france/3.webp"
+  }
+ ],
  "categories": [
   "wedding-destination-venues"
  ]
