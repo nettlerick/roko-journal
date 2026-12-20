@@ -49,12 +49,6 @@
  },
  {
   "query": "wedding trends",
-  "headline": "This Who What Wear Editor Bride Wore Semi-Custom Kyha to Marry Her High School Sweetheart in a Fortified Spanish Castle",
-  "publisher": "Who What Wear",
-  "date": "2026-11-20T08:00:00+00:00"
- },
- {
-  "query": "wedding trends",
   "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
   "publisher": "The Irish News",
   "date": "2026-12-05T08:00:00+00:00"
@@ -72,10 +66,10 @@
   "date": "2026-12-10T16:08:48+00:00"
  },
  {
-  "query": "wedding industry",
-  "headline": "Calderdale wedding venue celebrates success at Wedding Industry Awards",
-  "publisher": "Halifax Courier",
-  "date": "2026-11-20T08:00:00+00:00"
+  "query": "wedding trends",
+  "headline": "What’s Your Wedding Personality?",
+  "publisher": "The New York Times",
+  "date": "2026-11-25T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
@@ -121,6 +115,12 @@
  },
  {
   "query": "wedding industry",
+  "headline": "Calderdale wedding venue celebrates success at regional industry awards",
+  "publisher": "Halifax Courier",
+  "date": "2026-11-27T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
   "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
   "publisher": "Gedling Eye",
   "date": "2026-12-03T08:01:05+00:00"
@@ -139,9 +139,9 @@
  },
  {
   "query": "wedding industry",
-  "headline": "Norfolk DJ business honoured at awards after nomination from clients",
-  "publisher": "EDP24",
-  "date": "2026-11-20T08:00:00+00:00"
+  "headline": "Historic Oakham Castle named among best wedding spots in the region",
+  "publisher": "Oakham Nub News",
+  "date": "2026-11-27T12:16:34+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -163,24 +163,6 @@
  },
  {
   "query": "viral wedding TikTok",
-  "headline": "Kim Kardashian Promises Bride Custom Bottle of Discontinued KKW Gardenia Perfume for Wedding",
-  "publisher": "Complex",
-  "date": "2026-11-20T08:00:00+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "Woman Questions Whether Her Husband Should Leave Her Alone At 36 Weeks Pregnant With Twins For A Wedding In Viral Video",
-  "publisher": "Yahoo News Singapore",
-  "date": "2026-11-20T08:00:00+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "The Internet Is Roasting Bride’s Unhinged Wedding Guest Rules Sent Three Days Before Ceremony",
-  "publisher": "Bored Panda",
-  "date": "2026-11-20T08:00:00+00:00"
- },
- {
-  "query": "viral wedding TikTok",
   "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
   "publisher": "MadameNoire",
   "date": "2026-12-08T23:15:01+00:00"
@@ -190,12 +172,6 @@
   "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
   "publisher": "Who What Wear",
   "date": "2026-12-04T08:00:00+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "Russian Bride Hanoi wedding causes viral online sensation",
-  "publisher": "Báo VietNamNet",
-  "date": "2026-11-20T08:00:00+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -214,6 +190,30 @@
   "headline": "EU Hits TikTok with Record Fine Over Addictive Design",
   "publisher": "Tempo.co English",
   "date": "2026-12-17T14:53:14+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "Access Asia - Same-sex marriage in France becomes legal in Japan for first time",
+  "publisher": "France 24",
+  "date": "2026-12-11T08:00:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
+  "publisher": "MARCA",
+  "date": "2026-11-24T08:00:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "Matching outfits spark marriage rumours about Audrey Cyril and Mr Presh",
+  "publisher": "Legit.ng",
+  "date": "2026-12-14T07:41:51+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "MrBeast",
+  "publisher": "Britannica",
+  "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -244,6 +244,12 @@
   "headline": "Big fat Indian wedding goes bigger: Temple-inspired mandaps, dancing robots and double-decker DJ set-ups on wheels trend across India | Hindustan Times",
   "publisher": "Hindustan Times",
   "date": "2026-11-23T08:00:00+00:00"
+ },
+ {
+  "query": "wedding Instagram trend",
+  "headline": "Trending Wedding Products to Sell Online",
+  "publisher": "Shopify",
+  "date": "2026-12-02T08:00:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -280,12 +286,6 @@
   "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
   "publisher": "India Today",
   "date": "2026-12-20T04:26:10+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Instagram Hashtags: How to Use Hashtags in 2027",
-  "publisher": "Shopify",
-  "date": "2026-12-15T08:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -487,6 +487,12 @@
  },
  {
   "query": "destination wedding trend",
+  "headline": "We asked a photographer why weddings are getting so expensive: He said it’s all about personalised, experience-led celebrations now | Hindustan Times",
+  "publisher": "Hindustan Times",
+  "date": "2026-12-20T09:55:16+00:00"
+ },
+ {
+  "query": "destination wedding trend",
   "headline": "The 10 Major Travel Trends That Will Shape 2027",
   "publisher": "Vogue",
   "date": "2026-12-17T12:23:24+00:00"
@@ -496,12 +502,6 @@
   "headline": "Weekend in White 2026 brings a wedding fair to Castrovillari Castle",
   "publisher": "inITALY",
   "date": "2026-12-17T14:32:06+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "Kal Ho Naa Ho To Rocky Aur Rani: Has Bollywood Hijacked The Indian Wedding?",
-  "publisher": "Everything Experiential",
-  "date": "2026-11-27T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -649,39 +649,9 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "British man killed during his wedding celebrations in Pakistan",
-  "publisher": "BBC",
-  "date": "2026-12-18T10:54:09+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "The UNESCO site that’s now an official wedding venue – but only for four days in 2027",
-  "publisher": "The Independent",
-  "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "I was asked to investigate cousins getting married - what I was told made me think again",
-  "publisher": "Daily Express",
-  "date": "2026-11-30T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Stonehenge to become wedding venue from next year",
-  "publisher": "Yahoo News UK",
-  "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
   "headline": "Inside Cameron Norrie And Louise Jacobi’s Christmastime Wedding At Kensington Palace",
   "publisher": "British Vogue",
   "date": "2026-12-10T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Weddings could return to 'landmark' Darlington hotel months after ceremonies stopped",
-  "publisher": "The Northern Echo",
-  "date": "2026-11-25T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -691,33 +661,63 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "Miley Cyrus’ Wedding to Fiancé Maxx Morando Is Just Days Away — Report",
-  "publisher": "AOL.co.uk",
-  "date": "2026-11-20T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
   "headline": "What are Britons doing for Christmas in 2026?",
   "publisher": "YouGov",
   "date": "2026-12-07T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
-  "headline": "POLL: Should first-cousin marriage be banned in the UK?",
-  "publisher": "Daily Express",
-  "date": "2026-11-30T08:00:00+00:00"
+  "headline": "Speak Now Or Forever Hold Your Cringe: 80 Mortifying Wedding Moments",
+  "publisher": "AOL.co.uk",
+  "date": "2026-12-06T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
-  "headline": "Landmark Darlington hotel could start hosting wedding ceremonies again",
+  "headline": "Who is Roman Kemp's 'wife' Carmen Gaggero? All the details from secret wedding revealed",
+  "publisher": "Cosmopolitan",
+  "date": "2026-12-09T08:00:00+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "AnnaLynne McCord addresses wedding registry controversy",
   "publisher": "Yahoo News UK",
-  "date": "2026-11-26T08:00:00+00:00"
+  "date": "2026-12-16T10:55:59+00:00"
  },
  {
   "query": "wedding survey UK",
-  "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
-  "publisher": "BBC",
-  "date": "2026-11-28T08:00:00+00:00"
+  "headline": "Family of Manchester groom, 24, killed at his own wedding reveal tragic details as murder probe underway",
+  "publisher": "Manchester Evening News",
+  "date": "2026-12-18T11:56:43+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "North Wales castle tops survey - and it's not in Caernarfon or Conwy",
+  "publisher": "North Wales Live",
+  "date": "2026-11-21T08:00:00+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "UK Man Goes To Pakistan To Marry, Relatives Kill Him Two Days After Wedding",
+  "publisher": "NDTV",
+  "date": "2026-12-18T09:37:56+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "Care Dorset survey finds 92 per cent of users positive about its services",
+  "publisher": "Dorset Echo",
+  "date": "2026-12-07T08:00:00+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "5-year-old boy found dead after being reported missing on UK parents’ wedding day",
+  "publisher": "MLive.com",
+  "date": "2026-12-17T12:06:00+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "Matt Damon Picks Zendaya’s Wedding Over Taylor Swift’s",
+  "publisher": "AOL.co.uk",
+  "date": "2026-12-03T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
@@ -733,6 +733,12 @@
  },
  {
   "query": "wedding costs",
+  "headline": "Here's the average cost of a wedding in all 50 states",
+  "publisher": "CNBC",
+  "date": "2026-12-17T08:00:00+00:00"
+ },
+ {
+  "query": "wedding costs",
   "headline": "Wedding planner's new global platform to help couples take stress out of the big day",
   "publisher": "Chester Standard",
   "date": "2026-12-07T08:00:00+00:00"
@@ -742,12 +748,6 @@
   "headline": "Cheshire wedding expert launches free planning platform",
   "publisher": "Warrington Guardian",
   "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "wedding costs",
-  "headline": "Weddings are more costly than ever: Here are 10 ways to save money on your wedding expenses",
-  "publisher": "CNBC",
-  "date": "2026-12-15T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
