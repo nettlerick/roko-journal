@@ -31,12 +31,6 @@
  },
  {
   "query": "wedding trends",
-  "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
-  "publisher": "Vogue Adria",
-  "date": "2026-11-21T08:00:00+00:00"
- },
- {
-  "query": "wedding trends",
   "headline": "People Name the Wedding Trends They Think Miss the Point, From Black-Tie Farm Weddings to Weeklong Bachelorettes",
   "publisher": "The Daily Dot",
   "date": "2026-11-26T08:00:00+00:00"
@@ -55,12 +49,6 @@
  },
  {
   "query": "wedding trends",
-  "headline": "Miley Cyrus’s Wedding Dress Is Setting Trends: Inside the Saint Laurent Design Everyone Is Talking About",
-  "publisher": "IMDb",
-  "date": "2026-12-04T19:04:42+00:00"
- },
- {
-  "query": "wedding trends",
   "headline": "A Wedding Keepsake You Can Hold — and Read",
   "publisher": "The New York Times",
   "date": "2026-12-12T08:00:00+00:00"
@@ -70,6 +58,18 @@
   "headline": "I’m getting married.",
   "publisher": "The Up and Up | Rachel Janfaza",
   "date": "2026-12-10T08:00:00+00:00"
+ },
+ {
+  "query": "wedding trends",
+  "headline": "Miley Cyrus Switched From Bridal Whites to Dark After-Party Glamour on Her Wedding Day",
+  "publisher": "WWD",
+  "date": "2026-11-24T08:00:00+00:00"
+ },
+ {
+  "query": "wedding trends",
+  "headline": "Something Old, Something New: China’s Young Couples Rethink Traditional Weddings",
+  "publisher": "The World of Chinese",
+  "date": "2026-12-09T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
@@ -135,7 +135,7 @@
   "query": "wedding industry",
   "headline": "Bournemouth bridal boutique named among the best in the south west",
   "publisher": "Bournemouth Echo",
-  "date": "2026-12-10T05:00:00+00:00"
+  "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
@@ -157,6 +157,18 @@
  },
  {
   "query": "viral wedding TikTok",
+  "headline": "Wedding Guest Questions Leave TikToker's Viewers Suspicious?",
+  "publisher": "The Daily Dot",
+  "date": "2026-12-17T22:12:37+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "‘Hard watch’: Groom’s wild wedding act stuns",
+  "publisher": "News.com.au",
+  "date": "2026-12-21T02:30:31+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
   "headline": "‘They create a sense of nostalgia’: NI schoolboy goes viral on TikTok with his take on classic Christmas carols",
   "publisher": "Belfast Telegraph",
   "date": "2026-12-19T17:00:00+00:00"
@@ -172,6 +184,12 @@
   "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
   "publisher": "Who What Wear",
   "date": "2026-12-04T08:00:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "Miley Cyrus and Maxx Morando officially married in romantic Palm Springs wedding",
+  "publisher": "The News International",
+  "date": "2026-11-22T08:00:00+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -196,24 +214,6 @@
   "headline": "Access Asia - Same-sex marriage in France becomes legal in Japan for first time",
   "publisher": "France 24",
   "date": "2026-12-11T08:00:00+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "EU Hits TikTok with Record Fine Over Addictive Design",
-  "publisher": "Tempo.co English",
-  "date": "2026-12-17T14:48:50+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
-  "publisher": "MARCA",
-  "date": "2026-11-24T08:00:00+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "Matching outfits spark marriage rumours about Audrey Cyril and Mr Presh",
-  "publisher": "Legit.ng",
-  "date": "2026-12-14T07:41:51+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -244,6 +244,12 @@
   "headline": "Big fat Indian wedding goes bigger: Temple-inspired mandaps, dancing robots and double-decker DJ set-ups on wheels trend across India | Hindustan Times",
   "publisher": "Hindustan Times",
   "date": "2026-11-23T08:00:00+00:00"
+ },
+ {
+  "query": "wedding Instagram trend",
+  "headline": "Trending Wedding Products to Sell Online",
+  "publisher": "Shopify",
+  "date": "2026-12-02T08:00:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -280,12 +286,6 @@
   "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
   "publisher": "India Today",
   "date": "2026-12-20T04:26:10+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Instagram Hashtags: How to Use Hashtags in 2027",
-  "publisher": "Shopify",
-  "date": "2026-12-15T08:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -433,12 +433,6 @@
  },
  {
   "query": "destination wedding trend",
-  "headline": "A perfect destination is no longer enough. Here’s what makes a wedding stand out today",
-  "publisher": "Vogue Adria",
-  "date": "2026-11-21T08:00:00+00:00"
- },
- {
-  "query": "destination wedding trend",
   "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
   "publisher": "SquareMeal",
   "date": "2026-11-30T08:00:00+00:00"
@@ -493,15 +487,21 @@
  },
  {
   "query": "destination wedding trend",
-  "headline": "The Hottest Destination Wedding of 2027: Stonehenge",
-  "publisher": "The New York Times",
-  "date": "2026-12-07T08:00:00+00:00"
+  "headline": "Destination weddings surge as Australian couples ditch big receptions",
+  "publisher": "CommercialRealEstate.com.au",
+  "date": "2026-12-21T03:06:24+00:00"
  },
  {
   "query": "destination wedding trend",
   "headline": "Destination weddings to boost Guj’s economy by Rs 40,000 crore",
   "publisher": "Ahmedabad Mirror",
   "date": "2026-11-28T08:00:00+00:00"
+ },
+ {
+  "query": "destination wedding trend",
+  "headline": "We asked a photographer why weddings are getting so expensive: He said it’s all about personalised, experience-led celebrations now | Hindustan Times",
+  "publisher": "Hindustan Times",
+  "date": "2026-12-20T09:55:16+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -691,12 +691,6 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "North Wales castle tops survey - and it's not in Caernarfon or Conwy",
-  "publisher": "North Wales Live",
-  "date": "2026-11-21T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
   "headline": "UK Man Goes To Pakistan To Marry, Relatives Kill Him Two Days After Wedding",
   "publisher": "NDTV",
   "date": "2026-12-18T09:37:56+00:00"
@@ -712,6 +706,12 @@
   "headline": "5-year-old boy found dead after being reported missing on UK parents’ wedding day",
   "publisher": "MLive.com",
   "date": "2026-12-17T12:06:00+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "Matt Damon Picks Zendaya’s Wedding Over Taylor Swift’s",
+  "publisher": "AOL.co.uk",
+  "date": "2026-12-03T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -769,26 +769,26 @@
  },
  {
   "query": "wedding costs",
-  "headline": "5 Wedding Costs Behind the Average $34,200 Price Tag",
-  "publisher": "NewsBreak: Local News & Alerts",
-  "date": "2026-12-19T00:04:55+00:00"
- },
- {
-  "query": "wedding costs",
   "headline": "Say 'I do' at Stonehenge after custodians of the ancient stones open site to wedding ceremonies",
   "publisher": "AP News",
   "date": "2026-12-07T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
-  "headline": "30,000-yen wedding gift not enough? Rising costs put pressure on newlyweds in Japan",
-  "publisher": "毎日新聞",
-  "date": "2026-12-10T08:00:00+00:00"
+  "headline": "5 Wedding Costs Behind the Average $34,200 Price Tag",
+  "publisher": "NewsBreak: Local News & Alerts",
+  "date": "2026-12-19T00:30:58+00:00"
  },
  {
   "query": "wedding costs",
   "headline": "Average Indian wedding costs Rs 40.9 lakh, nearly a year's household income: How families fund the big day",
   "publisher": "The Economic Times",
   "date": "2026-12-21T01:00:00+00:00"
+ },
+ {
+  "query": "wedding costs",
+  "headline": "30,000-yen wedding gift not enough? Rising costs put pressure on newlyweds in Japan",
+  "publisher": "毎日新聞",
+  "date": "2026-12-10T08:00:00+00:00"
  }
 ]
