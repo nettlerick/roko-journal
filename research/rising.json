@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "compared_with": "2026-12-07",
+ "date": "2026-12-21",
+ "compared_with": "2026-12-14",
  "markets": {
   "gb": "United Kingdom",
   "us": "United States",
@@ -14,199 +14,521 @@
  "gb": [
   {
    "seed": "wedding ideas",
-   "search": "wedding ideas on a budget"
+   "search": "wedding decor ideas 2027"
   },
   {
    "seed": "wedding venues",
-   "search": "wedding venues for sale oregon"
+   "search": "wedding venue ideas outdoor"
   },
   {
    "seed": "wedding venues",
-   "search": "wedding venues fort lauderdale"
+   "search": "wedding venues for sale maryland"
   },
   {
    "seed": "wedding venues",
-   "search": "wedding venues in michigan"
+   "search": "wedding venues maryland"
   },
   {
    "seed": "wedding venues",
-   "search": "wedding venues portland"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues seattle"
+   "search": "wedding venues washington"
   },
   {
    "seed": "wedding venue",
-   "search": "wedding venue for sale oregon"
+   "search": "wedding venue for sale maryland"
   },
   {
    "seed": "wedding venue",
-   "search": "wedding venue portland"
+   "search": "wedding venue ideas outdoor"
   },
   {
    "seed": "wedding venue",
-   "search": "wedding venue seattle"
+   "search": "wedding venue jobs near me"
   },
   {
    "seed": "wedding venue",
-   "search": "wedding venues portland"
+   "search": "wedding venue maryland"
   },
   {
    "seed": "wedding venue",
-   "search": "wedding venues seattle"
+   "search": "wedding venue washington"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues washington"
   },
   {
    "seed": "wedding photographer",
-   "search": "wedding photographer for one hour"
+   "search": "wedding photographer gift ideas"
   },
   {
    "seed": "wedding photographer",
-   "search": "wedding photographer fort mcmurray"
+   "search": "wedding photographer maryland"
   },
   {
    "seed": "wedding photographer",
-   "search": "wedding photographer outfit ideas"
+   "search": "wedding photographer mumbai"
   },
   {
    "seed": "wedding photographer",
-   "search": "wedding photographer portland"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer seattle"
+   "search": "wedding photographer washington"
   },
   {
    "seed": "wedding planner",
-   "search": "wedding planner for free"
+   "search": "wedding planner for micro wedding"
   },
   {
    "seed": "wedding planner",
-   "search": "wedding planner portland"
+   "search": "wedding planner maryland"
   },
   {
    "seed": "wedding planner",
-   "search": "wedding planner seattle"
+   "search": "wedding planner philadelphia"
   },
   {
    "seed": "wedding planner",
-   "search": "wedding planners portland"
+   "search": "wedding planners maryland"
   },
   {
    "seed": "wedding planner",
-   "search": "wedding planners seattle"
+   "search": "wedding planners philadelphia"
   },
   {
    "seed": "wedding flowers",
-   "search": "wedding flowers for bridesmaids"
+   "search": "wedding flowers ideas 2026"
   },
   {
    "seed": "wedding flowers",
-   "search": "wedding flowers portland"
+   "search": "wedding flowers images"
   },
   {
    "seed": "wedding flowers",
-   "search": "wedding flowers seattle"
+   "search": "wedding flowers philadelphia"
   },
   {
    "seed": "wedding catering",
-   "search": "wedding catering for 100 people"
+   "search": "wedding catering for 60 people cost"
   },
   {
    "seed": "wedding catering",
-   "search": "wedding catering fort wayne indiana"
+   "search": "wedding catering philadelphia"
   },
   {
    "seed": "wedding catering",
-   "search": "wedding catering portland"
+   "search": "wedding catering services near me"
   },
   {
    "seed": "wedding catering",
-   "search": "wedding catering seattle"
+   "search": "wedding food ideas cheap"
   },
   {
    "seed": "wedding band",
-   "search": "wedding band for him"
+   "search": "wedding band for man"
   },
   {
    "seed": "wedding band",
-   "search": "wedding bands portland"
+   "search": "wedding band ideas for pear shaped diamond"
   },
   {
    "seed": "wedding band",
-   "search": "wedding bands seattle"
+   "search": "wedding bands maryland"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands philadelphia"
   },
   {
    "seed": "wedding dj",
-   "search": "wedding dj fort wayne indiana"
+   "search": "wedding dj for 4 hours"
   },
   {
    "seed": "wedding dj",
-   "search": "wedding dj portland"
+   "search": "wedding dj for 6 hours"
   },
   {
    "seed": "wedding dj",
-   "search": "wedding dj seattle"
+   "search": "wedding dj for ceremony"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj maryland"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj outfit ideas"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj philadelphia"
   },
   {
    "seed": "destination wedding",
-   "search": "destination wedding cast"
+   "search": "destination wedding for 500 guests"
   },
   {
-   "seed": "destination wedding",
-   "search": "destination wedding for 300 guests"
+   "seed": "wedding trends 2027",
+   "search": "latest trends in wedding decor"
   },
   {
-   "seed": "destination wedding",
-   "search": "destination wedding in india"
+   "seed": "wedding trends 2027",
+   "search": "wedding themes ideas 2027"
   },
   {
-   "seed": "wedding budget",
-   "search": "wedding budget for flowers"
+   "seed": "wedding trends 2027",
+   "search": "wedding trends 2027 india"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "what are the current wedding trends"
   },
   {
    "seed": "wedding colour palette",
-   "search": "wedding colour palette summer"
+   "search": "autumn colour palette for wedding"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "wedding colour palette maker"
   },
   {
    "seed": "wedding cake",
-   "search": "wedding cake cookies"
+   "search": "wedding cake for 150 guests"
   },
   {
    "seed": "wedding cake",
-   "search": "wedding cake ideas uk"
+   "search": "wedding cake rock"
   },
   {
    "seed": "wedding cake",
-   "search": "wedding cake stand"
+   "search": "wedding cakes maryland"
   },
   {
    "seed": "wedding cake",
-   "search": "wedding cakes portland"
+   "search": "wedding cakes washington"
   },
   {
-   "seed": "wedding cake",
-   "search": "wedding cakes seattle"
+   "seed": "luxury wedding",
+   "search": "best wedding for men dress"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding decorations"
   },
   {
    "seed": "small wedding",
-   "search": "small wedding ideas at home"
+   "search": "small wedding venues maryland"
   },
   {
    "seed": "small wedding",
-   "search": "small wedding venues portland"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues seattle"
+   "search": "small wedding venues washington"
   },
   {
    "seed": "birthday party ideas",
-   "search": "birthday party ideas portland"
+   "search": "birthday party ideas at home"
   },
   {
    "seed": "birthday party ideas",
-   "search": "birthday party ideas seattle"
+   "search": "birthday party ideas brooklyn"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas for 10 year olds"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas philadelphia"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party ideas themes"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in french"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in spanish"
+  },
+  {
+   "seed": "wedding guest",
+   "search": "wedding guest ideas dresses"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress shops maryland"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress shops washington"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dresses maryland"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dresses washington"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair and makeup maryland"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair and makeup philadelphia"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair clips"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair ideas short hair"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair style woman"
+  }
+ ],
+ "us": [
+  {
+   "seed": "wedding ideas",
+   "search": "wedding decor ideas 2027"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues washington"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue washington"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues washington"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer fort myers"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer gift ideas"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer maryland"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer washington"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographers maryland"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographers washington"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner for micro wedding"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner maryland"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner philadelphia"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planners maryland"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planners philadelphia"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers ideas 2026"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers philadelphia"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering for 200 guests cost"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering fort myers"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering philadelphia"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering san diego"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding food ideas cheap"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band ideas reddit"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band stack"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands maryland"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands philadelphia"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 4 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 6 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for ceremony"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj maryland"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj outfit ideas"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj philadelphia"
+  },
+  {
+   "seed": "destination wedding",
+   "search": "destination wedding for 500 guests"
+  },
+  {
+   "seed": "destination wedding",
+   "search": "destination wedding planner"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "latest trends in wedding decor"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding themes ideas 2027"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding trends 2027 india"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "what are the current wedding trends"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "autumn colour palette for wedding"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "wedding colour palette maker"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake for 40 people"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake ideas 1 tier"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake new jersey"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake philadelphia"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cakes maryland"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cakes washington"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "best wedding for men dress"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding decorations"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding ideas near me"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues maryland"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues washington"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas brooklyn"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas philadelphia"
   },
   {
    "seed": "dinner party",
@@ -214,1809 +536,265 @@
   },
   {
    "seed": "dinner party",
-   "search": "dinner party games"
+   "search": "dinner party ideas for 6 adults"
   },
   {
    "seed": "dinner party",
-   "search": "dinner party ideas for 12 people"
+   "search": "dinner party ideas themes"
   },
   {
    "seed": "engagement party",
-   "search": "engagement party for guest"
+   "search": "engagement party ideas at a restaurant"
   },
   {
    "seed": "engagement party",
-   "search": "engagement party ideas games"
+   "search": "engagement party in french"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in spanish"
   },
   {
    "seed": "wedding guest",
-   "search": "wedding guest dresses winter"
+   "search": "wedding guest dress formal"
+  },
+  {
+   "seed": "wedding guest",
+   "search": "wedding guest ideas dresses"
   },
   {
    "seed": "wedding dress",
-   "search": "wedding dress codes"
+   "search": "wedding dress preservation near me"
   },
   {
    "seed": "wedding dress",
-   "search": "wedding dress for male indian"
+   "search": "wedding dress shops maryland"
   },
   {
    "seed": "wedding dress",
-   "search": "wedding dress ideas for groom sister"
+   "search": "wedding dress shops washington"
   },
   {
    "seed": "wedding dress",
-   "search": "wedding dress shops portland"
+   "search": "wedding dresses maryland"
   },
   {
    "seed": "wedding dress",
-   "search": "wedding dress shops seattle"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dresses portland"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dresses seattle"
+   "search": "wedding dresses washington"
   },
   {
    "seed": "wedding hair",
-   "search": "wedding hair and makeup portland"
+   "search": "wedding hair and makeup maryland"
   },
   {
    "seed": "wedding hair",
-   "search": "wedding hair and makeup seattle"
+   "search": "wedding hair and makeup philadelphia"
   },
   {
    "seed": "wedding hair",
-   "search": "wedding hair ideas for shoulder length hair"
+   "search": "wedding hair for a bob"
   }
  ],
- "us": [
+ "au": [
   {
-   "seed": "wedding venues",
-   "search": "wedding venues fort worth tx"
+   "seed": "wedding ideas",
+   "search": "wedding decor ideas 2027"
+  },
+  {
+   "seed": "wedding ideas",
+   "search": "wedding ideas decoration"
   },
   {
    "seed": "wedding venues",
-   "search": "wedding venues portland"
+   "search": "wedding venue ideas outdoor"
   },
   {
    "seed": "wedding venues",
-   "search": "wedding venues seattle"
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues washington"
   },
   {
    "seed": "wedding venue",
-   "search": "wedding venue portland"
+   "search": "wedding venue ideas outdoor"
   },
   {
    "seed": "wedding venue",
-   "search": "wedding venue seattle"
+   "search": "wedding venue maryland"
   },
   {
    "seed": "wedding venue",
-   "search": "wedding venues for sale"
+   "search": "wedding venue washington"
   },
   {
    "seed": "wedding venue",
-   "search": "wedding venues portland"
+   "search": "wedding venues maryland"
   },
   {
    "seed": "wedding venue",
-   "search": "wedding venues seattle"
+   "search": "wedding venues washington"
   },
   {
    "seed": "wedding photographer",
-   "search": "wedding photographer for courthouse wedding"
+   "search": "wedding photographer canberra"
   },
   {
    "seed": "wedding photographer",
-   "search": "wedding photographer outfit ideas"
+   "search": "wedding photographer gift ideas"
   },
   {
    "seed": "wedding photographer",
-   "search": "wedding photographer portland"
+   "search": "wedding photographer maryland"
   },
   {
    "seed": "wedding photographer",
-   "search": "wedding photographer seattle"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographers portland"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographers seattle"
+   "search": "wedding photographer washington"
   },
   {
    "seed": "wedding planner",
-   "search": "wedding planner portland"
+   "search": "wedding planner for micro wedding"
   },
   {
    "seed": "wedding planner",
-   "search": "wedding planner seattle"
+   "search": "wedding planner maryland"
   },
   {
    "seed": "wedding planner",
-   "search": "wedding planners portland"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners seattle"
+   "search": "wedding planner philadelphia"
   },
   {
    "seed": "wedding flowers",
-   "search": "wedding flowers for bridesmaids"
+   "search": "wedding flowers ideas 2026"
   },
   {
    "seed": "wedding flowers",
-   "search": "wedding flowers portland"
+   "search": "wedding flowers philadelphia"
   },
   {
    "seed": "wedding flowers",
-   "search": "wedding flowers seattle"
+   "search": "wedding flowers wa"
   },
   {
    "seed": "wedding catering",
-   "search": "wedding catering for 100 people"
+   "search": "wedding catering canberra"
   },
   {
    "seed": "wedding catering",
-   "search": "wedding catering fort wayne indiana"
+   "search": "wedding catering for 60 people cost"
   },
   {
    "seed": "wedding catering",
-   "search": "wedding catering indianapolis"
+   "search": "wedding catering philadelphia"
   },
   {
    "seed": "wedding catering",
-   "search": "wedding catering portland"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering seattle"
+   "search": "wedding food ideas cheap"
   },
   {
    "seed": "wedding band",
-   "search": "wedding band tattoos for men"
+   "search": "wedding band ideas for pear shaped diamond"
   },
   {
    "seed": "wedding band",
-   "search": "wedding bands portland"
+   "search": "wedding bands maryland"
   },
   {
    "seed": "wedding band",
-   "search": "wedding bands seattle"
+   "search": "wedding bands philadelphia"
   },
   {
    "seed": "wedding dj",
-   "search": "wedding dj fort wayne indiana"
+   "search": "wedding dj for 4 hours"
   },
   {
    "seed": "wedding dj",
-   "search": "wedding dj indianapolis"
+   "search": "wedding dj for 6 hours"
   },
   {
    "seed": "wedding dj",
-   "search": "wedding dj pittsburgh"
+   "search": "wedding dj for ceremony"
   },
   {
    "seed": "wedding dj",
-   "search": "wedding dj portland"
+   "search": "wedding dj maryland"
   },
   {
    "seed": "wedding dj",
-   "search": "wedding dj seattle"
+   "search": "wedding dj outfit ideas"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj philadelphia"
   },
   {
    "seed": "destination wedding",
-   "search": "destination wedding dresses"
+   "search": "destination wedding for 500 guests"
   },
   {
-   "seed": "destination wedding",
-   "search": "destination wedding for 300 guests"
+   "seed": "getting married in",
+   "search": "getting married in nz"
   },
   {
-   "seed": "destination wedding",
-   "search": "destination wedding tyler perry"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget for 100 guests in uganda"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget for flowers"
+   "seed": "wedding trends 2027",
+   "search": "wedding trends 2027 india"
   },
   {
    "seed": "wedding colour palette",
-   "search": "wedding colour palette summer"
+   "search": "autumn colour palette for wedding"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "wedding colour palette maker"
   },
   {
    "seed": "wedding cake",
-   "search": "wedding cake for 100 guests cost"
+   "search": "wedding cake cost"
   },
   {
    "seed": "wedding cake",
-   "search": "wedding cake ideas single tier"
+   "search": "wedding cakes maryland"
   },
   {
    "seed": "wedding cake",
-   "search": "wedding cake portland"
+   "search": "wedding cakes washington"
   },
   {
-   "seed": "wedding cake",
-   "search": "wedding cake seattle"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes portland"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes seattle"
+   "seed": "luxury wedding",
+   "search": "best wedding for men dress"
   },
   {
    "seed": "luxury wedding",
    "search": "luxury wedding bands"
   },
   {
-   "seed": "small wedding",
-   "search": "small wedding venues portland"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues seattle"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas portland"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas seattle"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party games"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party ideas for 6 people"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party for guest"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party ideas at restaurant"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress ideas for women guest"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress shops portland"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress shops seattle"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dresses portland"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dresses seattle"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair and makeup portland"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair and makeup seattle"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair for guests"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair ideas for shoulder length hair"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair ideas for the bride"
-  }
- ],
- "au": [
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues forest"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues portland"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues seattle"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue for lease"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue for small wedding"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue portland"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue seattle"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venues portland"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venues seattle"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer for one hour"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer fort mcmurray"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer outfit ideas"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer portland"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer seattle"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner adelaide"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner for free"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner portland"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner seattle"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers portland"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers seattle"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering for 100 people"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering fort wayne indiana"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering portland"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering seattle"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band for halo engagement ring"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding bands portland"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding bands seattle"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj fort wayne indiana"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj portland"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj seattle"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding djs adelaide"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding dresses"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding for 300 guests"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding in india"
-  },
-  {
-   "seed": "getting married in",
-   "search": "getting married in wa"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget for flowers"
-  },
-  {
-   "seed": "wedding colour palette",
-   "search": "wedding colour palette"
-  },
-  {
-   "seed": "wedding colour palette",
-   "search": "wedding colour palette summer"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake island song"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes portland"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes seattle"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes sydney"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding ideas at home"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues portland"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues seattle"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas for 5 year old"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas for 6 year old"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas for boys"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas portland"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas seattle"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party ideas easy"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party for guest"
-  },
-  {
-   "seed": "wedding guest",
-   "search": "wedding guest maxi dress"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress ideas for groom sister"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress ideas pakistani"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress shops portland"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress shops seattle"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair and makeup brisbane"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair and makeup portland"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair and makeup seattle"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair for guests"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hairstyles for short hair over 50"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hairstyles guest"
-  }
- ],
- "ca": [
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues for 50 people"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues for sale manitoba"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues for sale oregon"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues fort macleod"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues portland"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues seattle"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue forest ontario"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue portland"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue seattle"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venues portland"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venues seattle"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer for one hour"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer fort mcmurray"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer outfit ideas"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer portland"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer seattle"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner for free"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner portland"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner seattle"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners portland"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners seattle"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners vancouver"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers for bridesmaids"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers portland"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers seattle"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering for 100 people"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering fort wayne indiana"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering portland"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering seattle"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band for men gold"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band ideas women"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band tattoo ideas"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding bands portland"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding bands seattle"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj fort wayne indiana"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj london ontario"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj portland"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj seattle"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding for 300 guests"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding locations"
-  },
-  {
-   "seed": "getting married in",
-   "search": "getting married in buffalo jump"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget for flowers"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget template excel free"
-  },
-  {
-   "seed": "wedding colour palette",
-   "search": "wedding colour palette summer"
-  },
-  {
-   "seed": "wedding table",
-   "search": "wedding tables"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake for sale"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake ideas uk"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes portland"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes seattle"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding ideas at home"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues portland"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues seattle"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas for 11 year old"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas portland"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas seattle"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas teenage"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party appetizers"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party benjamin moore"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party for 10"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party for guest"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party ideas games"
-  },
-  {
-   "seed": "wedding guest",
-   "search": "wedding guest dresses plus size"
-  },
-  {
-   "seed": "wedding guest",
-   "search": "wedding guest formal attire for women"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress for beach wedding"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress ideas for groom sister"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress shops portland"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress shops seattle"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dresses portland"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dresses seattle"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair and makeup portland"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair and makeup seattle"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hairstyles for black women"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hairstyles for short hair over 50"
-  }
- ],
- "ae": [
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues cairo"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues for sale oregon"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues fort lauderdale"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue cape town"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue for sale oregon"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue portland"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue seattle"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer for one hour"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer fort mcmurray"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer outfit ideas"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer portland"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer seattle"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographers portland"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographers seattle"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner cast"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner for free"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners portland"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners seattle"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners uae"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers for bridesmaids"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers portland"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers seattle"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering for 100 people"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering fort wayne indiana"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering portland"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering seattle"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band for couples"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band for him"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band yellow gold"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj fort wayne indiana"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj portland"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj seattle"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding for 300 guests"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding in kannur"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding locations"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget for flowers"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget in uganda"
-  },
-  {
-   "seed": "wedding colour palette",
-   "search": "wedding colour palette summer"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake ideas uk"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake portland"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake price"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake seattle"
-  },
-  {
    "seed": "luxury wedding",
-   "search": "luxury wedding albums"
+   "search": "luxury wedding decorations"
   },
   {
    "seed": "small wedding",
-   "search": "small wedding ideas at home"
+   "search": "small wedding gifts"
   },
   {
    "seed": "small wedding",
-   "search": "small wedding venues in lebanon with prices"
+   "search": "small wedding venues maryland"
   },
   {
    "seed": "small wedding",
-   "search": "small wedding venues portland"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues seattle"
+   "search": "small wedding venues washington"
   },
   {
    "seed": "birthday party ideas",
-   "search": "birthday party ideas abu dhabi"
+   "search": "birthday party ideas brooklyn"
   },
   {
    "seed": "birthday party ideas",
-   "search": "birthday party ideas portland"
+   "search": "birthday party ideas for 10 year old boy"
   },
   {
    "seed": "birthday party ideas",
-   "search": "birthday party ideas seattle"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party for 10"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party ideas for 12 people"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party for guest"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party ideas games"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress for men in india"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress ideas for groom sister"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress men"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress portland"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress seattle"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair and makeup portland"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair and makeup seattle"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair ideas for mother of the bride"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair ideas for shoulder length hair"
-  }
- ],
- "in": [
-  {
-   "seed": "wedding ideas",
-   "search": "wedding ideas for summer"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues for sale oregon"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues portland"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues seattle"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue for sale oregon"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue fort worth"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue meaning in hindi"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue portland"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue seattle"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer for one hour"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer fort mcmurray"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer outfit ideas"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer portland"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer pradeep"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer seattle"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographers in jaipur"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner course"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner for triyuginarayan temple"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner in delhi"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner portland"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner seattle"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners portland"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners seattle"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers for church"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers for family members"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers for hire"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers portland"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers seattle"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering for 100 people"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering fort wayne indiana"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering portland"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering price list"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering seattle"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band for men with diamonds"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding bands"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj fort wayne indiana"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj night dress for men"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj portland"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj seattle"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding for 300 guests"
-  },
-  {
-   "seed": "getting married in",
-   "search": "getting married in sade sati"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget for flowers"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget tracker"
-  },
-  {
-   "seed": "wedding colour palette",
-   "search": "wedding colour palette summer"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake for groom"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake for newly married couple"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake portland"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake seattle"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding ideas at home"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding wishes"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas portland"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas seattle"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party for 10 people"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party for 20 guests restaurant near me"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party ideas for 15 guests"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party judy chicago"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party for guest"
-  },
-  {
-   "seed": "wedding guest",
-   "search": "wedding guest formal attire for women"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress ideas for groom"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hairstyle for girls"
-  }
- ],
- "ie": [
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues cavan"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues for sale oregon"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues portland"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues seattle"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue for 200 guests"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue for sale oregon"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue portland"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue seattle"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venues portland"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venues seattle"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer cost"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer for one hour"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer fort mcmurray"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer outfit ideas"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographers portland"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographers seattle"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner for free"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner journal"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner portland"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner seattle"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers for bridesmaids"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers portland"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers seattle"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers wexford"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering for 100 people"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering fort wayne indiana"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering portland"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering seattle"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band dublin"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding bands portland"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding bands seattle"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj fort wayne indiana"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding cost"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding for 300 guests"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding in rishikesh"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding ireland"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding meaning in hindi"
-  },
-  {
-   "seed": "getting married in",
-   "search": "getting married in italy from ireland"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget for flowers"
-  },
-  {
-   "seed": "wedding colour palette",
-   "search": "wedding colour palette summer"
-  },
-  {
-   "seed": "wedding table",
-   "search": "wedding table centerpieces"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake ideas uk"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake sample boxes"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes portland"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes seattle"
-  },
-  {
-   "seed": "luxury wedding",
-   "search": "luxury wedding perfume for bride"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding gift"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues portland"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues seattle"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas for 4 year old"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas portland"
-  },
-  {
-   "seed": "birthday party ideas",
-   "search": "birthday party ideas seattle"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party for 10"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party ideas for 12 people"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party niall horan lyrics"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party for guest"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party ideas games"
-  },
-  {
-   "seed": "engagement party",
-   "search": "engagement party venues dublin"
-  },
-  {
-   "seed": "wedding guest",
-   "search": "wedding guest dresses plus size"
-  },
-  {
-   "seed": "wedding guest",
-   "search": "wedding guest hairstyles medium length"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress dry cleaning"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress ideas for groom sister"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress shops portland"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dress shops seattle"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hair cork"
-  },
-  {
-   "seed": "wedding hair",
-   "search": "wedding hairstyles for short hair over 50"
-  }
- ],
- "za": [
-  {
-   "seed": "wedding ideas",
-   "search": "wedding ideas for couples over 60"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues for 30 people"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues portland"
-  },
-  {
-   "seed": "wedding venues",
-   "search": "wedding venues seattle"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue for inimba"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue portland"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venue seattle"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venues portland"
-  },
-  {
-   "seed": "wedding venue",
-   "search": "wedding venues seattle"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer for one hour"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer fort mcmurray"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer outfit ideas"
-  },
-  {
-   "seed": "wedding photographer",
-   "search": "wedding photographer south africa"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planner for free"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners portland"
-  },
-  {
-   "seed": "wedding planner",
-   "search": "wedding planners seattle"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers for bridesmaids"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers portland"
-  },
-  {
-   "seed": "wedding flowers",
-   "search": "wedding flowers seattle"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering for 100 people"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering fort wayne indiana"
-  },
-  {
-   "seed": "wedding catering",
-   "search": "wedding catering pretoria"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band for him"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band for trilogy ring"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding band tattoo"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding bands american swiss"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding bands portland"
-  },
-  {
-   "seed": "wedding band",
-   "search": "wedding bands seattle"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj fort wayne indiana"
-  },
-  {
-   "seed": "wedding dj",
-   "search": "wedding dj setup"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding for 300 guests"
-  },
-  {
-   "seed": "destination wedding",
-   "search": "destination wedding movie tyler perry"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget for flowers"
-  },
-  {
-   "seed": "wedding budget",
-   "search": "wedding budget template google sheets"
-  },
-  {
-   "seed": "wedding colour palette",
-   "search": "wedding colour palette summer"
-  },
-  {
-   "seed": "wedding table",
-   "search": "wedding table seating chart"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cake knife set"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes near me"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes portland"
-  },
-  {
-   "seed": "wedding cake",
-   "search": "wedding cakes seattle"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues portland"
-  },
-  {
-   "seed": "small wedding",
-   "search": "small wedding venues seattle"
+   "search": "birthday party ideas for 10 year old girl"
   },
   {
    "seed": "birthday party ideas",
@@ -2024,51 +802,47 @@
   },
   {
    "seed": "birthday party ideas",
-   "search": "birthday party ideas portland"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party dti"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party for 10"
-  },
-  {
-   "seed": "dinner party",
-   "search": "dinner party ideas for 12 people"
+   "search": "birthday party ideas philadelphia"
   },
   {
    "seed": "engagement party",
-   "search": "engagement party for guest"
+   "search": "engagement party ideas near me"
   },
   {
    "seed": "engagement party",
-   "search": "engagement party ideas games"
+   "search": "engagement party in french"
   },
   {
    "seed": "engagement party",
-   "search": "engagement party venues cape town"
+   "search": "engagement party in spanish"
+  },
+  {
+   "seed": "wedding guest",
+   "search": "wedding guest for hire"
+  },
+  {
+   "seed": "wedding guest",
+   "search": "wedding guest ideas dresses"
   },
   {
    "seed": "wedding dress",
-   "search": "wedding dress ideas for groom sister"
+   "search": "wedding dress for guest women"
   },
   {
    "seed": "wedding dress",
-   "search": "wedding dress shops johannesburg"
+   "search": "wedding dress shops maryland"
   },
   {
    "seed": "wedding dress",
-   "search": "wedding dresses portland"
-  },
-  {
-   "seed": "wedding dress",
-   "search": "wedding dresses seattle"
+   "search": "wedding dress shops washington"
   },
   {
    "seed": "wedding hair",
-   "search": "wedding hair and makeup portland"
+   "search": "wedding hair and makeup maryland"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair and makeup philadelphia"
   },
   {
    "seed": "wedding hair",
@@ -2076,15 +850,1333 @@
   },
   {
    "seed": "wedding hair",
-   "search": "wedding hair pins"
+   "search": "wedding hairstyles half up half down"
+  }
+ ],
+ "ca": [
+  {
+   "seed": "wedding ideas",
+   "search": "wedding decor ideas 2027"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues for 200 guests"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues for sale maryland"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues washington"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue for 150 guests"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue washington"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues montreal"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues washington"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer calgary"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer gift ideas"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer maryland"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer washington"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner for micro wedding"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner maryland"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner philadelphia"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planners maryland"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planners philadelphia"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers ideas 2026"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers philadelphia"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers winnipeg"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering for 60 people cost"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering london ontario"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering philadelphia"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding food ideas cheap"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band ideas for pear shaped diamond"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands maryland"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands philadelphia"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 4 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 6 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for ceremony"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj maryland"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj outfit ideas"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj philadelphia"
+  },
+  {
+   "seed": "destination wedding",
+   "search": "destination wedding for 500 guests"
+  },
+  {
+   "seed": "wedding budget",
+   "search": "wedding budget spreadsheet template"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "latest trends in wedding decor"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding themes ideas 2027"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding trends 2027 india"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "what are the current wedding trends"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "autumn colour palette for wedding"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake new jersey"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake philadelphia"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cakes maryland"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cakes washington"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "best wedding for men dress"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding decorations"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding dresses toronto"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues maryland"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues vancouver"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues washington"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas brooklyn"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas philadelphia"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in french"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in spanish"
+  },
+  {
+   "seed": "wedding guest",
+   "search": "wedding guest dresses winter"
+  },
+  {
+   "seed": "wedding guest",
+   "search": "wedding guest ideas dresses"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress shops maryland"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress shops washington"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dresses maryland"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dresses washington"
   },
   {
    "seed": "wedding hair",
-   "search": "wedding hairstyles for natural black hair"
+   "search": "wedding hair and makeup maryland"
   },
   {
    "seed": "wedding hair",
-   "search": "wedding hairstyles with braids for black bridesmaids"
+   "search": "wedding hair and makeup philadelphia"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair for bobs"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair for men"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair for round face"
+  }
+ ],
+ "ae": [
+  {
+   "seed": "wedding ideas",
+   "search": "wedding decor ideas 2027"
+  },
+  {
+   "seed": "wedding ideas",
+   "search": "wedding ideas for couples over 60"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues for sale maryland"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues near me"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue for sale maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue in tagaytay"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue washington"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer gift ideas"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer maryland"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer washington"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographers maryland"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographers washington"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner for micro wedding"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planners maryland"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planners philadelphia"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers ideas 2026"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers philadelphia"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers preservation"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering for 60 people cost"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering philadelphia"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering services near me"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding food ideas cheap"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band engagement ring"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band for man"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band ideas for pear shaped diamond"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands uae"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 4 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 6 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for ceremony"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj maryland"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj outfit ideas"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj philadelphia"
+  },
+  {
+   "seed": "destination wedding",
+   "search": "destination wedding dubai"
+  },
+  {
+   "seed": "destination wedding",
+   "search": "destination wedding for 500 guests"
+  },
+  {
+   "seed": "getting married in",
+   "search": "getting married in denmark"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "latest trends in wedding decor"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding themes ideas 2027"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding trends 2027 india"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "what are the current wedding trends"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "autumn colour palette for wedding"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "wedding colour palette maker"
+  },
+  {
+   "seed": "wedding table",
+   "search": "wedding table centerpieces ideas on a budget"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake for 150 guests"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake new jersey"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake philadelphia"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake strain"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "best wedding for men dress"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding decorations"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding gift ideas"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues maryland"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues washington"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas brooklyn"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas for 10 year olds"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas philadelphia"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party ideas themes"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party invitation"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in french"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in spanish"
+  },
+  {
+   "seed": "wedding guest",
+   "search": "wedding guest ideas dresses"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress for men dubai"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress philadelphia"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress shop washington"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress washington"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair and makeup maryland"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair and makeup philadelphia"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair clips"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair ideas down"
+  }
+ ],
+ "in": [
+  {
+   "seed": "wedding ideas",
+   "search": "wedding decor ideas 2027"
+  },
+  {
+   "seed": "wedding ideas",
+   "search": "wedding ideas for introverts"
+  },
+  {
+   "seed": "wedding ideas",
+   "search": "wedding ideas men dress"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues for sale maryland"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues washington"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue for sale maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue gurgaon"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue washington"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer ahmedabad"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer gift ideas"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer maryland"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer washington"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographers in patna"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner maryland"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner philadelphia"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planners maryland"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planners philadelphia"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers for hair"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers ideas 2026"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers philadelphia"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering bangalore"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering for 60 people cost"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering philadelphia"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering services delhi"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding food ideas cheap"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band ideas for pear shaped diamond"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 4 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 6 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for ceremony"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj maryland"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj outfit ideas"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj philadelphia"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj songs bollywood"
+  },
+  {
+   "seed": "destination wedding",
+   "search": "destination wedding for 500 guests"
+  },
+  {
+   "seed": "getting married in",
+   "search": "getting married in india uk citizen"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "latest trends in wedding decor"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding themes ideas 2027"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding trends 2027 india"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "what are the current wedding trends"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "autumn colour palette for wedding"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "wedding colour palette maker"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake new jersey"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake philadelphia"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "best wedding for men dress"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding decorations"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding invitations"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues near me"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas brooklyn"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas philadelphia"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party for 6"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party with our neighbors"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party with our neighbors dailymotion"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party ideas games"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in french"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in spanish"
+  },
+  {
+   "seed": "wedding guest",
+   "search": "wedding guest ideas dresses"
+  }
+ ],
+ "ie": [
+  {
+   "seed": "wedding ideas",
+   "search": "wedding decor ideas 2027"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues for sale maryland"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues kildare"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues washington"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue for sale maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue kildare"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue washington"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues cork"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues tipperary"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues washington"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer gift ideas"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer prices"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographers limerick"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographers maryland"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographers washington"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner for micro wedding"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner maryland"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner philadelphia"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers ideas 2026"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers philadelphia"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering for 60 people cost"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering menu"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering philadelphia"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding food ideas cheap"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band ideas for pear shaped diamond"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands dublin"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands maryland"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands philadelphia"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 4 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 6 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for ceremony"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj outfit ideas"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj playlist"
+  },
+  {
+   "seed": "destination wedding",
+   "search": "destination wedding for 500 guests"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "latest trends in wedding decor"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding themes ideas 2027"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding trends 2027 india"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "what are the current wedding trends"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "autumn colour palette for wedding"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "wedding colour palette maker"
+  },
+  {
+   "seed": "wedding table",
+   "search": "wedding table name cards"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake for 150 guests"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cakes maryland"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cakes washington"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "best wedding for men dress"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding cards"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding decorations"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues maryland"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues washington"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas brooklyn"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas for 3 year old"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas philadelphia"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party episode the office"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party ideas themes"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in french"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in spanish"
+  },
+  {
+   "seed": "wedding guest",
+   "search": "wedding guest ideas dresses"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress shops maryland"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress shops washington"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair wexford"
+  }
+ ],
+ "za": [
+  {
+   "seed": "wedding ideas",
+   "search": "wedding decor ideas 2027"
+  },
+  {
+   "seed": "wedding ideas",
+   "search": "wedding ideas for summer"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues gauteng"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venues",
+   "search": "wedding venues washington"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue for 50 people near me"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue heidelberg"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue ideas outdoor"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venue washington"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues maryland"
+  },
+  {
+   "seed": "wedding venue",
+   "search": "wedding venues washington"
+  },
+  {
+   "seed": "wedding photographer",
+   "search": "wedding photographer gift ideas"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planner for micro wedding"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planners maryland"
+  },
+  {
+   "seed": "wedding planner",
+   "search": "wedding planners philadelphia"
+  },
+  {
+   "seed": "wedding flowers",
+   "search": "wedding flowers ideas 2026"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding catering for 60 people cost"
+  },
+  {
+   "seed": "wedding catering",
+   "search": "wedding food ideas cheap"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band for man"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band for women gold"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding band ideas for pear shaped diamond"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands maryland"
+  },
+  {
+   "seed": "wedding band",
+   "search": "wedding bands philadelphia"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 4 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for 6 hours"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj for ceremony"
+  },
+  {
+   "seed": "wedding dj",
+   "search": "wedding dj outfit ideas"
+  },
+  {
+   "seed": "destination wedding",
+   "search": "destination wedding cost"
+  },
+  {
+   "seed": "destination wedding",
+   "search": "destination wedding for 500 guests"
+  },
+  {
+   "seed": "getting married in",
+   "search": "getting married in sepedi"
+  },
+  {
+   "seed": "getting married in",
+   "search": "getting married in setswana"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "latest trends in wedding decor"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding themes ideas 2027"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "wedding trends 2027 india"
+  },
+  {
+   "seed": "wedding trends 2027",
+   "search": "what are the current wedding trends"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "autumn colour palette for wedding"
+  },
+  {
+   "seed": "wedding colour palette",
+   "search": "wedding colour palette maker"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake ideas uk"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cake tasting box"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cakes maryland"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cakes pretoria"
+  },
+  {
+   "seed": "wedding cake",
+   "search": "wedding cakes washington"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "best wedding for men dress"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding decorations"
+  },
+  {
+   "seed": "luxury wedding",
+   "search": "luxury wedding gifts"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues maryland"
+  },
+  {
+   "seed": "small wedding",
+   "search": "small wedding venues washington"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas brooklyn"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas for 10 year olds"
+  },
+  {
+   "seed": "birthday party ideas",
+   "search": "birthday party ideas philadelphia"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party food ideas"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party ideas themes"
+  },
+  {
+   "seed": "dinner party",
+   "search": "dinner party movie"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in french"
+  },
+  {
+   "seed": "engagement party",
+   "search": "engagement party in spanish"
+  },
+  {
+   "seed": "wedding guest",
+   "search": "wedding guest ideas dresses"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dress for kids girls"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dresses maryland"
+  },
+  {
+   "seed": "wedding dress",
+   "search": "wedding dresses washington"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hair and makeup maryland"
+  },
+  {
+   "seed": "wedding hair",
+   "search": "wedding hairstyles for black brides over 50"
   }
  ]
 }
