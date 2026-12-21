@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:50:22+00:00",
+ "generated": "2026-12-21T12:54:37+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -9182,7 +9182,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-21T08:46+00:00",
+  "generated": "2026-12-21T12:54+00:00",
   "rising_searches": {
    "date": "2026-12-21",
    "compared_with": "2026-12-14",
@@ -11469,6 +11469,50 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.vogue.com/article/engagement-dresses",
+    "title": "26 Engagement Dresses for Every Bridal Style, From Minis to Gowns",
+    "summary": "You've said yes—now, it's time to outfit accordingly. To kick off your bridal style, we put together an edit of 26 engagement dresses from brands like Kallmeyer, Dôen, and more.",
+    "date": "2026-12-21T11:00:00+00:00",
+    "publisher": "Vogue",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.msn.com/en-ae/news/other/dubai-wedding-photography-permit-rules-and-fines-announced/ar-AA2k2uxW",
+    "title": "Dubai wedding photography permit rules and fines announced",
+    "summary": "Dubai has announced new rules for photography and videography at public weddings and social events. Under the new system, photographers and service providers must get an official permit before ...",
+    "date": "2026-12-21T03:07:00+00:00",
+    "publisher": "UAE Moments on MSN",
+    "kind": "news",
+    "query": "Dubai wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-ae/entertainment/general/dubai-wedding-photography-permit-rules-and-fines-announced/ar-AA2k2uxW",
+    "title": "Dubai wedding photography permit rules and fines announced",
+    "summary": "Dubai has announced new rules for photography and videography at public weddings and social events. Under the new system, photographers and service providers must get an official permit before ...",
+    "date": "2026-12-21T03:07:00+00:00",
+    "publisher": "UAE Moments on MSN",
+    "kind": "news",
+    "query": "Dubai wedding"
+   },
+   {
+    "url": "https://www.conference-news.co.uk/agency/events-industry-must-challenge-convention-in-2027-predicts-lemon-lane/",
+    "title": "Events industry must challenge convention in 2027, predicts Lemon Lane",
+    "summary": "The events industry needs to challenge some of its long-established practices in 2027, from how conferences are structured and success is measured to how businesses maximise the value of bringing ...",
+    "date": "2026-12-21T03:00:00+00:00",
+    "publisher": "Conference News",
+    "kind": "news",
+    "query": "events industry UK"
+   },
+   {
+    "url": "https://www.foodserviceequipmentjournal.com/sodexo-live-strengthens-leadership-team-to-drive-uk-ireland-expansion/",
+    "title": "Sodexo Live! strengthens leadership team to drive UK & Ireland expansion",
+    "summary": "Sodexo Live! UK & Ireland has strengthened its commercial leadership team with the appointments of Christian Hibbert as growth director and Donna Cross as venue sales & marketing director, reinforcing ...",
+    "date": "2026-12-21T02:01:00+00:00",
+    "publisher": "Foodservice Equipment Journal",
+    "kind": "news",
+    "query": "events industry UK"
+   },
+   {
     "url": "https://www.msn.com/en-ae/news/national/dubai-introduces-dhs500-photography-permit-for-weddings-and-social-events-fines-of-up-to-dhs40000/ar-AA2k22S8",
     "title": "Dubai introduces Dhs500 photography permit for weddings and social events; fines of up to Dhs40,000",
     "summary": "The new regulations, effective January 1, 2027, will require photographers and videography service providers to obtain mandatory permits for public weddings and social events ...",
@@ -11548,6 +11592,15 @@
     "publisher": "Daily Telegraph",
     "kind": "news",
     "query": "TikTok wedding trend"
+   },
+   {
+    "url": "https://filipinotimes.net/latest-news/2026/12/21/dubai-to-require-aed500-permit-for-wedding-photographers-videographers-from-january-1-fines-up-to-aed40000/",
+    "title": "Dubai to require AED500 permit for wedding photographers, videographers from January 1; fines up to AED40,000",
+    "summary": "Filipino photographers, videographers and event production businesses in Dubai will need to prepare for a new permit requirement when covering weddings and public social gatherings starting January 1, ...",
+    "date": "2026-12-20T15:07:00+00:00",
+    "publisher": "The Filipino Times",
+    "kind": "news",
+    "query": "Dubai wedding"
    },
    {
     "url": "https://www.elle.com.au/beauty/makeup/bridal-beauty-trends-2027/",
@@ -11946,60 +11999,6 @@
     "publisher": "ELLE Australia",
     "kind": "news",
     "query": "wedding trends"
-   },
-   {
-    "url": "https://uk.finance.yahoo.com/news/wedding-services-global-strategic-business-143800326.html",
-    "title": "Wedding Services - Global Strategic Business Report 2026-2032 | A Charming Fete, Augusta Cole, Colin Cowie Lifestyle, and David Stark Battle for Share",
-    "summary": "Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"Wedding Services - Global Strategic Business Report\" has been added to ResearchAndMarkets.com's offering.The global wedding services market, valued at US$199 ...",
-    "date": "2026-12-18T02:00:00+00:00",
-    "publisher": "Yahoo Finance UK",
-    "kind": "news",
-    "query": "wedding industry UK"
-   },
-   {
-    "url": "https://theglobalfilipinomagazine.com/filipino-couple-in-dubai-marks-shared-birthday-and-16th-wedding-anniversary-on-one-date/",
-    "title": "Filipino couple in Dubai marks shared birthday and 16th wedding anniversary on one date",
-    "summary": "The day started with a morning Mass at St. Francis of Assisi Church in Jebel Ali. Brunch followed at Lavash in Dubai Marina, and the night ended with dinner at Gastronomy, the international buffet at ...",
-    "date": "2026-12-18T00:07:00+00:00",
-    "publisher": "theglobalfilipinomagazine",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://e.vnexpress.net/news/travel/places/indian-billionaire-families-host-wedding-celebration-for-1-200-guests-in-nha-trang-reportedly-costing-5m-5157822.html",
-    "title": "Indian billionaire families host wedding celebration for 1,200 guests in Nha Trang, reportedly costing $5M",
-    "summary": "An Indian billionaire couple recently hosted a wedding celebration for around 1,200 guests at a luxury resort in Nha Trang Bay along central Vietnam coast, with organizers estimating the cost at ...",
-    "date": "2026-12-17T23:54:00+00:00",
-    "publisher": "VnExpress International",
-    "kind": "news",
-    "query": "wedding guests cost"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/kolhapurs-first-same-sex-wedding-ceremony-celebrates-love-of-two-women/ar-AA2jPUcG",
-    "title": "Kolhapur's first same-sex wedding ceremony celebrates love of two women",
-    "summary": "Radhika, a Kolhapur resident who runs a small business in the city, married Surbhi, who is from Alibaug. Their relationship began with an interaction on social media five years ago, which gradually ...",
-    "date": "2026-12-17T23:34:00+00:00",
-    "publisher": "India Today on MSN",
-    "kind": "news",
-    "query": "Instagram wedding trend"
-   },
-   {
-    "url": "https://www.musicweek.com/labels/read/sony-music-uk-s-women-in-studios-holds-meet-the-a-rs-networking-event/095783",
-    "title": "Sony Music UK's Women In Studios holds Meet The A&Rs networking event",
-    "summary": "Sony Music UK hosted a Meet The A&Rs networking lunch for female and non-binary producers, mixers and engineers as part of its Women In Studios initiative. Launched in 2026, Women In Studios aims to ...",
-    "date": "2026-12-17T23:01:00+00:00",
-    "publisher": "Music Week",
-    "kind": "news",
-    "query": "events industry UK"
-   },
-   {
-    "url": "https://www.albawaba.com/business/pr/community-development-authority-dubai-1643665",
-    "title": "The Community Development Authority in Dubai and flydubai Strengthen Support for Emirati Families Through ‘Dubai Weddings’",
-    "summary": "The Community Development Authority (CDA) in Dubai and flydubai have signed a Memorandum of Understanding (MoU) to expand their collaboration in support ...",
-    "date": "2026-12-17T21:54:00+00:00",
-    "publisher": "Al Bawaba",
-    "kind": "news",
-    "query": "Dubai wedding"
    }
   ],
   "headlines": [
@@ -12155,21 +12154,15 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Bride disgusted after finding groom's mum breastfeeding him before wedding",
-    "publisher": "Indy100",
-    "date": "2026-11-22T08:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "Wedding Guest Questions Leave TikToker's Viewers Suspicious?",
-    "publisher": "The Daily Dot",
-    "date": "2026-12-17T22:12:37+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "‘Hard watch’: Groom’s wild wedding act stuns",
     "publisher": "News.com.au",
     "date": "2026-12-21T02:30:31+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Bride disgusted after finding groom's mum breastfeeding him before wedding",
+    "publisher": "Indy100",
+    "date": "2026-11-22T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12191,12 +12184,6 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Miley Cyrus and Maxx Morando officially married in romantic Palm Springs wedding",
-    "publisher": "The News International",
-    "date": "2026-11-22T08:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "G20 leaders’ Miami family photo sparks wave of memes on TikTok and Instagram",
     "publisher": "UkrMedia News",
     "date": "2026-12-17T15:03:39+00:00"
@@ -12209,15 +12196,27 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Woman Says Her Best Friend Disappeared After Her Fiance Called Off Their Wedding 2 Months Out, in a TikTok With 3.5 Million Views",
-    "publisher": "NewsBreak: Local News & Alerts",
-    "date": "2026-12-18T03:46:32+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "Access Asia - Same-sex marriage in France becomes legal in Japan for first time",
     "publisher": "France 24",
     "date": "2026-12-11T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "EU Hits TikTok with Record Fine Over Addictive Design",
+    "publisher": "Tempo.co English",
+    "date": "2026-12-17T14:48:50+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
+    "publisher": "MARCA",
+    "date": "2026-11-24T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Matching outfits spark marriage rumours about Audrey Cyril and Mr Presh",
+    "publisher": "Legit.ng",
+    "date": "2026-12-14T07:41:51+00:00"
    },
    {
     "query": "wedding Instagram trend",
