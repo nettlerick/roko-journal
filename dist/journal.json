@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:46:10+00:00",
+ "generated": "2026-12-22T12:37:58+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -9348,7 +9348,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-22T08:46+00:00",
+  "generated": "2026-12-22T12:37+00:00",
   "rising_searches": {
    "date": "2026-12-21",
    "compared_with": "2026-12-14",
@@ -11635,6 +11635,68 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.hospitalitynet.org/opinion/4136209/the-hidden-cost-of-a-successful-year",
+    "title": "The Hidden Cost of a Successful Year",
+    "summary": "A year-end reflection urging hospitality leaders to examine the hidden costs of performance: cognitive narrowing, over-reliance on key individuals, and cultures that reward crisis response over prevention.",
+    "date": "2026-12-22T12:06:00+00:00",
+    "publisher": "Hospitality Net",
+    "kind": "travel"
+   },
+   {
+    "url": "https://www.fortuneindia.com/business-news/can-india-cash-in-on-the-big-fat-wedding-a-44-billion-market-beckons-by-2035-phdcci-kpmg-report/177345",
+    "title": "Can India cash in on the big fat wedding? A $44-billion market beckons by 2035: PHDCCI-KPMG report",
+    "summary": "The report, titled Sacred vows to scenic venues: The rise of wedding tourism in India, also estimates that the country's overall wedding services market will expand from approximately $139 billion in ...",
+    "date": "2026-12-22T04:03:00+00:00",
+    "publisher": "Fortune India",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.cnbctv18.com/economy/ai-is-changing-how-indians-plan-weddings-20059003.htm",
+    "title": "AI is changing how Indians plan weddings",
+    "summary": "AI and digital tools are transforming Indian weddings as the market grows, helping vendors manage workflows while competing with global destinations like Italy ...",
+    "date": "2026-12-22T03:40:00+00:00",
+    "publisher": "CNBCTV18",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.businesstoday.in/india/story/beyond-rajasthan-and-goa-indias-destination-wedding-market-is-set-to-more-than-double-to-44-4-billion-by-2035-575034-2026-12-22",
+    "title": "Beyond Rajasthan and Goa: India's wedding tourism market set to reach $44.4 billion by 2035",
+    "summary": "The country's overall wedding services market will grow from $139 billion in 2025 to $503 billion by 2035, at a CAGR of 15.32%, according to a report jointly developed by PHDCCI and KPMG in India ...",
+    "date": "2026-12-22T03:18:00+00:00",
+    "publisher": "Business Today",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://lapaasvoice.com/indias-destination-wedding-industry-set-to-hit-44-4-billion-by-2035/",
+    "title": "India’s Destination Wedding Industry Set to Hit $44.4 Billion by 2035",
+    "summary": "India's destination wedding market is projected to grow from $19.8 billion in 2026 to $44.4 billion by 2035, registering a compound annual growth rate (CAGR) of 9.4%, according to a ...",
+    "date": "2026-12-22T02:46:00+00:00",
+    "publisher": "lapaasvoice.com",
+    "kind": "news",
+    "query": "destination wedding trend"
+   },
+   {
+    "url": "https://trak.in/stories/indian-wedding-average-cost-rs-40-9-lakh-household-income/",
+    "title": "Average Indian Wedding Costs Rs 40.9 Lakh, Nearly a Year of Family Income",
+    "summary": "The average Indian wedding now costs Rs 40.9 lakh, or 11.5 months of household income. See how families save and where couples spend in 2026.",
+    "date": "2026-12-22T01:40:00+00:00",
+    "publisher": "Trak.in",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.financialexpress.com/business/industry-destination-weddings-may-double-to-44-bn-by-2031-what-it-means-for-travel-hotel-stocks-4416644/",
+    "title": "Destination weddings may double to $44 bn by 2031: What it means for travel, hotel stocks",
+    "summary": "Track travel and hotel stocks as India’s destination wedding market is projected to more than double to $44.4 billion by 2035.",
+    "date": "2026-12-22T00:35:00+00:00",
+    "publisher": "The Financial Express",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
     "url": "https://in.eventfaqs.com/2026/12/22/phdcci-wedding-tourism-summit-calls-for-national-policy-and-single-window-clearances/",
     "title": "PHDCCI Wedding Tourism Summit Calls For National Policy And Single-Window Clearances",
     "summary": "A key highlight of the Summit was the release of the PHDCCI-KPMG Knowledge Report on Wedding Tourism, titled Sacred Vows to Scenic Venues. According to the report, India’s broader wedding economy was ...",
@@ -11642,6 +11704,15 @@
     "publisher": "in.eventfaqs",
     "kind": "news",
     "query": "hospitality weddings"
+   },
+   {
+    "url": "https://www.msn.com/en-in/travel/travel-preparation/india-plans-to-develop-more-wedding-tourism-destinations-beyond-rajasthan-and-goa/ar-AA2k7njx",
+    "title": "India plans to develop more wedding tourism destinations beyond Rajasthan and Goa",
+    "summary": "India is looking to expand its destination wedding tourism industry by developing more locations with facilities suitable for large wedding celebrations. The Tourism Ministry has called on state ...",
+    "date": "2026-12-22T00:30:00+00:00",
+    "publisher": "Newspoint on MSN",
+    "kind": "news",
+    "query": "destination wedding"
    },
    {
     "url": "https://www.tatler.com/article/princess-catharina-amalia-netherlands-landmark-year",
@@ -11675,6 +11746,24 @@
     "date": "2026-12-21T21:49:10+00:00",
     "publisher": "Vogue",
     "kind": "luxury"
+   },
+   {
+    "url": "https://www.thehawk.in/news/economy-and-business/business/indias-destination-wedding-market-projected-to-grow-to-444-billion-by-2035",
+    "title": "India’s destination wedding market projected to grow to $44.4 billion by 2035",
+    "summary": "India's destination wedding market is projected to grow from $19.8 billion in 2026 to $44.4 billion by 2035, according to a new PHDCCI–KPMG report.",
+    "date": "2026-12-21T19:43:00+00:00",
+    "publisher": "thehawk",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.newsbytesapp.com/news/india/indias-destination-weddings-market-to-reach-444-billion-by-2035/tldr",
+    "title": "India's destination weddings market to reach $44.4 billion by 2035",
+    "summary": "India's destination wedding market is set to reach $44.4 billion by 2035, with AI transforming planning processes as the country competes with global destinations like Thailand.",
+    "date": "2026-12-21T19:40:00+00:00",
+    "publisher": "NewsBytes",
+    "kind": "news",
+    "query": "destination wedding"
    },
    {
     "url": "https://www.hospitalitynet.org/casestudy/4135999/how-the-intercontinental-sydney-coogee-beach-used-canary-to-level-up-their-guest-experience",
@@ -11878,6 +11967,15 @@
     "query": "events industry UK"
    },
    {
+    "url": "https://www.devdiscourse.com/article/business/4023991-planning-guest-travel-for-a-destination-wedding-where-private-aviation-fits-in",
+    "title": "Planning Guest Travel for a Destination Wedding: Where Private Aviation Fits In",
+    "summary": "Why coordinating travel for a destination wedding requires more than booking flights—and where private charter planning may fit in.",
+    "date": "2026-12-21T02:54:00+00:00",
+    "publisher": "Devdiscourse",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
     "url": "https://www.eventindustrynews.com/news/sodexo-live-strengthens-leadership-team-to-drive-uk-ireland-expansion",
     "title": "Sodexo Live! strengthens leadership team to drive UK & Ireland expansion",
     "summary": "Sodexo Live! UK & Ireland has strengthened its commercial leadership team with the appointments of Christian Hibbert as growth director and Donna Cross ...",
@@ -12065,106 +12163,81 @@
     "publisher": "Gulf News",
     "kind": "news",
     "query": "Dubai wedding"
-   },
-   {
-    "url": "https://www.khaleejtimes.com/uae/dh500-permit-dubai-to-regulate-filming-for-wedding-public-events-from-jan-1-2027",
-    "title": "Dh500 permit: Dubai to regulate filming for wedding, public events from Jan 1, 2027",
-    "summary": "Photographers and companies must obtain approval from the relevant authorities, hold a valid trade licence and secure written consent from the event host or organiser ...",
-    "date": "2026-12-20T08:24:00+00:00",
-    "publisher": "Khaleej Times",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-ae/news/world/dh10000-fine-for-photographers-taking-wedding-pictures-in-dubai-without-permit/ar-AA2jZiog",
-    "title": "Dh10,000 fine for photographers taking wedding pictures in Dubai without permit",
-    "summary": "Permit costs Dh500 per event and written permission from hosts must be obtained to apply ...",
-    "date": "2026-12-20T06:20:44+00:00",
-    "publisher": "The National on MSN",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-ae/news/national/dh500-permit-dubai-to-regulate-filming-for-wedding-public-events-from-jan-1-2027/ar-AA2jYy63",
-    "title": "Dh500 permit: Dubai to regulate filming for wedding, public events from Jan 1, 2027",
-    "summary": "Photographers and photography companies in Dubai will need to obtain a permit to cover weddings and public social events from January 1, 2027, the Dubai Media Council has announced. The new ...",
-    "date": "2026-12-20T04:24:38+00:00",
-    "publisher": "Khaleej Times on MSN",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://www.machinery-market.co.uk/news/44122/Industrial-Spring-2027-exhibition-space-filling-fast",
-    "title": "Industrial Spring 2027 exhibition space filling fast",
-    "summary": "Huge interest from exhibitors, new exhibition opportunities and cutting-edge technology shown in action – this is what Industrial Spring 2027 has in store. Although the event is still several months ...",
-    "date": "2026-12-20T03:59:00+00:00",
-    "publisher": "machinery-market",
-    "kind": "news",
-    "query": "events industry UK"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/a-new-take-on-the-traditional-wedding-welcome/ar-AA2jYlT8",
-    "title": "A new take on the traditional wedding welcome",
-    "summary": "Give wedding gifting a personal twist with California Almonds, creative flavours and customised keepsakes ...",
-    "date": "2026-12-20T03:25:19+00:00",
-    "publisher": "Hindustan Times on MSN",
-    "kind": "news",
-    "query": "hospitality weddings"
-   },
-   {
-    "url": "https://www.hindustantimes.com/lifestyle/art-culture/we-asked-a-photographer-why-weddings-are-getting-so-expensive-he-said-it-s-all-about-personalised-experience-led-celebrations-now-101797757983565.html",
-    "title": "We asked a photographer why weddings are getting so expensive: He said it’s all about personalised, experience-led celebrations now",
-    "summary": "With Pinterest and Instagram shaping expectations, couples increasingly bring detailed references and seek creative teams that can deliver cinematic results.",
-    "date": "2026-12-20T01:55:00+00:00",
-    "publisher": "Hindustan Times",
-    "kind": "news",
-    "query": "wedding trends"
-   },
-   {
-    "url": "https://menafn.com/1112143658/Dubai-To-Require-Paid-Permit-For-Wedding-And-Social-Event-Photography-From-Jan-2027",
-    "title": "Dubai To Require Paid Permit For Wedding And Social Event Photography From Jan 2027",
-    "summary": "(MENAFN- Khaleej Times) Photographers and photography companies in Dubai will need to obtain a permit to cover weddings and public social events from January 1, 2027, the Dubai Media Council has ...",
-    "date": "2026-12-20T00:36:00+00:00",
-    "publisher": "Mena FN",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/the-latest-wedding-flex-getting-a-gorilla-to-embarrass-the-groom/ar-AA2jXzHm",
-    "title": "The latest wedding flex? Getting a gorilla to embarrass the groom",
-    "summary": "From wedding dance floors to viral Instagram Reels, men in gorilla suits are giving a whole new meaning to the term 'party animal'. What some dismiss as cringe has grown into a business of its own.",
-    "date": "2026-12-19T20:44:00+00:00",
-    "publisher": "India Today on MSN",
-    "kind": "news",
-    "query": "Instagram wedding trend"
-   },
-   {
-    "url": "https://www.hospitalitynet.org/whitepaper/4136167/how-hotel-groups-roll-out-ai-agents-across-a-portfolio-lessons-from-dextr-ais-work-with-a-50-property-chain",
-    "title": "How Hotel Groups Roll Out AI Agents Across a Portfolio: Lessons From Dextr AI's Work With a 50+ Property Chain",
-    "summary": "Dextr AI outlines a seven-step portfolio rollout framework based on a 50+ property chain deployment that generated $80K incremental revenue per property in two months, with 70%+ call containment.",
-    "date": "2026-12-19T19:09:44+00:00",
-    "publisher": "Hospitality Net",
-    "kind": "travel"
-   },
-   {
-    "url": "https://www.harpersbazaar.com/celebrity/latest/a74749816/camille-rowe-marries-theo-niarchos-minimalist-bridal-suit-photos/",
-    "title": "Camille Rowe Marries Greek Shipping Heir Theo Niarchos in a Sleek Bridal Suit",
-    "summary": "Congratulations to the newlyweds!",
-    "date": "2026-12-19T18:02:49+00:00",
-    "publisher": "Harper's Bazaar",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://www.vogue.co.uk/article/2027-engagement-ring-trends",
-    "title": "6 Engagement Ring Trends To Fall In Love With In 2027",
-    "summary": "Brides in 2027 will politely pass on classic solitaire settings, ignore the “4 Cs” and disregard any stone, setting or finish that doesn’t reflect exactly who they are. Ask any jeweller, buyer or ...",
-    "date": "2026-12-19T16:00:00+00:00",
-    "publisher": "British Vogue",
-    "kind": "news",
-    "query": "wedding trends"
    }
   ],
   "headlines": [
+   {
+    "query": "wedding trends",
+    "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
+    "publisher": "Vogue",
+    "date": "2026-12-05T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "The 5 Wedding Flower Trends Florists Say Will Be Everywhere in 2027",
+    "publisher": "ELLE",
+    "date": "2026-12-07T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Cat-Eye Necklines, Sculpted Hips, & More Of 2027's Hottest Wedding Dress Trends",
+    "publisher": "Bustle",
+    "date": "2026-11-27T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
+    "publisher": "Vogue Arabia",
+    "date": "2026-12-17T05:48:49+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "People Name the Wedding Trends They Think Miss the Point, From Black-Tie Farm Weddings to Weeklong Bachelorettes",
+    "publisher": "The Daily Dot",
+    "date": "2026-11-26T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
+    "publisher": "The Irish News",
+    "date": "2026-12-05T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Getting married in 2027? These are the bridal outfit trends worth bookmarking",
+    "publisher": "Vogue India",
+    "date": "2026-12-08T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Miley Cyrus Switched From Bridal Whites to Dark After-Party Glamour on Her Wedding Day",
+    "publisher": "WWD",
+    "date": "2026-11-24T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "How a Wedding Coordinator Can Take the Stress Out of a D.I.Y. Wedding",
+    "publisher": "The New York Times",
+    "date": "2026-12-10T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Something Old, Something New: China’s Young Couples Rethink Traditional Weddings",
+    "publisher": "The World of Chinese",
+    "date": "2026-12-09T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "I’m getting married.",
+    "publisher": "The Up and Up | Rachel Janfaza",
+    "date": "2026-12-10T08:00:00+00:00"
+   },
    {
     "query": "wedding industry",
     "headline": "Cornwall cake designer wins prestigious regional wedding industry award",
@@ -12197,6 +12270,12 @@
    },
    {
     "query": "wedding industry",
+    "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
+    "publisher": "Keighley News",
+    "date": "2026-12-05T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
     "headline": "Aisle say! Milton Keynes celebrant wins wedding industry award",
     "publisher": "MKFM",
     "date": "2026-11-23T08:00:00+00:00"
@@ -12206,12 +12285,6 @@
     "headline": "Stourbridge celebrant wins regional newcomer award and reaches national final",
     "publisher": "Stourbridge News",
     "date": "2026-11-29T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
-    "publisher": "Keighley News",
-    "date": "2026-12-05T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -12233,9 +12306,9 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
-    "publisher": "Telegraph and Argus",
-    "date": "2026-12-05T08:00:00+00:00"
+    "headline": "Historic Oakham Castle named among best wedding spots in the region",
+    "publisher": "Oakham Nub News",
+    "date": "2026-11-27T12:16:34+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12452,78 +12525,6 @@
     "headline": "Pinterest predicts 2027's top food, fashion and lifestyle trends",
     "publisher": "RTE.ie",
     "date": "2026-12-09T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Best wedding venues in Leeds: 10 must-see venues for every kind of celebration",
-    "publisher": "SquareMeal",
-    "date": "2026-12-10T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to Become a Luxury Wedding Venue",
-    "publisher": "The Wild Hunt",
-    "date": "2026-12-16T20:00:27+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "‘Grand re-opening’ of historic manor in Warwick as exclusive-use wedding venue",
-    "publisher": "Warwick Nub News",
-    "date": "2026-11-26T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to hold weddings inside stone circle from 2027",
-    "publisher": "BBC",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to become an official wedding venue in 2027 — but there's a catch",
-    "publisher": "Metro.co.uk",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge for the super-rich? £15,000 weddings spark debate over access to Britain’s prehistoric heritage",
-    "publisher": "HeritageDaily",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to become wedding venue",
-    "publisher": "London Evening Standard",
-    "date": "2026-12-06T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Whitchurch couple who built successful wedding venue take on major new project",
-    "publisher": "Whitchurch Herald",
-    "date": "2026-12-15T14:41:59+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Wedding venue celebrates team being named award-winning during 20th anniversary year",
-    "publisher": "Northampton Chronicle and Echo",
-    "date": "2026-11-26T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Ceredigion hotel wins wedding venue award",
-    "publisher": "Cambrian News",
-    "date": "2026-11-26T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Historic wedding venue wins prestigious Welsh award for second year running",
-    "publisher": "South Wales Argus",
-    "date": "2026-11-30T13:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "8 of the best wedding venues in Sheffield",
-    "publisher": "SquareMeal",
-    "date": "2026-11-30T08:00:00+00:00"
    }
   ],
   "pages": {
