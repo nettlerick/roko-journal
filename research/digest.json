@@ -1,6 +1,62 @@
 {
- "generated": "2026-12-21T12:54+00:00",
+ "generated": "2026-12-22T02:02+00:00",
  "feed_items": [
+  {
+   "url": "https://www.tatler.com/article/princess-catharina-amalia-netherlands-landmark-year",
+   "title": "A landmark year for Princess Catharina-Amalia of the Netherlands: how 2026 saw the Dutch royal become a true Queen-in-waiting",
+   "summary": "From her impressive military accomplishments to a slew of solo engagements, the Princess of Orange has gone from strength to strength in the last 12 months",
+   "date": "2026-12-22T00:01:00+00:00",
+   "publisher": "Tatler",
+   "kind": "luxury"
+  },
+  {
+   "url": "https://www.tatler.com/article/inside-the-wedding-of-the-vanderbilt-countess-and-the-indian-princely-scion",
+   "title": "Was this the wedding of the year? What happened when royals gathered for the rainbow-hued nuptials of a Vanderbilt countess and Indian princely scion in Austria",
+   "summary": "Countess Marie von und zu Eltz tied the knot with Kunwar Dhruv Raj Singh of Doongri in a multi-day wedding celebrating their respective cultures and faiths",
+   "date": "2026-12-22T00:01:00+00:00",
+   "publisher": "Tatler",
+   "kind": "luxury"
+  },
+  {
+   "url": "https://www.vogue.com/article/engagement-ring-trends-2027",
+   "title": "6 Engagement Ring Trends to Fall in Love With in 2027",
+   "summary": "Individuality, authenticity, and imperfection are taking center stage as brides trade classic solitaires for vintage cuts, chunky bezels, and colorful stones in the new year. 2027’s biggest engagement ring trends are all about individuality, character, and personal flair.",
+   "date": "2026-12-21T21:49:10+00:00",
+   "publisher": "Vogue",
+   "kind": "luxury"
+  },
+  {
+   "url": "https://www.hospitalitynet.org/casestudy/4135999/how-the-intercontinental-sydney-coogee-beach-used-canary-to-level-up-their-guest-experience",
+   "title": "How the Intercontinental Sydney Coogee Beach Used Canary to Level Up Their Guest Experience",
+   "summary": "Intercontinental Sydney Coogee Beach deployed Canary's mobile check-in, AI messaging and dynamic upsells platform, handling 8,000+ guest interactions monthly while boosting personalisation and revenue.",
+   "date": "2026-12-21T19:00:00+00:00",
+   "publisher": "Hospitality Net",
+   "kind": "travel"
+  },
+  {
+   "url": "https://www.cntraveller.com/gallery/things-to-do-in-london-this-weekend",
+   "title": "The 10 best things to do in London this weekend (21-31 December)",
+   "summary": "Condé Nast Traveller's edit of the best things to do in London this weekend – and into 2027 – from a handful of New Year’s Eve parties to a selection of last-minute ways to feel festive",
+   "date": "2026-12-21T14:24:40+00:00",
+   "publisher": "Conde Nast Traveller",
+   "kind": "travel"
+  },
+  {
+   "url": "https://www.hospitalitynet.org/news/4136181/chief-2026-highlights-key-trends-and-priorities-shaping-caribbean-hospitality",
+   "title": "CHIEF 2026 Highlights Key Trends and Priorities Shaping Caribbean Hospitality",
+   "summary": "CHTA's CHIEF 2026 forum in Barbados surfaced seven industry priorities for Caribbean hotels: authenticity, regeneration, resilience, AI adoption, talent investment, regional collaboration, and revenue diversification.",
+   "date": "2026-12-21T13:23:37+00:00",
+   "publisher": "Hospitality Net",
+   "kind": "travel"
+  },
+  {
+   "url": "https://www.hospitalitynet.org/whitepaper/4136180/new-dailypoint-white-paper-ai-agents-are-rewriting-how-hotels-sell",
+   "title": "New dailypoint white paper: AI agents are rewriting how hotels sell",
+   "summary": "dailypoint CEO Michael Toedt's white paper outlines five hotel sales workflows rebuilt around AI agents, citing a BCG survey where 90% of revenue leaders use AI but only 6% run full end-to-end workflows.",
+   "date": "2026-12-21T13:17:18+00:00",
+   "publisher": "Hospitality Net",
+   "kind": "travel"
+  },
   {
    "url": "https://www.vogue.com/article/engagement-dresses",
    "title": "26 Engagement Dresses for Every Bridal Style, From Minis to Gowns",
@@ -8,6 +64,51 @@
    "date": "2026-12-21T11:00:00+00:00",
    "publisher": "Vogue",
    "kind": "luxury"
+  },
+  {
+   "url": "https://www.travelsdubai.com/21-Dec-2026/dubai-introduces-dh500-wedding-photography-permit-sets-dh40-000-fine",
+   "title": "Dubai introduces Dh500 wedding photography permit, sets Dh40,000 fine",
+   "summary": "Dubai will require photographers and videographers to obtain Dh500 permits for public weddings and social events from January 1, 2027, with fines reaching ...",
+   "date": "2026-12-21T10:09:00+00:00",
+   "publisher": "travelsdubai",
+   "kind": "news",
+   "query": "Dubai wedding"
+  },
+  {
+   "url": "https://petapixel.com/2026/12/21/dubai-threatens-40000-fines-for-wedding-photographers-who-dont-have-a-permit/",
+   "title": "Dubai Threatens $40,000 Fines for Wedding Photographers Who Don’t Have a Permit",
+   "summary": "Known for its strict photography rules, Dubai is now charging wedding photographers a permit per event. Failure to comply will result in large fines.",
+   "date": "2026-12-21T07:04:00+00:00",
+   "publisher": "PetaPixel",
+   "kind": "news",
+   "query": "Dubai wedding"
+  },
+  {
+   "url": "https://www.thesun.co.uk/fabulous/41467105/groom-wedding-act-sparks-divorce-debate/",
+   "title": "‘I’d divorce him’ groom’s shocking act at his £783k wedding sparks a fierce debate as people say he gave them ‘the ick’",
+   "summary": "A GROOM who went all out on his luxury wedding has sparked a fierce debate after turning his walk down the aisle into a dancefloor moment. Kamil Hage went viral on TikTok after a clip ...",
+   "date": "2026-12-21T06:21:00+00:00",
+   "publisher": "The Sun",
+   "kind": "news",
+   "query": "TikTok wedding trend"
+  },
+  {
+   "url": "https://www.adelaidenow.com.au/lifestyle/relationships/ick-groom-divides-internet-after-dancing-down-the-aisle-at-wedding/news-story/f2c118844dd72c34b45681a824a07815",
+   "title": "‘Ick’: Groom divides internet after dancing down the aisle at wedding",
+   "summary": "A groom who spared no expense on his luxury beachfront wedding has sparked a fierce online debate after turning his walk down the aisle into a full-blown dancefloor moment.",
+   "date": "2026-12-21T04:46:00+00:00",
+   "publisher": "The Advertiser",
+   "kind": "news",
+   "query": "TikTok wedding trend"
+  },
+  {
+   "url": "https://www.eventindustrynews.com/news/manchester-town-hall-celebrates-phenomenal-flood-of-enquiries-a-year-before-commercial-events-kickstart",
+   "title": "Manchester Town Hall celebrates phenomenal flood of enquiries, a year before commercial events kickstart",
+   "summary": "The landmark renovation has been met with huge public interest since it announced that weddings and corporate events would kickstart in January ...",
+   "date": "2026-12-21T04:07:00+00:00",
+   "publisher": "Event Industry News",
+   "kind": "news",
+   "query": "events industry UK"
   },
   {
    "url": "https://www.msn.com/en-ae/news/other/dubai-wedding-photography-permit-rules-and-fines-announced/ar-AA2k2uxW",
@@ -37,6 +138,15 @@
    "query": "events industry UK"
   },
   {
+   "url": "https://www.eventindustrynews.com/news/sodexo-live-strengthens-leadership-team-to-drive-uk-ireland-expansion",
+   "title": "Sodexo Live! strengthens leadership team to drive UK & Ireland expansion",
+   "summary": "Sodexo Live! UK & Ireland has strengthened its commercial leadership team with the appointments of Christian Hibbert as growth director and Donna Cross ...",
+   "date": "2026-12-21T02:05:00+00:00",
+   "publisher": "Event Industry News",
+   "kind": "news",
+   "query": "events industry UK"
+  },
+  {
    "url": "https://www.foodserviceequipmentjournal.com/sodexo-live-strengthens-leadership-team-to-drive-uk-ireland-expansion/",
    "title": "Sodexo Live! strengthens leadership team to drive UK & Ireland expansion",
    "summary": "Sodexo Live! UK & Ireland has strengthened its commercial leadership team with the appointments of Christian Hibbert as growth director and Donna Cross as venue sales & marketing director, reinforcing ...",
@@ -60,6 +170,15 @@
    "summary": "Joshua Isles, operations director, said: \"Winning at the British Travel Awards for the third consecutive year is an incredible achievement and a testament to the passion and dedication of our entire ...",
    "date": "2026-12-20T20:00:00+00:00",
    "publisher": "Wisbech Standard",
+   "kind": "news",
+   "query": "destination wedding"
+  },
+  {
+   "url": "https://www.business-standard.com/industry/news/india-s-destination-wedding-market-to-hit-44-4-billion-by-2035-report-126122101221_1.html",
+   "title": "India's destination wedding market to hit $44.4 billion by 2035: Report",
+   "summary": "India's destination wedding market is projected to grow at a CAGR of 9.4 per cent through 2035, with the report calling for better infrastructure and streamlined approvals ...",
+   "date": "2026-12-20T19:35:00+00:00",
+   "publisher": "Business Standard",
    "kind": "news",
    "query": "destination wedding"
   },
@@ -597,6 +716,15 @@
    "query": "hospitality weddings"
   },
   {
+   "url": "https://news.marketersmedia.com/fm-frequency-announces-live-mashup-entertainment-for-luxury-weddings-and-corporate-events/89213524",
+   "title": "FM Frequency Announces Live Mashup Entertainment for Luxury Weddings and Corporate Events",
+   "summary": "The Los Angeles-based nine-piece band combines hits across generations through continuous live mashup performances for weddings and special events.",
+   "date": "2026-12-17T16:00:00+00:00",
+   "publisher": "MarketersMEDIA Newsroom",
+   "kind": "news",
+   "query": "luxury wedding venue"
+  },
+  {
    "url": "https://ca.news.yahoo.com/couple-ditches-destination-wedding-plans-205129945.html",
    "title": "Couple Ditches Destination Wedding Plans to Marry at Animal Sanctuary, Where a Mini Goat Walks Bride Down the Aisle (Exclusive)",
    "summary": "From a miniature goat accompanying the bride down the aisle to guests feeding cows, Ashley Riser and Daniel Schooling put animals at the heart of their wedding ...",
@@ -790,6 +918,15 @@
    "publisher": "Colombo Gazette",
    "kind": "news",
    "query": "destination wedding"
+  },
+  {
+   "url": "https://www.pandct.com/news/leading-industry-organisations-choose-packaging-innovations-empack-as-their-gateway-to-the-uks-packaging-sector",
+   "title": "Leading industry organisations choose Packaging Innovations & Empack as their gateway to the UK's packaging sector",
+   "summary": "Many of the UK's leading packaging industry organisations are choosing Packaging Innovations & Empack 2027 as their platform to engage directly with the businesses they represent and share their ...",
+   "date": "2026-12-16T16:00:00+00:00",
+   "publisher": "Process and Control Today",
+   "kind": "news",
+   "query": "events industry UK"
   },
   {
    "url": "https://wildhunt.org/2026/12/stonehenge-to-become-a-luxury-wedding-venue.html",
@@ -1610,143 +1747,6 @@
    "publisher": "Vogue India",
    "kind": "news",
    "query": "wedding trends"
-  },
-  {
-   "url": "https://www.spiked-online.com/2026/12/11/the-cost-of-wedding-crisis/",
-   "title": "The cost-of-wedding crisis",
-   "summary": "Britain’s antiquated laws on marriage licences make it needlessly expensive to tie the knot.",
-   "date": "2026-12-10T16:00:00+00:00",
-   "publisher": "spiked",
-   "kind": "news",
-   "query": "wedding costs UK"
-  },
-  {
-   "url": "https://timesofindia.indiatimes.com/city/kolkata/soon-to-be-married-families-gear-up-for-this-seasons-last-big-fat-weddings/articleshow/136634454.cms",
-   "title": "Soon-to-be-married, families gear up for this season’s last big fat weddings",
-   "summary": "Ahead of the last auspicious day for hosting weddings this year on Monday (Dec 14), families are gearing up for the big fat celebrations on Friday (Dec 11) and Saturday (Dec 12) — the back-to-back ...",
-   "date": "2026-12-10T15:58:00+00:00",
-   "publisher": "The Times of India",
-   "kind": "news",
-   "query": "wedding season India"
-  },
-  {
-   "url": "https://www.tatler.com/article/queen-camilla-pays-tribute-to-queen-elizabeth-ii-at-her-beloved-annual-christmas-party",
-   "title": "Queen Camilla pays tribute to Queen Elizabeth II with a subtle choice of brooch at her beloved annual Christmas party",
-   "summary": "Her Majesty chose a mysterious brooch for the festivities at Clarence House – one said to be from the collection of Queen Elizabeth II herself",
-   "date": "2026-12-10T15:55:25+00:00",
-   "publisher": "Tatler",
-   "kind": "luxury"
-  },
-  {
-   "url": "https://www.outlookmoney.com/personal-finance/modern-indian-couples-spend-a-years-income-to-spend-better-on-weddings-report",
-   "title": "Modern Indian Couples Spend A Year’s Income To Spend Better On Weddings: Report",
-   "summary": "An average Indian wedding expenditure is around Rs 41 lakh in 2026, whereas for a two-day destination wedding, it’s Rs 58 lakh. Modern couples are opting for non-alcoholic drink detox bars and perfume ...",
-   "date": "2026-12-10T15:18:00+00:00",
-   "publisher": "Outlook Money",
-   "kind": "news",
-   "query": "destination wedding"
-  },
-  {
-   "url": "https://www.vogue.com/slideshow/billy-magnussen-and-erica-firestone-wedding",
-   "title": "Billy Magnussen and Erica Firestone’s Beachside Maui Wedding Was a Love Letter to Their Family and Friends",
-   "summary": "Having fallen for Hawaii while filming ‘Lilo & Stitch,’ the actor and the creative director invited their favorite people to the island for a weekend complete with a catamaran party, a family-style Italian rehearsal dinner, and handwritten vows overlooking the Pacific.",
-   "date": "2026-12-10T15:17:01+00:00",
-   "publisher": "Vogue",
-   "kind": "luxury"
-  },
-  {
-   "url": "https://skift.com/2026/12/10/how-abu-dhabi-is-using-live-events-to-drive-year-round-tourism-demand/",
-   "title": "How Abu Dhabi Is Using Live Events to Drive Year-Round Tourism Demand",
-   "summary": "Abu Dhabi's growing live events calendar is creating opportunities to convert short, event-led visits into longer holidays, with benefits for hotels, attractions, and the travel trade.",
-   "date": "2026-12-10T14:00:00+00:00",
-   "publisher": "Skift",
-   "kind": "travel"
-  },
-  {
-   "url": "https://www.india.com/money/california-almonds-become-gifting-partner-of-band-baajaa-bride-season-10-bringing-flavour-of-badam-into-every-wedding-moment-8552308/",
-   "title": "California Almonds become gifting partner of Band Baajaa Bride Season 10, bringing flavour of badam into every wedding moment",
-   "summary": "From the wedding invite to the shagun to the thank-you gift, and the bride's own daily handful, California Almonds, as Gifting Partner of Band Baajaa Bride, finds new ways for badam to be part of the ...",
-   "date": "2026-12-10T13:35:00+00:00",
-   "publisher": "India.com",
-   "kind": "news",
-   "query": "wedding season India"
-  },
-  {
-   "url": "https://www.hospitalitynet.org/opinion/4135986/from-package-price-to-clean-adr-a-coefficient-based-allocation-method",
-   "title": "From Package Price to Clean ADR: A Coefficient-Based Allocation Method",
-   "summary": "The article proposes a Package Realization Factor (PRF) coefficient method to allocate package revenues proportionally across components, ensuring ADR accuracy and USALI compliance in PMS reporting.",
-   "date": "2026-12-10T13:04:21+00:00",
-   "publisher": "Hospitality Net",
-   "kind": "travel"
-  },
-  {
-   "url": "https://www.hospitalitynet.org/report/4135984/2026-black-friday-report-hotels-with-website-campaigns-grew-direct-revenue-by-727",
-   "title": "2026 Black Friday report: hotels with website campaigns grew direct revenue by 72.7%",
-   "summary": "Lighthouse analysis of 5,683 hotels finds Black Friday campaign properties grew direct revenue 72.7% vs. 20.0% for non-campaign hotels, with bookings up 40.4% vs. 9.8%.",
-   "date": "2026-12-10T12:43:43+00:00",
-   "publisher": "Hospitality Net",
-   "kind": "travel"
-  },
-  {
-   "url": "https://www.hospitalitynet.org/news/4135982/guests-spent-more-beyond-the-room-as-hotel-upsell-revenue-rose-in-2026",
-   "title": "Guests spent more beyond the room as hotel upsell revenue rose in 2026",
-   "summary": "Mews data from 1,781 hotels across 12 markets shows 2026 hotel revenue growth was rate-driven, with upsell revenue per stay up 5.4% and early check-in revenue surging 70%.",
-   "date": "2026-12-10T12:32:09+00:00",
-   "publisher": "Hospitality Net",
-   "kind": "travel"
-  },
-  {
-   "url": "https://www.hospitalitynet.org/news/4135978/accenture-survey-73-travel-leaders-see-ai-as-more-beneficial-to-revenue-growth-than-cost-reduction",
-   "title": "Accenture Survey: 73% Travel leaders see AI as more beneficial to revenue growth than cost reduction",
-   "summary": "Accenture's survey of 150 airline, travel and transport C-suite leaders finds 72% see greater AI potential, but only 26% report widespread, sustained value from deployments.",
-   "date": "2026-12-10T11:55:11+00:00",
-   "publisher": "Hospitality Net",
-   "kind": "travel"
-  },
-  {
-   "url": "https://www.swindonadvertiser.co.uk/news/26803416.swindon-registry-office-wedding-fees-increase-2027/",
-   "title": "Swindon registry office wedding fees to increase in 2027",
-   "summary": "A number of changes may impact couples in Swindon from January 1, 2027. Whilst the cost of a wedding rehearsal at the Civic Offices (Swindon Registry Office) is set to remain the ...",
-   "date": "2026-12-10T06:59:00+00:00",
-   "publisher": "Swindon Advertiser",
-   "kind": "news",
-   "query": "wedding costs UK"
-  },
-  {
-   "url": "https://bdaily.co.uk/articles/2026/12/10/event-aims-to-connect-young-talent-with-industry",
-   "title": "Event aims to connect young talent with industry",
-   "summary": "Young people training for careers in the clean energy sector have met employers to explore emerging job opportunities across Tees… | Jobs | Event | North East | Net Zero | Manufacturing & Construction ...",
-   "date": "2026-12-10T06:18:00+00:00",
-   "publisher": "Bdaily",
-   "kind": "news",
-   "query": "events industry UK"
-  },
-  {
-   "url": "https://www.hotelierindia.com/operations/indias-wedding-and-mice-hospitality-sectors-look-towards-an-experience-led-2027",
-   "title": "India’s wedding and MICE hospitality sectors look towards an experience-led 2027",
-   "summary": "India's wedding and MICE sectors are moving towards personalised experiences, destination events and integrated hospitality solutions as 2027 approaches.",
-   "date": "2026-12-10T04:22:00+00:00",
-   "publisher": "Hotelier India",
-   "kind": "news",
-   "query": "destination wedding"
-  },
-  {
-   "url": "https://www.fenlandcitizen.co.uk/news/travel-company-celebrates-third-consecutive-win-at-awards-ce-9494973/",
-   "title": "The Wedding Travel Company based in Wisbech celebrates third consecutive win at awards ceremony",
-   "summary": "The UK’s largest independent destination wedding specialist receives its third consecutive win at the prestigious awards ceremony.",
-   "date": "2026-12-10T02:07:00+00:00",
-   "publisher": "Fenland Citizen",
-   "kind": "news",
-   "query": "destination wedding"
-  },
-  {
-   "url": "https://www.msn.com/en-in/money/topstories/1-crore-weddings-are-on-the-rise-but-bigger-guest-lists-are-not-heres-what-indians-are-choosing-instead/ar-AA2jgoDB",
-   "title": "₹1 crore weddings are on the rise, but bigger guest lists are not: Here's what Indians are choosing instead",
-   "summary": "About 81% are primarily using savings, while another 9% are taking bank loans.",
-   "date": "2026-12-10T01:10:28+00:00",
-   "publisher": "Business Today on MSN",
-   "kind": "news",
-   "query": "destination wedding"
   }
  ],
  "rising_searches": {
@@ -4056,15 +4056,15 @@
   },
   {
    "query": "wedding trends",
-   "headline": "Jewelled braids and mismatched sets are among the biggest Indian bridal jewellery trends for 2027",
-   "publisher": "Vogue India",
-   "date": "2026-12-11T08:00:00+00:00"
-  },
-  {
-   "query": "wedding trends",
    "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
    "publisher": "The Irish News",
    "date": "2026-12-05T08:00:00+00:00"
+  },
+  {
+   "query": "wedding trends",
+   "headline": "Getting married in 2027? These are the bridal outfit trends worth bookmarking",
+   "publisher": "Vogue India",
+   "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "query": "wedding trends",
@@ -4089,6 +4089,12 @@
    "headline": "Something Old, Something New: China’s Young Couples Rethink Traditional Weddings",
    "publisher": "The World of Chinese",
    "date": "2026-12-09T08:00:00+00:00"
+  },
+  {
+   "query": "wedding industry",
+   "headline": "Cornwall cake designer wins prestigious regional wedding industry award",
+   "publisher": "Cornwall's Rewind Radio",
+   "date": "2026-12-07T10:18:00+00:00"
   },
   {
    "query": "wedding industry",
@@ -4157,12 +4163,6 @@
    "date": "2026-12-10T08:00:00+00:00"
   },
   {
-   "query": "wedding industry",
-   "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
-   "publisher": "Telegraph and Argus",
-   "date": "2026-12-05T08:00:00+00:00"
-  },
-  {
    "query": "viral wedding TikTok",
    "headline": "Review: Viral single Stop the Wedding! breaks societal expectations",
    "publisher": "Voice Magazine",
@@ -4176,15 +4176,33 @@
   },
   {
    "query": "viral wedding TikTok",
+   "headline": "Harpist Goes Viral After Wedding Officiant Tells Her She Can't Do The Very Thing She's There To Do",
+   "publisher": "Yahoo News Singapore",
+   "date": "2026-12-21T16:59:10+00:00"
+  },
+  {
+   "query": "viral wedding TikTok",
    "headline": "Bride disgusted after finding groom's mum breastfeeding him before wedding",
    "publisher": "Indy100",
    "date": "2026-11-22T08:00:00+00:00"
   },
   {
    "query": "viral wedding TikTok",
+   "headline": "'I'd divorce him' groom's shocking act at his £783k wedding sparks a fierce debate as people say he gave them 'the ick'",
+   "publisher": "The Irish Sun",
+   "date": "2026-12-21T14:23:34+00:00"
+  },
+  {
+   "query": "viral wedding TikTok",
    "headline": "‘They create a sense of nostalgia’: NI schoolboy goes viral on TikTok with his take on classic Christmas carols",
    "publisher": "Belfast Telegraph",
    "date": "2026-12-19T17:00:00+00:00"
+  },
+  {
+   "query": "viral wedding TikTok",
+   "headline": "Man shares how not getting a wedding invite made him end a 10-year friendship, and it struck a chord",
+   "publisher": "Upworthy",
+   "date": "2026-12-21T19:04:20+00:00"
   },
   {
    "query": "viral wedding TikTok",
@@ -4200,9 +4218,9 @@
   },
   {
    "query": "viral wedding TikTok",
-   "headline": "G20 leaders’ Miami family photo sparks wave of memes on TikTok and Instagram",
-   "publisher": "UkrMedia News",
-   "date": "2026-12-17T15:03:39+00:00"
+   "headline": "Best and Worst Viral Social Media Moments of 2026",
+   "publisher": "The Hollywood Reporter",
+   "date": "2026-12-21T18:18:56+00:00"
   },
   {
    "query": "viral wedding TikTok",
@@ -4212,39 +4230,21 @@
   },
   {
    "query": "viral wedding TikTok",
-   "headline": "Access Asia - Same-sex marriage in France becomes legal in Japan for first time",
-   "publisher": "France 24",
-   "date": "2026-12-11T08:00:00+00:00"
-  },
-  {
-   "query": "viral wedding TikTok",
-   "headline": "EU Hits TikTok with Record Fine Over Addictive Design",
-   "publisher": "Tempo.co English",
-   "date": "2026-12-17T14:48:50+00:00"
-  },
-  {
-   "query": "viral wedding TikTok",
-   "headline": "Miley Cyrus’ viral wedding guest sparks a family response after her yellow-dress mishap: Who is Belgica Vargas?",
-   "publisher": "MARCA",
-   "date": "2026-11-24T08:00:00+00:00"
-  },
-  {
-   "query": "viral wedding TikTok",
-   "headline": "Matching outfits spark marriage rumours about Audrey Cyril and Mr Presh",
-   "publisher": "Legit.ng",
-   "date": "2026-12-14T07:41:51+00:00"
-  },
-  {
-   "query": "wedding Instagram trend",
-   "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-   "publisher": "SquareMeal",
-   "date": "2026-11-30T08:00:00+00:00"
+   "headline": "Bride Reportedly Called Off Her Wedding After Discovering Her Fiancé Had Kept Another Man's Affair Secret for a Year. Even Her Decision Left Some People Questioning Her",
+   "publisher": "AOL.com",
+   "date": "2026-12-18T11:27:19+00:00"
   },
   {
    "query": "wedding Instagram trend",
    "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
    "publisher": "Vogue",
    "date": "2026-12-05T08:00:00+00:00"
+  },
+  {
+   "query": "wedding Instagram trend",
+   "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+   "publisher": "SquareMeal",
+   "date": "2026-11-30T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
@@ -4332,20 +4332,26 @@
   },
   {
    "query": "Pinterest wedding trends",
+   "headline": "Pigeon hair, rust and beans: Pinterest predictions suggest no end to cost-of-living crisis in 2027",
+   "publisher": "The Guardian",
+   "date": "2026-12-08T08:00:00+00:00"
+  },
+  {
+   "query": "Pinterest wedding trends",
    "headline": "I Dressed Like My Pinterest Board for a Week",
    "publisher": "Who What Wear",
    "date": "2026-12-06T08:00:00+00:00"
   },
   {
    "query": "Pinterest wedding trends",
-   "headline": "Pinterest Just Revealed Its 2027 Trend Forecast—and Apparently, the Older Your Home Looks, the Better",
-   "publisher": "Real Simple",
+   "headline": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
+   "publisher": "BeautyMatter",
    "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "query": "Pinterest wedding trends",
-   "headline": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
-   "publisher": "BeautyMatter",
+   "headline": "Pinterest Just Revealed Its 2027 Trend Forecast—and Apparently, the Older Your Home Looks, the Better",
+   "publisher": "Real Simple",
    "date": "2026-12-08T08:00:00+00:00"
   },
   {
@@ -4362,21 +4368,15 @@
   },
   {
    "query": "Pinterest wedding trends",
-   "headline": "Pinterest predicts 2027's top food, fashion and lifestyle trends",
-   "publisher": "RTE.ie",
-   "date": "2026-12-09T08:00:00+00:00"
-  },
-  {
-   "query": "Pinterest wedding trends",
    "headline": "Our Favourite Trend From The Pinterest Predicts 2027 Report",
    "publisher": "29Secrets",
    "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "query": "Pinterest wedding trends",
-   "headline": "Pinterest Says We’re About to Decorate Like We Live in Palaces and Ancient Cities (I’m Not Mad About It)",
-   "publisher": "Apartment Therapy",
-   "date": "2026-12-08T08:00:00+00:00"
+   "headline": "Pinterest predicts 2027's top food, fashion and lifestyle trends",
+   "publisher": "RTE.ie",
+   "date": "2026-12-09T08:00:00+00:00"
   },
   {
    "query": "luxury wedding venue opening",
@@ -4506,21 +4506,21 @@
   },
   {
    "query": "destination wedding trend",
-   "headline": "The Hottest Destination Wedding of 2027: Stonehenge",
-   "publisher": "The New York Times",
-   "date": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "query": "destination wedding trend",
    "headline": "Destination weddings surge as Australian couples ditch big receptions",
    "publisher": "CommercialRealEstate.com.au",
-   "date": "2026-12-21T06:29:05+00:00"
+   "date": "2026-12-21T12:29:07+00:00"
   },
   {
    "query": "destination wedding trend",
    "headline": "Destination weddings to boost Guj’s economy by Rs 40,000 crore",
    "publisher": "Ahmedabad Mirror",
    "date": "2026-11-28T08:00:00+00:00"
+  },
+  {
+   "query": "destination wedding trend",
+   "headline": "We asked a photographer why weddings are getting so expensive: He said it’s all about personalised, experience-led celebrations now | Hindustan Times",
+   "publisher": "Hindustan Times",
+   "date": "2026-12-20T09:55:16+00:00"
   },
   {
    "query": "wedding venue hotel opening",
@@ -4542,6 +4542,12 @@
   },
   {
    "query": "wedding venue hotel opening",
+   "headline": "Stonehenge to hold weddings inside stone circle from 2027",
+   "publisher": "BBC",
+   "date": "2026-12-07T08:00:00+00:00"
+  },
+  {
+   "query": "wedding venue hotel opening",
    "headline": "Flintshire wedding venue set to re-open with new owners and new name in 2027",
    "publisher": "Wrexham and Flintshire News, Sport, Events | The Leader",
    "date": "2026-12-15T13:46:03+00:00"
@@ -4551,12 +4557,6 @@
    "headline": "Northamptonshire luxury hotel crowned best wedding venue in the East Midlands",
    "publisher": "Northamptonshire Telegraph",
    "date": "2026-11-24T08:00:00+00:00"
-  },
-  {
-   "query": "wedding venue hotel opening",
-   "headline": "Seaside hotel and wedding venue plunges into administration and closes immediately",
-   "publisher": "Daily Express",
-   "date": "2026-12-17T07:30:00+00:00"
   },
   {
    "query": "wedding venue hotel opening",
@@ -4584,9 +4584,9 @@
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "The best five-star hotels in London",
-   "publisher": "Luxury London",
-   "date": "2026-12-07T08:00:00+00:00"
+   "headline": "Body found in search for missing boy, 5, near wedding venue | ITV News",
+   "publisher": "ITVX",
+   "date": "2026-12-15T16:29:18+00:00"
   },
   {
    "query": "wedding venue hotel opening",
@@ -4596,14 +4596,14 @@
   },
   {
    "query": "events industry UK",
-   "headline": "UK events at risk if not 'set free' from red tape, say MPs",
-   "publisher": "C&IT",
-   "date": "2026-11-25T08:00:00+00:00"
+   "headline": "MPs warn UK events industry risks losing world status unless red tape is cut",
+   "publisher": "Yahoo News UK",
+   "date": "2026-11-24T08:00:00+00:00"
   },
   {
    "query": "events industry UK",
-   "headline": "MPs warn UK events industry risks losing world status unless red tape is cut",
-   "publisher": "Business Live",
+   "headline": "UK events at risk if not 'set free' from red tape, say MPs",
+   "publisher": "C&IT",
    "date": "2026-11-25T08:00:00+00:00"
   },
   {
@@ -4638,21 +4638,21 @@
   },
   {
    "query": "events industry UK",
-   "headline": "Events industry must challenge convention in 2027, predicts Lemon Lane",
-   "publisher": "Conference News",
-   "date": "2026-12-21T11:13:37+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "UK Events Sector Sees Surge in Mid-Career Switchers From Marketing, HR, and Hospitality, Reports Event Academy",
-   "publisher": "EIN Presswire",
-   "date": "2026-12-08T20:51:00+00:00"
+   "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
+   "publisher": "IMechE",
+   "date": "2026-12-16T08:00:00+00:00"
   },
   {
    "query": "events industry UK",
    "headline": "The AHDB Big Scottish Crops Conference",
    "publisher": "AHDB",
    "date": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "query": "events industry UK",
+   "headline": "Events industry must challenge convention in 2027 predicts, Lemon Lane",
+   "publisher": "StandOut Magazine",
+   "date": "2026-12-15T11:44:40+00:00"
   },
   {
    "query": "events industry UK",
@@ -4680,15 +4680,15 @@
   },
   {
    "query": "wedding survey UK",
-   "headline": "Speak Now Or Forever Hold Your Cringe: 80 Mortifying Wedding Moments",
-   "publisher": "AOL.co.uk",
-   "date": "2026-12-06T08:00:00+00:00"
-  },
-  {
-   "query": "wedding survey UK",
    "headline": "What are Britons doing for Christmas in 2026?",
    "publisher": "YouGov",
    "date": "2026-12-07T08:00:00+00:00"
+  },
+  {
+   "query": "wedding survey UK",
+   "headline": "Speak Now Or Forever Hold Your Cringe: 80 Mortifying Wedding Moments",
+   "publisher": "AOL.co.uk",
+   "date": "2026-12-06T08:00:00+00:00"
   },
   {
    "query": "wedding survey UK",
@@ -4698,15 +4698,9 @@
   },
   {
    "query": "wedding survey UK",
-   "headline": "Family of Manchester groom, 24, killed at his own wedding reveal tragic details as murder probe underway",
-   "publisher": "Manchester Evening News",
-   "date": "2026-12-18T11:56:43+00:00"
-  },
-  {
-   "query": "wedding survey UK",
-   "headline": "UK Man Goes To Pakistan To Marry, Relatives Kill Him Two Days After Wedding",
-   "publisher": "NDTV",
-   "date": "2026-12-18T09:37:56+00:00"
+   "headline": "Generous grandparents contributing to family holidays, survey finds",
+   "publisher": "www.lbc.co.uk",
+   "date": "2026-12-07T08:00:00+00:00"
   },
   {
    "query": "wedding survey UK",
@@ -4728,15 +4722,21 @@
   },
   {
    "query": "wedding survey UK",
-   "headline": "Who is Jill Scott's new wife, Shelly Unitt? As pair celebrate wedding after 6-year engagement",
-   "publisher": "Cosmopolitan",
-   "date": "2026-12-17T12:01:39+00:00"
-  },
-  {
-   "query": "wedding survey UK",
    "headline": "Vogue Retail: Bridal. 22 Wedding Must-Haves For All Brides-to-Be",
    "publisher": "British Vogue",
    "date": "2026-12-15T08:35:00+00:00"
+  },
+  {
+   "query": "wedding survey UK",
+   "headline": "Young Britons swing behind marriage as the union of a man and a woman, poll finds",
+   "publisher": "IFN",
+   "date": "2026-12-21T18:39:16+00:00"
+  },
+  {
+   "query": "wedding survey UK",
+   "headline": "Katrina Kaif plants a sweet kiss on Vicky Kaushal as they celebrate fifth wedding anniversary",
+   "publisher": "Lokmat",
+   "date": "2026-12-09T08:00:00+00:00"
   }
  ],
  "page_changes": [
