@@ -63,7 +63,56 @@
  "series": "Journal",
  "date": "2026-12-22T02:05",
  "updated": "2026-12-22T02:05",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Berthold Werner, Public domain, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Chinon_CP_9_AF_BW_1.JPG",
+   "license": "Public domain",
+   "license_url": "",
+   "file": "media/getting-married-in-portugal/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Camera on a plain background",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@324594134a731405a941aa9b2d1625d6af0f0866/media/getting-married-in-portugal/cover.webp"
+  },
+  {
+   "credit": "Photo: Peter Broster, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Algarve_Coast_near_Albufeira_(11952943334).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/getting-married-in-portugal/1.webp",
+   "width": 1600,
+   "height": 898,
+   "alt": "Rocky Atlantic coastline",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@324594134a731405a941aa9b2d1625d6af0f0866/media/getting-married-in-portugal/1.webp"
+  },
+  {
+   "credit": "Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Batu_Bolong_Temple,_Tanah_Lot,_Bali,_Indonesia,_20220827_1011_1166.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/getting-married-in-portugal/2.webp",
+   "width": 1600,
+   "height": 1068,
+   "alt": "Sea temple on the coast of Bali",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@324594134a731405a941aa9b2d1625d6af0f0866/media/getting-married-in-portugal/2.webp"
+  },
+  {
+   "credit": "Photo: Khadija31, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Ein_Aufenthalt_in_Riad_in_Marrakesch.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/getting-married-in-portugal/3.webp",
+   "width": 1600,
+   "height": 1200,
+   "alt": "Courtyard of a riad in Marrakech",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@324594134a731405a941aa9b2d1625d6af0f0866/media/getting-married-in-portugal/3.webp"
+  }
+ ],
  "categories": [
   "wedding-destination-venues"
  ]
