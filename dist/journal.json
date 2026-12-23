@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:42:36+00:00",
+ "generated": "2026-12-23T12:14:00+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -9522,7 +9522,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-23T08:42+00:00",
+  "generated": "2026-12-23T12:13+00:00",
   "rising_searches": {
    "date": "2026-12-21",
    "compared_with": "2026-12-14",
@@ -11815,6 +11815,42 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.cntraveler.com/story/how-the-creative-director-of-pellicano-hotels-planned-her-own-italian-wedding",
+    "title": "How the Creative Director of Pellicano Hotels Planned Her Own Italian Wedding",
+    "summary": "Erin Florio is the Global Features Director at Conde Nast Traveler, working across print, digital social and video on features, hotel news, major tentpole moments, and more. Her work has brought her ...",
+    "date": "2026-12-23T04:00:00+00:00",
+    "publisher": "Condé Nast Traveler",
+    "kind": "news",
+    "query": "Italy wedding destination"
+   },
+   {
+    "url": "https://www.machinery-market.co.uk/news/44136/Crippa-to-showcase-tube-processing-technology-at-UK-open-house",
+    "title": "Crippa to showcase tube processing technology at UK open house",
+    "summary": "Italian tube processing machinery manufacturer Crippa, part of OCTA Group, is joining forces with its UK sales and technical partner Applied Tube Technology to host a three-day open house in Plymouth ...",
+    "date": "2026-12-23T04:00:00+00:00",
+    "publisher": "machinery-market",
+    "kind": "news",
+    "query": "events industry UK"
+   },
+   {
+    "url": "https://www.msn.com/en-xl/africa/nigeria/uae-marriage-rules-9-nationalities-that-need-special-approval-before-wedding-in-emirates/ar-AA2kbW0J",
+    "title": "UAE marriage rules: 9 nationalities that need special approval before wedding in Emirates",
+    "summary": "Nine nationalities face extra UAE marriage rules; Saudis need approval for any spouse, Moroccan women need a celibacy certificate issued within three months.",
+    "date": "2026-12-23T03:33:53+00:00",
+    "publisher": "Legit.ng on MSN",
+    "kind": "news",
+    "query": "Dubai wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-xl/africa/nigeria/see-the-requirements-people-must-follow-before-conducting-online-marriage-in-uae/ar-AA2kbdXd",
+    "title": "See the requirements people must follow before conducting online marriage in UAE",
+    "summary": "The UAE has set four conditions for virtual marriages in Dubai, covering approved apps like ZOOM, visible faces, signed documents and valid state ID cards.",
+    "date": "2026-12-23T03:02:00+00:00",
+    "publisher": "Legit.ng on MSN",
+    "kind": "news",
+    "query": "Dubai wedding"
+   },
+   {
     "url": "https://www.tatler.com/article/the-year-of-harriet-sperling-how-the-royal-familys-latest-addition-became-its-rising-star",
     "title": "The year of Harriet Sperling: how the royal family’s latest addition became its rising star",
     "summary": "Since her wedding to Peter Phillips in June, the NHS nurse has drawn comparisons to the Princess of Wales for her composure, style and sense of duty",
@@ -11837,6 +11873,24 @@
     "summary": "The lack of a centralised database containing information on wedding destinations, venues, accommodation capacity and verified service providers also remains a challenge for customers and businesses.",
     "date": "2026-12-22T23:40:02+00:00",
     "publisher": "Zee Business on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-in/money/economy/india-destination-wedding-market-projected-to-reach-4-12-lakh-crore/ar-AA2kaT23",
+    "title": "India destination wedding market projected to reach 4.12 lakh crore",
+    "summary": "A KPMG and PHDCCI report forecasts India's destination wedding market to reach Rs 4.12 lakh crore by 2035. The growth is fueled by personalized experiences and changing consumer preferences, though ...",
+    "date": "2026-12-22T23:00:07+00:00",
+    "publisher": "Asianet Newsable on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-in/news/other/destination-weddings-in-india-to-become-rs-41-lakh-crore-market-by-2035-report/ar-AA2kaLbk",
+    "title": "Destination weddings in India to become Rs 4.1 lakh crore market by 2035: Report",
+    "summary": "New Delhi [India], December 23 (ANI): India’s destination wedding market is projected to grow from approximately Rs 1.84 lakh crore (USD 19.8 billion) in 2026 to Rs 4.12 lakh crore (USD 44.4 billion) ...",
+    "date": "2026-12-22T22:45:05+00:00",
+    "publisher": "News18 on MSN",
     "kind": "news",
     "query": "destination wedding"
    },
@@ -11961,6 +12015,15 @@
     "publisher": "Travel Trends Today",
     "kind": "news",
     "query": "destination wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-in/news/other/noor-mahal-award/ar-AA2k6SOu",
+    "title": "Noor Mahal by Marriott International, country’s first Autograph Collection hotel, wins best resort for weddings in India at Travel + Leisure India’s Best Awards 2026",
+    "summary": "The prestigious recognition reinforces the palace hotel’s positioning as a leading luxury destination for weddings and celebrations in India ...",
+    "date": "2026-12-22T04:03:14+00:00",
+    "publisher": "Press Trust of India on MSN",
+    "kind": "news",
+    "query": "hospitality weddings"
    },
    {
     "url": "https://www.fortuneindia.com/business-news/can-india-cash-in-on-the-big-fat-wedding-a-44-billion-market-beckons-by-2035-phdcci-kpmg-report/177345",
@@ -12276,69 +12339,6 @@
     "publisher": "Event Industry News",
     "kind": "news",
     "query": "events industry UK"
-   },
-   {
-    "url": "https://www.msn.com/en-ae/news/other/dubai-wedding-photography-permit-rules-and-fines-announced/ar-AA2k2uxW",
-    "title": "Dubai wedding photography permit rules and fines announced",
-    "summary": "Dubai has announced new rules for photography and videography at public weddings and social events. Under the new system, photographers and service providers must get an official permit before ...",
-    "date": "2026-12-21T03:07:00+00:00",
-    "publisher": "UAE Moments on MSN",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-ae/entertainment/general/dubai-wedding-photography-permit-rules-and-fines-announced/ar-AA2k2uxW",
-    "title": "Dubai wedding photography permit rules and fines announced",
-    "summary": "Dubai has announced new rules for photography and videography at public weddings and social events. Under the new system, photographers and service providers must get an official permit before ...",
-    "date": "2026-12-21T03:07:00+00:00",
-    "publisher": "UAE Moments on MSN",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://www.conference-news.co.uk/agency/events-industry-must-challenge-convention-in-2027-predicts-lemon-lane/",
-    "title": "Events industry must challenge convention in 2027, predicts Lemon Lane",
-    "summary": "The events industry needs to challenge some of its long-established practices in 2027, from how conferences are structured and success is measured to how businesses maximise the value of bringing ...",
-    "date": "2026-12-21T03:00:00+00:00",
-    "publisher": "Conference News",
-    "kind": "news",
-    "query": "events industry UK"
-   },
-   {
-    "url": "https://www.devdiscourse.com/article/business/4023991-planning-guest-travel-for-a-destination-wedding-where-private-aviation-fits-in",
-    "title": "Planning Guest Travel for a Destination Wedding: Where Private Aviation Fits In",
-    "summary": "Why coordinating travel for a destination wedding requires more than booking flights—and where private charter planning may fit in.",
-    "date": "2026-12-21T02:54:00+00:00",
-    "publisher": "Devdiscourse",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.eventindustrynews.com/news/sodexo-live-strengthens-leadership-team-to-drive-uk-ireland-expansion",
-    "title": "Sodexo Live! strengthens leadership team to drive UK & Ireland expansion",
-    "summary": "Sodexo Live! UK & Ireland has strengthened its commercial leadership team with the appointments of Christian Hibbert as growth director and Donna Cross ...",
-    "date": "2026-12-21T02:05:00+00:00",
-    "publisher": "Event Industry News",
-    "kind": "news",
-    "query": "events industry UK"
-   },
-   {
-    "url": "https://www.foodserviceequipmentjournal.com/sodexo-live-strengthens-leadership-team-to-drive-uk-ireland-expansion/",
-    "title": "Sodexo Live! strengthens leadership team to drive UK & Ireland expansion",
-    "summary": "Sodexo Live! UK & Ireland has strengthened its commercial leadership team with the appointments of Christian Hibbert as growth director and Donna Cross as venue sales & marketing director, reinforcing ...",
-    "date": "2026-12-21T02:01:00+00:00",
-    "publisher": "Foodservice Equipment Journal",
-    "kind": "news",
-    "query": "events industry UK"
-   },
-   {
-    "url": "https://travelbizmonitor.com/top-stories/tourism-secretary-calls-for-equipping-more-destinations-with-wedding-tourism-infra/",
-    "title": "Tourism Secretary calls for equipping more destinations with Wedding Tourism Infra",
-    "summary": "Bhuvnesh Kumar, Secretary Tourism, Govt of India has called for states and industry to work closely to create infrastructure for wedding tourism beyond Tourism Secretary eyes weddings as a big draw ...",
-    "date": "2026-12-21T01:02:00+00:00",
-    "publisher": "TravelBiz Monitor",
-    "kind": "news",
-    "query": "destination wedding trend"
    }
   ],
   "headlines": [
@@ -12368,15 +12368,27 @@
    },
    {
     "query": "wedding trends",
-    "headline": "Cat-Eye Necklines, Sculpted Hips, & More Of 2027's Hottest Wedding Dress Trends",
-    "publisher": "Bustle",
-    "date": "2026-11-27T08:00:00+00:00"
+    "headline": "The 2026 wedding trends that are in—and out—this year",
+    "publisher": "Vogue Singapore",
+    "date": "2026-12-23T09:11:12+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Karen Millen returns to bridal with new collection ‘The Art of Forever’",
+    "publisher": "FashionUnited UK",
+    "date": "2026-12-23T10:39:09+00:00"
    },
    {
     "query": "wedding trends",
     "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
     "publisher": "Vogue Arabia",
     "date": "2026-12-17T05:48:49+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Cat-Eye Necklines, Sculpted Hips, & More Of 2027's Hottest Wedding Dress Trends",
+    "publisher": "Bustle",
+    "date": "2026-11-27T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -12401,18 +12413,6 @@
     "headline": "This Couple's Rock and Roll Wedding Was Officiated by Feist",
     "publisher": "The Kit",
     "date": "2026-11-30T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "How a Wedding Coordinator Can Take the Stress Out of a D.I.Y. Wedding",
-    "publisher": "The New York Times",
-    "date": "2026-12-10T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "Something Old, Something New: China’s Young Couples Rethink Traditional Weddings",
-    "publisher": "The World of Chinese",
-    "date": "2026-12-09T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -12458,12 +12458,6 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Calderdale wedding venue celebrates success at regional industry awards",
-    "publisher": "Halifax Courier",
-    "date": "2026-11-27T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
     "publisher": "Gedling Eye",
     "date": "2026-12-03T08:01:05+00:00"
@@ -12485,6 +12479,12 @@
     "headline": "Historic Oakham Castle named among best wedding spots in the region",
     "publisher": "Oakham Nub News",
     "date": "2026-11-27T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Double honour for bridal shop less than two years after opening",
+    "publisher": "Burnley Express",
+    "date": "2026-12-11T13:08:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12512,9 +12512,9 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Man shares how not getting a wedding invite made him end a 10-year friendship, and it struck a chord",
-    "publisher": "Upworthy",
-    "date": "2026-12-21T19:04:20+00:00"
+    "headline": "Viral wedding venue dispute in Frankford escalates into legal battle",
+    "publisher": "CoastTV",
+    "date": "2026-12-22T22:16:40+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12524,9 +12524,9 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Viral wedding venue dispute in Frankford escalates into legal battle",
-    "publisher": "CoastTV",
-    "date": "2026-12-22T23:18:00+00:00"
+    "headline": "Man shares how not getting a wedding invite made him end a 10-year friendship, and it struck a chord",
+    "publisher": "Upworthy",
+    "date": "2026-12-21T19:04:20+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12596,15 +12596,15 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Bored Of Red Nails? 9 Party Season Manicures To Wear This December, From 'Martini Motifs' To 'Winter Rainbow'",
-    "publisher": "ELLE",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
     "headline": "Australian couple go viral after wedding on cable car roof",
     "publisher": "The Indian Express",
     "date": "2026-11-29T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Bored Of Red Nails? 9 Party Season Manicures To Wear This December, From 'Martini Motifs' To 'Winter Rainbow'",
+    "publisher": "ELLE",
+    "date": "2026-12-07T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -12614,15 +12614,15 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "52 Christmas Nails You’ll Want to Wear All Holiday Season Long",
-    "publisher": "Glamour",
-    "date": "2026-12-05T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
     "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
     "publisher": "India Today",
     "date": "2026-12-20T04:26:10+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "52 Christmas Nails You’ll Want to Wear All Holiday Season Long",
+    "publisher": "Glamour",
+    "date": "2026-12-05T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -12662,12 +12662,6 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "I Dressed Like My Pinterest Board for a Week",
-    "publisher": "Who What Wear",
-    "date": "2026-12-06T08:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
     "headline": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
     "publisher": "BeautyMatter",
     "date": "2026-12-08T08:00:00+00:00"
@@ -12695,6 +12689,12 @@
     "headline": "How To Make Money From Pinterest in 2027",
     "publisher": "Shopify",
     "date": "2026-11-24T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "I Dressed Like My Pinterest Board for a Week",
+    "publisher": "Who What Wear",
+    "date": "2026-12-06T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
