@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T02:05:21+00:00",
+ "generated": "2026-12-23T08:42:36+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -9522,7 +9522,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-23T02:01+00:00",
+  "generated": "2026-12-23T08:42+00:00",
   "rising_searches": {
    "date": "2026-12-21",
    "compared_with": "2026-12-14",
@@ -11707,6 +11707,12 @@
   },
   "trending": [
    {
+    "geo": "AE",
+    "search": "openai wedding",
+    "date": "2026-12-22T22:10:00-08:00",
+    "context": ""
+   },
+   {
     "geo": "GB",
     "search": "openai wedding",
     "date": "2026-12-21T00:20:00-08:00",
@@ -11817,6 +11823,33 @@
     "kind": "luxury"
    },
    {
+    "url": "https://www.msn.com/en-in/news/other/indias-destination-wedding-market-projected-to-grow-to-rs-412-lakh-crore-by-2035-report/ar-AA2kbpE2",
+    "title": "India's destination wedding market projected to grow to Rs 4.12 lakh crore by 2035: Report",
+    "summary": "The lack of a centralised database containing information on wedding destinations, venues, accommodation capacity and verified service providers also remains a challenge for customers and businesses.",
+    "date": "2026-12-22T23:40:02+00:00",
+    "publisher": "Zee Business on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-in/money/economy/india-s-destination-wedding-market-projected-to-grow-to-rs-4-12-lakh-crore-by-2035-report/ar-AA2kbpE2",
+    "title": "India's destination wedding market projected to grow to Rs 4.12 lakh crore by 2035: Report",
+    "summary": "The lack of a centralised database containing information on wedding destinations, venues, accommodation capacity and verified service providers also remains a challenge for customers and businesses.",
+    "date": "2026-12-22T23:40:02+00:00",
+    "publisher": "Zee Business on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.tribuneindia.com/news/business/destination-weddings-in-india-to-become-rs-4-1-lakh-crore-market-by-2035-report/",
+    "title": "Destination weddings in India to become Rs 4.1 lakh crore market by 2035: Report",
+    "summary": "Indias destination wedding market is projected to grow from approximately Rs 1.84 lakh crore (USD 19.8 billion) in 2026 to Rs 4.12 lakh crore (USD 44.4 billion) by 2035, as weddings increasingly ...",
+    "date": "2026-12-22T22:37:00+00:00",
+    "publisher": "The Tribune",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
     "url": "https://www.hospitalitynet.org/casestudy/4136000/crafting-a-five-star-digital-guest-experience-at-hotel-camiral",
     "title": "Crafting a Five-Star Digital Guest Experience at Hotel Camiral",
     "summary": "Hotel Camiral deployed Canary's Guest Journey Platform in 2024, cutting check-in time to under 3 minutes and generating over $33,000 in upsell revenue within four months.",
@@ -11831,6 +11864,24 @@
     "date": "2026-12-22T17:00:00+00:00",
     "publisher": "Vogue",
     "kind": "luxury"
+   },
+   {
+    "url": "https://gulfnews.com/living-in-uae/ask-us/dubai-wedding-photography-permit-rules-fines-2027-1.500793657",
+    "title": "Dubai’s new wedding photography rules: Who needs a permit and who could face fines?",
+    "summary": "Discover Dubai's new wedding photography rules, including permit requirements for professionals and privacy laws for sharing photos on social media.",
+    "date": "2026-12-22T14:18:00+00:00",
+    "publisher": "Gulf News",
+    "kind": "news",
+    "query": "Dubai wedding"
+   },
+   {
+    "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426440/0/en/the-venue-at-lodge-at-chalk-hill-highlights-laurel-highlands-wedding-options-ahead-of-holiday-engagement-season-61n2w3",
+    "title": "The Venue at Lodge at Chalk Hill Highlights Laurel Highlands Wedding Options Ahead of Holiday Engagement Season",
+    "summary": "The covered outdoor deck at The Venue at Lodge at Chalk Hill provides an open-air gathering space overlooking the surrounding countryside. Couples planning 2027 weddings can explore indoor and outdoor ...",
+    "date": "2026-12-22T13:02:00+00:00",
+    "publisher": "Markets Insider",
+    "kind": "news",
+    "query": "destination wedding"
    },
    {
     "url": "https://www.vogue.com/article/engagement-manicure-ideas-2026",
@@ -11874,6 +11925,15 @@
     "publisher": "Belfast News Letter on MSN",
     "kind": "news",
     "query": "wedding trends"
+   },
+   {
+    "url": "https://www.msn.com/en-gb/news/other/striking-a-tre-corde-with-northern-ireland-wedding-trends/ar-AA2k8mI7",
+    "title": "Striking a ‘Tre Corde’ with Northern Ireland wedding trends",
+    "summary": "The Bridgerton effect is continuing to influence the world of weddings, with classical music enjoying a renewed moment in the spotlight right across Northern Ireland. Now, three County Down musicians ...",
+    "date": "2026-12-22T07:33:57+00:00",
+    "publisher": "Belfast News Letter on MSN",
+    "kind": "news",
+    "query": "Instagram wedding trend"
    },
    {
     "url": "https://www.tribuneindia.com/news/india/indias-destination-wedding-market-to-more-than-double-to-usd-44-4-billion-by-2035-report/",
@@ -12279,60 +12339,6 @@
     "publisher": "TravelBiz Monitor",
     "kind": "news",
     "query": "destination wedding trend"
-   },
-   {
-    "url": "https://www.msn.com/en-ae/news/national/dubai-introduces-dhs500-photography-permit-for-weddings-and-social-events-fines-of-up-to-dhs40000/ar-AA2k22S8",
-    "title": "Dubai introduces Dhs500 photography permit for weddings and social events; fines of up to Dhs40,000",
-    "summary": "The new regulations, effective January 1, 2027, will require photographers and videography service providers to obtain mandatory permits for public weddings and social events ...",
-    "date": "2026-12-20T23:07:49+00:00",
-    "publisher": "Gulf Business on MSN",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://www.wisbechstandard.co.uk/news/26805646.wisbech-wedding-travel-company-wins-uk-award-third-year/",
-    "title": "Wisbech wedding travel company wins UK award for third year",
-    "summary": "Joshua Isles, operations director, said: \"Winning at the British Travel Awards for the third consecutive year is an incredible achievement and a testament to the passion and dedication of our entire ...",
-    "date": "2026-12-20T20:00:00+00:00",
-    "publisher": "Wisbech Standard",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.business-standard.com/industry/news/india-s-destination-wedding-market-to-hit-44-4-billion-by-2035-report-126122101221_1.html",
-    "title": "India's destination wedding market to hit $44.4 billion by 2035: Report",
-    "summary": "India's destination wedding market is projected to grow at a CAGR of 9.4 per cent through 2035, with the report calling for better infrastructure and streamlined approvals ...",
-    "date": "2026-12-20T19:35:00+00:00",
-    "publisher": "Business Standard",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://economictimes.indiatimes.com/wealth/spend/average-indian-wedding-costs-rs-40-9-lakh-nearly-a-years-household-income-how-families-fund-the-big-day/articleshow/136858295.cms",
-    "title": "Average Indian wedding costs Rs 40.9 lakh, nearly a year's household income: How families fund the big day",
-    "summary": "The ‘big fat Indian wedding’ trend shows little signs of slowing down, as households are spending nearly a year’s income on marriage festivities and the average budget has risen 4% over a year ago, a ...",
-    "date": "2026-12-20T16:59:00+00:00",
-    "publisher": "The Economic Times",
-    "kind": "news",
-    "query": "destination wedding trend"
-   },
-   {
-    "url": "https://theglobalfilipinomagazine.com/dubai-wedding-photographers-face-fines-of-up-to-aed-40000-without-new-permit/",
-    "title": "Dubai wedding photographers face fines of up to AED 40,000 without new permit",
-    "summary": "Shooting a public wedding or social event in Dubai will need a permit starting January 1, 2027, with fines for photographers and videographers who work without one.",
-    "date": "2026-12-20T16:00:00+00:00",
-    "publisher": "theglobalfilipinomagazine",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://www.dialoguepakistan.com/en/world/dubai-makes-permits-mandatory-for-wedding-and-event-photographers-from-jan-1",
-    "title": "Dubai makes permits mandatory for wedding and event photographers from Jan 1",
-    "summary": "Photographers and videographers working at public weddings and social events in Dubai will need to obtain official permits from Jan 1, 2027, under new ...",
-    "date": "2026-12-20T16:00:00+00:00",
-    "publisher": "dialoguepakistan",
-    "kind": "news",
-    "query": "Dubai wedding"
    }
   ],
   "headlines": [
@@ -12362,15 +12368,15 @@
    },
    {
     "query": "wedding trends",
-    "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
-    "publisher": "Vogue Arabia",
-    "date": "2026-12-17T05:48:49+00:00"
-   },
-   {
-    "query": "wedding trends",
     "headline": "Cat-Eye Necklines, Sculpted Hips, & More Of 2027's Hottest Wedding Dress Trends",
     "publisher": "Bustle",
     "date": "2026-11-27T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
+    "publisher": "Vogue Arabia",
+    "date": "2026-12-17T05:48:49+00:00"
    },
    {
     "query": "wedding trends",
@@ -12392,6 +12398,12 @@
    },
    {
     "query": "wedding trends",
+    "headline": "This Couple's Rock and Roll Wedding Was Officiated by Feist",
+    "publisher": "The Kit",
+    "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
     "headline": "How a Wedding Coordinator Can Take the Stress Out of a D.I.Y. Wedding",
     "publisher": "The New York Times",
     "date": "2026-12-10T08:00:00+00:00"
@@ -12401,12 +12413,6 @@
     "headline": "Something Old, Something New: China’s Young Couples Rethink Traditional Weddings",
     "publisher": "The World of Chinese",
     "date": "2026-12-09T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "Miley Cyrus Switched From Bridal Whites to Dark After-Party Glamour on Her Wedding Day",
-    "publisher": "WWD",
-    "date": "2026-11-24T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -12446,15 +12452,15 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Aisle say! Milton Keynes celebrant wins wedding industry award",
-    "publisher": "MKFM",
-    "date": "2026-11-23T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Stourbridge celebrant wins regional newcomer award and reaches national final",
     "publisher": "Stourbridge News",
     "date": "2026-11-29T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Calderdale wedding venue celebrates success at regional industry awards",
+    "publisher": "Halifax Courier",
+    "date": "2026-11-27T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -12506,15 +12512,15 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "‘They create a sense of nostalgia’: NI schoolboy goes viral on TikTok with his take on classic Christmas carols",
-    "publisher": "Belfast Telegraph",
-    "date": "2026-12-19T17:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "Man shares how not getting a wedding invite made him end a 10-year friendship, and it struck a chord",
     "publisher": "Upworthy",
     "date": "2026-12-21T19:04:20+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "‘They create a sense of nostalgia’: NI schoolboy goes viral on TikTok with his take on classic Christmas carols",
+    "publisher": "Belfast Telegraph",
+    "date": "2026-12-19T17:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12536,15 +12542,15 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "A 29 year old spent $680 on a Sony camcorder and $290 on a website; her wedding side hustle generated $36",
-    "publisher": "The Times of India",
-    "date": "2026-12-10T08:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "Chester County Couple's Viral Wedding Dance Videos Spark a Cross-Country Tour Plan",
     "publisher": "Hoodline",
     "date": "2026-12-23T01:23:35+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "A 29 year old spent $680 on a Sony camcorder and $290 on a website; her wedding side hustle generated $36",
+    "publisher": "The Times of India",
+    "date": "2026-12-10T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12554,15 +12560,15 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
-    "publisher": "Vogue",
-    "date": "2026-12-05T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
     "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
     "publisher": "SquareMeal",
     "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
+    "publisher": "Vogue",
+    "date": "2026-12-05T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -12578,9 +12584,9 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Big fat Indian wedding goes bigger: Temple-inspired mandaps, dancing robots and double-decker DJ set-ups on wheels trend across India | Hindustan Times",
-    "publisher": "Hindustan Times",
-    "date": "2026-11-23T08:00:00+00:00"
+    "headline": "Trending Wedding Products to Sell Online",
+    "publisher": "Shopify",
+    "date": "2026-12-02T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -12590,9 +12596,9 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "11 Best Frosty Winter Nail Designs To Elevate Your December Manicure, From 'Snow Chrome' To 'Cranberry Red'",
+    "headline": "Bored Of Red Nails? 9 Party Season Manicures To Wear This December, From 'Martini Motifs' To 'Winter Rainbow'",
     "publisher": "ELLE",
-    "date": "2026-12-04T08:00:00+00:00"
+    "date": "2026-12-07T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -12614,15 +12620,15 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Instagram Hashtags: How to Use Hashtags in 2027",
-    "publisher": "Shopify",
-    "date": "2026-12-15T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
     "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
     "publisher": "India Today",
     "date": "2026-12-20T04:26:10+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Dutch woman says Indians take their hospitality for granted, shares guests sometimes pay for their wedding",
+    "publisher": "The Economic Times",
+    "date": "2026-12-21T02:27:40+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -12646,6 +12652,12 @@
     "query": "Pinterest wedding trends",
     "headline": "Pinterest Predicts 2027",
     "publisher": "Pinterest Newsroom",
+    "date": "2026-12-08T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "Pigeon hair, rust and beans: Pinterest predictions suggest no end to cost-of-living crisis in 2027",
+    "publisher": "The Guardian",
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
@@ -12674,27 +12686,21 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "How To Make Money From Pinterest in 2027",
-    "publisher": "Shopify",
-    "date": "2026-11-24T08:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
     "headline": "Our Favourite Trend From The Pinterest Predicts 2027 Report",
     "publisher": "29Secrets",
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Pinterest predicts 2027's top food, fashion and lifestyle trends",
-    "publisher": "RTE.ie",
-    "date": "2026-12-09T08:00:00+00:00"
+    "headline": "How To Make Money From Pinterest in 2027",
+    "publisher": "Shopify",
+    "date": "2026-11-24T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Pinterest Says We’re About to Decorate Like We Live in Palaces and Ancient Cities (I’m Not Mad About It)",
-    "publisher": "Apartment Therapy",
-    "date": "2026-12-08T08:00:00+00:00"
+    "headline": "Pinterest predicts 2027's top food, fashion and lifestyle trends",
+    "publisher": "RTE.ie",
+    "date": "2026-12-09T08:00:00+00:00"
    }
   ],
   "pages": {
