@@ -63,7 +63,56 @@
  "series": "Journal",
  "date": "2026-12-23T02:05",
  "updated": "2026-12-23T02:05",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Dmitry Makeev, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Camera_Zenit_TTL._Olympics_-_80.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/getting-married-in-spain/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Camera on a plain background",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@2ae40bedcbb8ff5a5ae5fd72dcafcf74a840de68/media/getting-married-in-spain/cover.webp"
+  },
+  {
+   "credit": "Photo: Redorbit at English Wikipedia, Public domain, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Marrakech_riad.jpg",
+   "license": "Public domain",
+   "license_url": "",
+   "file": "media/getting-married-in-spain/1.webp",
+   "width": 1600,
+   "height": 1200,
+   "alt": "Courtyard of a riad in Marrakech",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@2ae40bedcbb8ff5a5ae5fd72dcafcf74a840de68/media/getting-married-in-spain/1.webp"
+  },
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Reception_lounge_of_the_spa_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos_side_view.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/getting-married-in-spain/2.webp",
+   "width": 1600,
+   "height": 1600,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@2ae40bedcbb8ff5a5ae5fd72dcafcf74a840de68/media/getting-married-in-spain/2.webp"
+  },
+  {
+   "credit": "Photo: Uberprutser, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Charron_Freres_Accordion.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/getting-married-in-spain/3.webp",
+   "width": 1600,
+   "height": 1185,
+   "alt": "Musical instrument ready for a performance",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@2ae40bedcbb8ff5a5ae5fd72dcafcf74a840de68/media/getting-married-in-spain/3.webp"
+  }
+ ],
  "categories": [
   "wedding-destination-venues"
  ]
