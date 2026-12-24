@@ -87,7 +87,56 @@
  "series": "Journal",
  "date": "2026-12-24T02:04",
  "updated": "2026-12-24T02:04",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Grand Parc - Bordeaux, France from France, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Morocco_Maroc_-_Marrakech_-_Riad_Houdou_-_Photo_Image_Photography_(9127806966).jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/destination-wedding-costs/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Courtyard of a riad in Marrakech",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@0425fdef069b206a74dc01d8f4207670dc866ec3/media/destination-wedding-costs/cover.webp"
+  },
+  {
+   "credit": "Photo: Ermell, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Frutillar_Skulptur_Piano-20110508-RM-111435.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/destination-wedding-costs/1.webp",
+   "width": 1600,
+   "height": 1200,
+   "alt": "Musical instrument ready for a performance",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@0425fdef069b206a74dc01d8f4207670dc866ec3/media/destination-wedding-costs/1.webp"
+  },
+  {
+   "credit": "Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:20191207_City_Palace,_Mohan_Temple_and_Lake_Pichola,_Udaipur,_1523_7262.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/destination-wedding-costs/2.webp",
+   "width": 1600,
+   "height": 1063,
+   "alt": "Lakeside palaces in Udaipur",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@0425fdef069b206a74dc01d8f4207670dc866ec3/media/destination-wedding-costs/2.webp"
+  },
+  {
+   "credit": "Photo: Notafly, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:BagniDiLucca_(22).JPG",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/destination-wedding-costs/3.webp",
+   "width": 1600,
+   "height": 1068,
+   "alt": "Italian villa and gardens",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@0425fdef069b206a74dc01d8f4207670dc866ec3/media/destination-wedding-costs/3.webp"
+  }
+ ],
  "categories": [
   "wedding-destination-venues",
   "wedding-villas"
