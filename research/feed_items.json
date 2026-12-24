@@ -1,5 +1,90 @@
 [
  {
+  "url": "https://www.tatler.com/article/sam-chatto-girlfriend-eleanor-ekserdjian",
+  "title": "Who is Eleanor Ekserdjian? The artist set to marry into the royal family after boyfriend Sam Chatto proposed",
+  "summary": "Eleanor Ekserdjian spent Christmas at Sandringham and joined Sam at Peter Phillips and Harriet Sperling’s wedding. Now they are next down the aisle",
+  "date": "2026-12-24T00:01:00+00:00",
+  "publisher": "Tatler",
+  "kind": "luxury"
+ },
+ {
+  "url": "https://www.tatler.com/gallery/hidden-treasures-rare-jewellery-princess-of-wales-kate-middleton-catherine",
+  "title": "Hidden treasures: the rare jewellery the Princess of Wales chose in 2026",
+  "summary": "Although she often returns to her iconic engagement ring or the Lover’s Knot tiara, Catherine has also used this year as an opportunity to show off some lesser-known gems",
+  "date": "2026-12-24T00:01:00+00:00",
+  "publisher": "Tatler",
+  "kind": "luxury"
+ },
+ {
+  "url": "https://www.tatler.com/article/could-royal-bride-eleanor-ekserdjian-wear-one-of-these-heirloom-tiaras",
+  "title": "Could royal bride Eleanor Ekserdjian wear one of these heirloom tiaras when she marries Princess Margaret's grandson, Sam Chatto?",
+  "summary": "Sam Chatto, the grandson of Princess Margaret and son of Lady Sarah Chatto, is to marry his longterm girlfriend in the spring",
+  "date": "2026-12-24T00:01:00+00:00",
+  "publisher": "Tatler",
+  "kind": "luxury"
+ },
+ {
+  "url": "https://www.vogue.com/slideshow/tini-stoessel-and-rodrigo-de-paul-wedding",
+  "title": "Inside Argentine Pop Star Tini Stoessel and Soccer Star Rodrigo De Paul’s Fairy Tale Wedding in Buenos Aires",
+  "summary": "For her outdoor ceremony—which she mapped out in a 180-page document—the bride wore a custom Ludovic de Saint Sernin gown inspired by Rapunzel.",
+  "date": "2026-12-23T18:14:51+00:00",
+  "publisher": "Vogue",
+  "kind": "luxury"
+ },
+ {
+  "url": "https://www.vogue.com/slideshow/emily-costantino-and-jordan-alexander-wedding",
+  "title": "This Costume Designer Bride Made a ‘Deconstructed Ballet Slipper’ Dress for Her Hometown Wedding",
+  "summary": "Between styling FKA Twigs on tour and planning a wedding in three months, ‘Club Kid’ costume designer Emily Costantino worked with a handful of designers to craft four custom looks—including a tea-dyed silk gown designed to feel like an antique artifact.",
+  "date": "2026-12-23T16:17:12+00:00",
+  "publisher": "Vogue",
+  "kind": "luxury"
+ },
+ {
+  "url": "https://www.hotelierindia.com/operations/the-changing-face-of-hospitality-what-travellers-will-seek-in-2027",
+  "title": "The changing face of hospitality: What travellers will seek in 2027",
+  "summary": "A look at how personalisation, wellness, sustainability, local experiences and intimate celebrations are shaping hospitality and travel in 2027.",
+  "date": "2026-12-23T16:00:00+00:00",
+  "publisher": "Hotelier India",
+  "kind": "news",
+  "query": "hospitality weddings"
+ },
+ {
+  "url": "https://www.msn.com/en-in/money/general/what-the-wedding-season-cost-7-numbers-to-add-up-now/ar-AA2ke9KD",
+  "title": "What the wedding season cost: 7 numbers to add up now",
+  "summary": "The last baraat has moved on. The gift envelopes are gone, the lehengas are back in their bags, and somewhere in your phone are three different UPI transaction histories you have not looked at ...",
+  "date": "2026-12-23T16:00:00+00:00",
+  "publisher": "Timeslife on MSN",
+  "kind": "news",
+  "query": "wedding season India"
+ },
+ {
+  "url": "https://www.msn.com/en-in/health/nutrition/5-health-tests-worth-doing-after-a-month-away-from-wedding-season/ar-AA2keoVY",
+  "title": "5 Health Tests Worth Doing After a Month Away from Wedding Season",
+  "summary": "The shehnai stops, the flower garlands dry out, and somewhere between the fourth wedding and the fifth, your body stopped keeping score out loud. A month of rich food, irregular sleep, alcohol at ...",
+  "date": "2026-12-23T16:00:00+00:00",
+  "publisher": "Timeslife on MSN",
+  "kind": "news",
+  "query": "wedding season India"
+ },
+ {
+  "url": "https://www.msn.com/en-in/money/personal-finance/what-the-wedding-season-cost-7-numbers-to-add-up-now/ar-AA2ke9KD",
+  "title": "What the wedding season cost: 7 numbers to add up now",
+  "summary": "The last baraat has moved on. The gift envelopes are gone, the lehengas are back in their bags, and somewhere in your phone are three different UPI transaction histories you have not looked at ...",
+  "date": "2026-12-23T16:00:00+00:00",
+  "publisher": "Timeslife on MSN",
+  "kind": "news",
+  "query": "wedding season India"
+ },
+ {
+  "url": "https://curlytales.com/middle-east/ct-scoop/getting-married-in-dubai-read-this-before-you-book-a-photographer/",
+  "title": "Getting Married In Dubai? Read This Before You Book A Photographer",
+  "summary": "Dubai wedding photographers need a AED500 permit per event from January 2027. Here is what couples and guests should know before the big day.",
+  "date": "2026-12-23T11:32:00+00:00",
+  "publisher": "Curly Tales",
+  "kind": "news",
+  "query": "Dubai wedding"
+ },
+ {
   "url": "https://www.cntraveler.com/story/how-the-creative-director-of-pellicano-hotels-planned-her-own-italian-wedding",
   "title": "How the Creative Director of Pellicano Hotels Planned Her Own Italian Wedding",
   "summary": "Erin Florio is the Global Features Director at Conde Nast Traveler, working across print, digital social and video on features, hotel news, major tentpole moments, and more. Her work has brought her ...",
@@ -16,6 +101,15 @@
   "publisher": "machinery-market",
   "kind": "news",
   "query": "events industry UK"
+ },
+ {
+  "url": "https://www.hampshirechronicle.co.uk/news/26831342.martin-bell-photography-won-wedding-award-fifth-time/",
+  "title": "Martin Bell Photography won wedding award for fifth time",
+  "summary": "Hampshire’s Martin Bell Photography wins Best Wedding Photographer in the South Central region for a fifth time at The Wedding Industry Awards 2027.",
+  "date": "2026-12-23T04:00:00+00:00",
+  "publisher": "Hampshire Chronicle",
+  "kind": "news",
+  "query": "wedding industry UK"
  },
  {
   "url": "https://www.msn.com/en-xl/africa/nigeria/uae-marriage-rules-9-nationalities-that-need-special-approval-before-wedding-in-emirates/ar-AA2kbW0J",
@@ -62,7 +156,25 @@
   "query": "destination wedding"
  },
  {
+  "url": "https://www.freepressjournal.in/business/love-meets-luxury-indias-destination-wedding-market-set-to-more-than-double-to-412-lakh-crore-by-2035",
+  "title": "Love Meets Luxury, India’s Destination Wedding Market Set To More Than Double To ₹4.12 Lakh Crore By 2035",
+  "summary": "India's destination wedding market could reach ₹4.12 lakh crore by 2035, driven by personalised celebrations, luxury venues, digital innovation and rising demand for wedding tourism.",
+  "date": "2026-12-22T23:09:00+00:00",
+  "publisher": "Free Press Journal",
+  "kind": "news",
+  "query": "destination wedding"
+ },
+ {
   "url": "https://www.msn.com/en-in/money/economy/india-destination-wedding-market-projected-to-reach-4-12-lakh-crore/ar-AA2kaT23",
+  "title": "India destination wedding market projected to reach 4.12 lakh crore",
+  "summary": "A KPMG and PHDCCI report forecasts India's destination wedding market to reach Rs 4.12 lakh crore by 2035. The growth is fueled by personalized experiences and changing consumer preferences, though ...",
+  "date": "2026-12-22T23:00:07+00:00",
+  "publisher": "Asianet Newsable on MSN",
+  "kind": "news",
+  "query": "destination wedding"
+ },
+ {
+  "url": "https://www.msn.com/en-in/news/other/india-destination-wedding-market-projected-to-reach-412-lakh-crore/ar-AA2kaT23",
   "title": "India destination wedding market projected to reach 4.12 lakh crore",
   "summary": "A KPMG and PHDCCI report forecasts India's destination wedding market to reach Rs 4.12 lakh crore by 2035. The growth is fueled by personalized experiences and changing consumer preferences, though ...",
   "date": "2026-12-22T23:00:07+00:00",
@@ -402,6 +514,15 @@
   "publisher": "nine.com.au",
   "kind": "news",
   "query": "Instagram wedding trend"
+ },
+ {
+  "url": "https://tennews.in/indias-destination-wedding-market-projected-to-grow-to-44-4-billion-by-2035/",
+  "title": "India’s destination wedding market projected to grow to $44.4 billion by 2035",
+  "summary": "India hosts approximately 10 million weddings annually and the destination wedding market is projected to grow from $19.8 billion in 2026 to $44.4 billion by 2035, according to a new report. The ...",
+  "date": "2026-12-21T16:00:00+00:00",
+  "publisher": "Ten News",
+  "kind": "news",
+  "query": "destination wedding"
  },
  {
   "url": "https://www.cntraveller.com/gallery/things-to-do-in-london-this-weekend",
@@ -2534,6 +2655,15 @@
   "summary": "Caves, ruins and quarries are the most dramatic wedding venues on Instagram. New data from Joy shows they’re up 72% in a year, and growing in places far more affordable than Italy.",
   "date": "2026-12-09T08:14:00+00:00",
   "publisher": "Forbes",
+  "kind": "news",
+  "query": "luxury wedding venue"
+ },
+ {
+  "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/luxury-underground-inside-cave-ruin-161427755.html",
+  "title": "The New Luxury Is Underground—Inside The Cave And Ruin Weddings",
+  "summary": "Caves, ruins and quarries are the most dramatic wedding venues on Instagram. New data from Joy shows they’re up 72% in a year, and growing in places far more affordable than Italy.",
+  "date": "2026-12-09T08:14:00+00:00",
+  "publisher": "Yahoo",
   "kind": "news",
   "query": "luxury wedding venue"
  },
