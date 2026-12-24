@@ -55,15 +55,15 @@
  },
  {
   "query": "wedding trends",
-  "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
-  "publisher": "The Irish News",
-  "date": "2026-12-05T08:00:00+00:00"
- },
- {
-  "query": "wedding trends",
   "headline": "This Couple's Rock and Roll Wedding Was Officiated by Feist",
   "publisher": "The Kit",
   "date": "2026-11-30T08:00:00+00:00"
+ },
+ {
+  "query": "wedding trends",
+  "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
+  "publisher": "The Irish News",
+  "date": "2026-12-05T08:00:00+00:00"
  },
  {
   "query": "wedding trends",
@@ -79,15 +79,21 @@
  },
  {
   "query": "wedding industry",
+  "headline": "Peterborough dog wedding chaperone wins at the wedding industry awards",
+  "publisher": "Peterborough Telegraph",
+  "date": "2026-11-30T12:45:00+00:00"
+ },
+ {
+  "query": "wedding industry",
   "headline": "Birmingham bride says disabled people lack representation in weddings",
   "publisher": "BBC",
   "date": "2026-11-29T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
-  "headline": "Peterborough dog wedding chaperone wins at the wedding industry awards",
-  "publisher": "Peterborough Telegraph",
-  "date": "2026-11-30T12:45:00+00:00"
+  "headline": "Wedding content creator highly commended in two award categories",
+  "publisher": "Basingstoke Gazette",
+  "date": "2026-11-30T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
@@ -103,39 +109,33 @@
  },
  {
   "query": "wedding industry",
-  "headline": "Wedding content creator highly commended in two award categories",
-  "publisher": "Basingstoke Gazette",
-  "date": "2026-11-30T08:00:00+00:00"
- },
- {
-  "query": "wedding industry",
-  "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
-  "publisher": "Gedling Eye",
-  "date": "2026-12-03T08:01:05+00:00"
- },
- {
-  "query": "wedding industry",
   "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
   "publisher": "Keighley News",
   "date": "2026-12-05T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
-  "headline": "Stourbridge celebrant wins regional newcomer award and reaches national final",
-  "publisher": "Stourbridge News",
-  "date": "2026-11-29T08:00:00+00:00"
+  "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
+  "publisher": "Gedling Eye",
+  "date": "2026-12-03T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
-  "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
-  "publisher": "Wilts and Gloucestershire Standard",
-  "date": "2026-12-09T08:00:00+00:00"
+  "headline": "Bournemouth bridal boutique named among the best in the south west",
+  "publisher": "Bournemouth Echo",
+  "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
   "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
   "publisher": "Telegraph and Argus",
   "date": "2026-12-05T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
+  "publisher": "Wilts and Gloucestershire Standard",
+  "date": "2026-12-09T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
@@ -154,6 +154,12 @@
   "headline": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
   "publisher": "Upworthy",
   "date": "2026-12-23T18:13:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "The Holiday cottage wedding cake made in Norfolk is online hit",
+  "publisher": "BBC",
+  "date": "2026-12-22T08:33:01+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -187,33 +193,27 @@
  },
  {
   "query": "viral wedding TikTok",
+  "headline": "Woman Discovers Wedding Crashers Showed Up At Her Reception. Then They Send Her A Handwritten Note—And Unexpected Gift",
+  "publisher": "BroBible",
+  "date": "2026-12-02T21:00:31+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
   "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
   "publisher": "Who What Wear",
   "date": "2026-12-04T08:00:00+00:00"
  },
  {
   "query": "viral wedding TikTok",
+  "headline": "Best and Worst Viral Social Media Moments of 2026",
+  "publisher": "The Hollywood Reporter",
+  "date": "2026-12-21T18:15:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
   "headline": "Inside the Nobu Los Cabos Wedding of Kamil Hage and Dr. Nikita Shams",
   "publisher": "The Ritz Herald",
   "date": "2026-12-23T19:56:52+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "Chester County Couple's Viral Wedding Dance Videos Spark a Cross-Country Tour Plan",
-  "publisher": "Hoodline",
-  "date": "2026-12-23T01:23:35+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "A Woman Says She Called Off Her Wedding After Learning Her Fiancé Knew for a Year That His Best Man Was Cheating on His Wife and Kept It From Her",
-  "publisher": "NewsBreak: Local News & Alerts",
-  "date": "2026-12-20T15:46:29+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "A 29 year old spent $680 on a Sony camcorder and $290 on a website; her wedding side hustle generated $36",
-  "publisher": "The Times of India",
-  "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -238,12 +238,6 @@
   "headline": "The Wedding Sign Trend Taking Over Receptions Has a Surprisingly Complicated Backstory",
   "publisher": "Cosmopolitan",
   "date": "2026-12-23T15:58:36+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Everyone is filming the Big Indian Wedding. Only a few brands make it into the reel",
-  "publisher": "Storyboard18",
-  "date": "2026-12-19T06:31:02+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -288,16 +282,22 @@
   "date": "2026-12-06T08:00:00+00:00"
  },
  {
-  "query": "Pinterest wedding trends",
-  "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
-  "publisher": "Mamabella",
-  "date": "2026-12-08T08:00:00+00:00"
+  "query": "wedding Instagram trend",
+  "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
+  "publisher": "India Today",
+  "date": "2026-12-20T04:26:10+00:00"
  },
  {
   "query": "Pinterest wedding trends",
   "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
   "publisher": "SquareMeal",
   "date": "2026-11-30T08:00:00+00:00"
+ },
+ {
+  "query": "Pinterest wedding trends",
+  "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
+  "publisher": "Mamabella",
+  "date": "2026-12-08T08:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -409,14 +409,14 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Wedding venue celebrates team being named award-winning during 20th anniversary year",
-  "publisher": "Northampton Chronicle and Echo",
+  "headline": "Ceredigion hotel wins wedding venue award",
+  "publisher": "Cambrian News",
   "date": "2026-11-26T08:00:00+00:00"
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Ceredigion hotel wins wedding venue award",
-  "publisher": "Cambrian News",
+  "headline": "Wedding venue celebrates team being named award-winning during 20th anniversary year",
+  "publisher": "Northampton Chronicle and Echo",
   "date": "2026-11-26T08:00:00+00:00"
  },
  {
@@ -493,15 +493,15 @@
  },
  {
   "query": "destination wedding trend",
-  "headline": "23 Best Dress Brands To Know For Every Occasion in 2026",
-  "publisher": "ELLE",
-  "date": "2026-12-08T08:00:00+00:00"
+  "headline": "Draping at your wedding: this trend is here to stay in 2027",
+  "publisher": "Barts Boekje",
+  "date": "2026-12-22T22:52:21+00:00"
  },
  {
   "query": "destination wedding trend",
-  "headline": "Average Indian wedding costs Rs 40.9 lakh, nearly a year's household income: How families fund the big day",
-  "publisher": "The Economic Times",
-  "date": "2026-12-21T01:00:00+00:00"
+  "headline": "Hobby Hubs On the Rise as a New Travel Trend",
+  "publisher": "Travel Pulse",
+  "date": "2026-12-24T12:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -607,15 +607,15 @@
  },
  {
   "query": "events industry UK",
-  "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
-  "publisher": "IMechE",
-  "date": "2026-12-16T08:00:00+00:00"
- },
- {
-  "query": "events industry UK",
   "headline": "Oh, the weather outside is frightful…. (Changes to the Christmas Festival this weekend in Grimsby)",
   "publisher": "North East Lincolnshire Council",
   "date": "2026-11-27T08:00:00+00:00"
+ },
+ {
+  "query": "events industry UK",
+  "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
+  "publisher": "IMechE",
+  "date": "2026-12-16T08:00:00+00:00"
  },
  {
   "query": "events industry UK",
@@ -673,9 +673,9 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "Boy, 5, was found dead at golf resort 'where his parents were getting married later that day,’ heartbroken friends reveal",
+  "headline": "OpenAI agents held 'virtual wedding' forcing tech giant to 'shut down' experiment",
   "publisher": "LBC",
-  "date": "2026-12-16T14:03:33+00:00"
+  "date": "2026-12-21T08:49:48+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -700,6 +700,12 @@
   "headline": "Vogue Retail: Bridal. 22 Wedding Must-Haves For All Brides-to-Be",
   "publisher": "British Vogue",
   "date": "2026-12-15T08:35:00+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "Boy, 5, was found dead at golf resort 'where his parents were getting married later that day,’ heartbroken friends reveal",
+  "publisher": "LBC",
+  "date": "2026-12-16T14:03:33+00:00"
  },
  {
   "query": "wedding survey UK",
