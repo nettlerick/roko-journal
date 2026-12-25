@@ -1,12 +1,30 @@
 {
- "generated": "2026-12-25T08:55+00:00",
+ "generated": "2026-12-25T12:07+00:00",
  "feed_items": [
+  {
+   "url": "https://money.rediff.com/news/market/2026-indian-weddings-budgets-up-industry-defies-gloom/60784520261225",
+   "title": "2026 Indian Weddings: Budgets Up, Industry Defies Gloom",
+   "summary": "Despite global challenges, India's 2026 wedding industry saw budgets rise, destination weddings thrive, and economic activity surge. Discover key trends and spending habits.",
+   "date": "2026-12-25T03:01:00+00:00",
+   "publisher": "Rediff Money",
+   "kind": "news",
+   "query": "destination wedding"
+  },
   {
    "url": "https://www.cnbctv18.com/india/band-baaja-and-big-budgets-indias-2026-weddings-dance-past-gold-volatility-and-global-woes-20060704.htm",
    "title": "Band, baaja and big budgets: India's 2026 weddings dance past gold volatility and global woes",
    "summary": "Despite economic and geopolitical headwinds, India's wedding industry thrived in 2026 with rising budgets, shifting destination trends, and strong jewellery dem ...",
    "date": "2026-12-24T23:32:00+00:00",
    "publisher": "CNBCTV18",
+   "kind": "news",
+   "query": "destination wedding"
+  },
+  {
+   "url": "https://www.moneycontrol.com/news/india/band-baaja-and-big-budgets-india-s-2026-weddings-dance-past-gold-volatility-and-global-woes-14111272.html",
+   "title": "Band, baaja and big budgets: India's 2026 weddings dance past gold volatility and global woes",
+   "summary": "According to a report by a digital wedding planning platform, the average wedding budget in the country rose 4 per cent to Rs 40.9 lakh in 2026, while two-day destination weddings cost Rs 58 lakh on ...",
+   "date": "2026-12-24T22:32:00+00:00",
+   "publisher": "Moneycontrol",
    "kind": "news",
    "query": "destination wedding"
   },
@@ -1750,24 +1768,6 @@
    "publisher": "TicketNews",
    "kind": "news",
    "query": "events industry UK"
-  },
-  {
-   "url": "https://www.msn.com/en-in/news/other/the-new-indian-wedding-bar-has-mixologists-margaritas-and-absolutely-no-alcohol/ar-AA2jG5ha",
-   "title": "The New Indian Wedding Bar Has Mixologists, Margaritas And Absolutely No Alcohol",
-   "summary": "Alcohol-free bars are growing in popularity at high-budget weddings, especially for daytime events, with crafted drinks and specialised staff.",
-   "date": "2026-12-16T03:26:49+00:00",
-   "publisher": "NDTV Food on MSN",
-   "kind": "news",
-   "query": "wedding trends"
-  },
-  {
-   "url": "https://food.ndtv.com/food-drinks/the-new-indian-wedding-bar-has-mixologists-margaritas-and-absolutely-no-alcohol-12472576",
-   "title": "The New Indian Wedding Bar Has Mixologists, Margaritas And Absolutely No Alcohol",
-   "summary": "Alcohol-free bars are growing in popularity at high-budget weddings, especially for daytime events, with crafted drinks and specialised staff.",
-   "date": "2026-12-16T03:26:00+00:00",
-   "publisher": "NDTV Food",
-   "kind": "news",
-   "query": "wedding trends"
   }
  ],
  "rising_searches": {
@@ -4113,9 +4113,9 @@
   },
   {
    "query": "wedding trends",
-   "headline": "The biggest floral trends for 2027: Flowers as art",
-   "publisher": "FloralDaily",
-   "date": "2026-12-03T13:41:26+00:00"
+   "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
+   "publisher": "The Irish News",
+   "date": "2026-12-05T08:00:00+00:00"
   },
   {
    "query": "wedding industry",
@@ -4167,15 +4167,15 @@
   },
   {
    "query": "wedding industry",
-   "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
-   "publisher": "Wilts and Gloucestershire Standard",
-   "date": "2026-12-09T08:00:00+00:00"
-  },
-  {
-   "query": "wedding industry",
    "headline": "Bournemouth bridal boutique named among the best in the south west",
    "publisher": "Bournemouth Echo",
    "date": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "query": "wedding industry",
+   "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
+   "publisher": "Wilts and Gloucestershire Standard",
+   "date": "2026-12-09T08:00:00+00:00"
   },
   {
    "query": "wedding industry",
@@ -4200,12 +4200,6 @@
    "headline": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
    "publisher": "Upworthy",
    "date": "2026-12-23T18:13:00+00:00"
-  },
-  {
-   "query": "viral wedding TikTok",
-   "headline": "The Holiday cottage wedding cake made in Norfolk is online hit",
-   "publisher": "BBC",
-   "date": "2026-12-22T08:33:46+00:00"
   },
   {
    "query": "viral wedding TikTok",
@@ -4257,9 +4251,15 @@
   },
   {
    "query": "viral wedding TikTok",
-   "headline": "Best and Worst Viral Social Media Moments of 2026",
-   "publisher": "The Hollywood Reporter",
-   "date": "2026-12-21T18:15:00+00:00"
+   "headline": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding'",
+   "publisher": "IGN",
+   "date": "2026-12-24T14:42:18+00:00"
+  },
+  {
+   "query": "viral wedding TikTok",
+   "headline": "Bride Reportedly Called Off Her Wedding After Discovering Her Fiancé Had Kept Another Man's Affair Secret for a Year. Even Her Decision Left Some People Questioning Her",
+   "publisher": "AOL.com",
+   "date": "2026-12-18T11:27:19+00:00"
   },
   {
    "query": "wedding Instagram trend",
@@ -4449,9 +4449,9 @@
   },
   {
    "query": "luxury wedding venue opening",
-   "headline": "Historic wedding venue wins prestigious Welsh award for second year running",
-   "publisher": "South Wales Argus",
-   "date": "2026-11-30T08:00:00+00:00"
+   "headline": "Ceredigion hotel wins wedding venue award",
+   "publisher": "Cambrian News",
+   "date": "2026-11-26T08:00:00+00:00"
   },
   {
    "query": "luxury wedding venue opening",
@@ -4467,15 +4467,15 @@
   },
   {
    "query": "luxury wedding venue opening",
-   "headline": "Ceredigion hotel wins wedding venue award",
-   "publisher": "Cambrian News",
-   "date": "2026-11-26T08:00:00+00:00"
+   "headline": "Historic wedding venue wins prestigious Welsh award for second year running",
+   "publisher": "South Wales Argus",
+   "date": "2026-11-30T13:00:00+00:00"
   },
   {
    "query": "luxury wedding venue opening",
-   "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-   "publisher": "SquareMeal",
-   "date": "2026-11-30T08:00:00+00:00"
+   "headline": "Six new UK attractions have been named the best in the world for 2026",
+   "publisher": "Time Out Worldwide",
+   "date": "2026-12-22T09:14:09+00:00"
   },
   {
    "query": "destination wedding trend",
@@ -4497,15 +4497,15 @@
   },
   {
    "query": "destination wedding trend",
-   "headline": "The Wedding Sign Trend Taking Over Receptions Has a Surprisingly Complicated Backstory",
-   "publisher": "Cosmopolitan",
-   "date": "2026-12-23T15:58:36+00:00"
+   "headline": "How to Host a Destination Wedding That Everyone Will Enjoy",
+   "publisher": "The New York Times",
+   "date": "2026-12-07T08:00:00+00:00"
   },
   {
    "query": "destination wedding trend",
-   "headline": "The Hottest Destination Wedding of 2027: Stonehenge",
-   "publisher": "The New York Times",
-   "date": "2026-12-07T08:00:00+00:00"
+   "headline": "The Wedding Sign Trend Taking Over Receptions Has a Surprisingly Complicated Backstory",
+   "publisher": "Cosmopolitan",
+   "date": "2026-12-23T15:58:36+00:00"
   },
   {
    "query": "destination wedding trend",
@@ -4563,12 +4563,6 @@
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "Ceredigion hotel wins wedding venue award",
-   "publisher": "Cambrian News",
-   "date": "2026-11-26T08:00:00+00:00"
-  },
-  {
-   "query": "wedding venue hotel opening",
    "headline": "Readers share their memories from Mold wedding venue that's set to return in 2027",
    "publisher": "Leader Live",
    "date": "2026-12-25T08:18:00+00:00"
@@ -4584,6 +4578,12 @@
    "headline": "Wildhive Eshott Hall Opens in Northumberland as Collection Expands",
    "publisher": "Hospitality & Catering News",
    "date": "2026-12-01T08:00:00+00:00"
+  },
+  {
+   "query": "wedding venue hotel opening",
+   "headline": "Ceredigion hotel wins wedding venue award",
+   "publisher": "Cambrian News",
+   "date": "2026-11-26T08:00:00+00:00"
   },
   {
    "query": "wedding venue hotel opening",
