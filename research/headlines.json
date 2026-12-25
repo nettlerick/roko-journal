@@ -67,9 +67,81 @@
  },
  {
   "query": "wedding trends",
-  "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
-  "publisher": "The Irish News",
+  "headline": "The biggest floral trends for 2027: Flowers as art",
+  "publisher": "FloralDaily",
+  "date": "2026-12-03T13:41:26+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Cornwall cake designer wins prestigious regional wedding industry award",
+  "publisher": "Cornwall's Rewind Radio",
+  "date": "2026-12-07T10:18:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Peterborough dog wedding chaperone wins at the wedding industry awards",
+  "publisher": "Peterborough Telegraph",
+  "date": "2026-11-30T12:45:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Birmingham bride says disabled people lack representation in weddings",
+  "publisher": "BBC",
+  "date": "2026-11-29T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Colwick wedding ice cream business wins East Midlands industry award",
+  "publisher": "West Bridgford Wire",
+  "date": "2026-12-02T16:19:09+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Wedding content creator highly commended in two award categories",
+  "publisher": "Basingstoke Gazette",
+  "date": "2026-11-30T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Yeovil wedding planner wins South West award after bold rebrand",
+  "publisher": "Somerset County Gazette",
+  "date": "2026-12-10T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
+  "publisher": "Keighley News",
   "date": "2026-12-05T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
+  "publisher": "Gedling Eye",
+  "date": "2026-12-03T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
+  "publisher": "Wilts and Gloucestershire Standard",
+  "date": "2026-12-09T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Bournemouth bridal boutique named among the best in the south west",
+  "publisher": "Bournemouth Echo",
+  "date": "2026-12-10T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Historic Oakham Castle named among best wedding spots in the region",
+  "publisher": "Oakham Nub News",
+  "date": "2026-11-27T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Wedding planner celebrates dream come true after scooping prestigious regional award",
+  "publisher": "InYourArea",
+  "date": "2026-12-02T08:00:00+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -97,21 +169,27 @@
  },
  {
   "query": "viral wedding TikTok",
-  "headline": "'I'd divorce him' groom's shocking act at his £783k wedding sparks a fierce debate as people say he gave them 'the ick'",
-  "publisher": "The Irish Sun",
-  "date": "2026-12-21T14:23:34+00:00"
- },
- {
-  "query": "viral wedding TikTok",
   "headline": "‘Hard watch’: Groom’s wild wedding act stuns",
   "publisher": "News.com.au",
   "date": "2026-12-21T02:30:31+00:00"
  },
  {
   "query": "viral wedding TikTok",
+  "headline": "'I'd divorce him' groom's shocking act at his £783k wedding sparks a fierce debate as people say he gave them 'the ick'",
+  "publisher": "The Irish Sun",
+  "date": "2026-12-21T14:23:34+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
   "headline": "‘They create a sense of nostalgia’: NI schoolboy goes viral on TikTok with his take on classic Christmas carols",
   "publisher": "Belfast Telegraph",
   "date": "2026-12-19T17:00:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "Viral wedding venue dispute in Frankford escalates into legal battle",
+  "publisher": "CoastTV",
+  "date": "2026-12-22T22:16:40+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -124,12 +202,6 @@
   "headline": "Woman Discovers Wedding Crashers Showed Up At Her Reception. Then They Send Her A Handwritten Note—And Unexpected Gift",
   "publisher": "BroBible",
   "date": "2026-12-02T21:00:31+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "Viral wedding venue dispute in Frankford escalates into legal battle",
-  "publisher": "CoastTV",
-  "date": "2026-12-22T22:16:40+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -169,6 +241,12 @@
  },
  {
   "query": "wedding Instagram trend",
+  "headline": "Jane Austen Dressing Will Be The Next Breakout Bridal Trend — Here's How To Wear It For 2027",
+  "publisher": "ELLE",
+  "date": "2026-12-04T08:00:00+00:00"
+ },
+ {
+  "query": "wedding Instagram trend",
   "headline": "Everyone is filming the Big Indian Wedding. Only a few brands make it into the reel",
   "publisher": "Storyboard18",
   "date": "2026-12-19T06:31:02+00:00"
@@ -178,12 +256,6 @@
   "headline": "Trending Wedding Products to Sell Online",
   "publisher": "Shopify",
   "date": "2026-12-02T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
-  "headline": "Yes, you can look great at weddings while pregnant – these dresses prove it",
-  "publisher": "Grazia Daily UK",
-  "date": "2026-11-25T08:00:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -199,27 +271,21 @@
  },
  {
   "query": "wedding Instagram trend",
-  "headline": "11 Best Frosty Winter Nail Designs To Elevate Your December Manicure, From 'Snow Chrome' To 'Cranberry Red'",
-  "publisher": "ELLE",
-  "date": "2026-12-04T08:00:00+00:00"
- },
- {
-  "query": "wedding Instagram trend",
   "headline": "Australian couple go viral after wedding on cable car roof",
   "publisher": "The Indian Express",
   "date": "2026-11-29T08:00:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
+  "headline": "OpenAI is giving its wedding-planning AI agents a second chance, with stricter rules",
+  "publisher": "Digital Trends",
+  "date": "2026-12-24T05:46:55+00:00"
+ },
+ {
+  "query": "wedding Instagram trend",
   "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
   "publisher": "Legit.ng",
   "date": "2026-12-06T08:00:00+00:00"
- },
- {
-  "query": "Pinterest wedding trends",
-  "headline": "Pinterest Predicts 2027",
-  "publisher": "Pinterest Newsroom",
-  "date": "2026-12-08T08:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -231,6 +297,12 @@
   "query": "Pinterest wedding trends",
   "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
   "publisher": "Mamabella",
+  "date": "2026-12-08T08:00:00+00:00"
+ },
+ {
+  "query": "Pinterest wedding trends",
+  "headline": "Pinterest Predicts 2027",
+  "publisher": "Pinterest Newsroom",
   "date": "2026-12-08T08:00:00+00:00"
  },
  {
@@ -331,15 +403,9 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Southend Barns introduces interest-free wedding payment plans",
-  "publisher": "Your Local Guardian",
-  "date": "2026-12-23T11:27:12+00:00"
- },
- {
-  "query": "luxury wedding venue opening",
-  "headline": "Ceredigion hotel wins wedding venue award",
-  "publisher": "Cambrian News",
-  "date": "2026-11-26T08:00:00+00:00"
+  "headline": "Historic wedding venue wins prestigious Welsh award for second year running",
+  "publisher": "South Wales Argus",
+  "date": "2026-11-30T08:00:00+00:00"
  },
  {
   "query": "luxury wedding venue opening",
@@ -355,9 +421,15 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Historic wedding venue wins prestigious Welsh award for second year running",
-  "publisher": "South Wales Argus",
-  "date": "2026-11-30T13:00:00+00:00"
+  "headline": "Ceredigion hotel wins wedding venue award",
+  "publisher": "Cambrian News",
+  "date": "2026-11-26T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+  "publisher": "SquareMeal",
+  "date": "2026-11-30T08:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
@@ -451,6 +523,12 @@
  },
  {
   "query": "wedding venue hotel opening",
+  "headline": "Readers share their memories from Mold wedding venue that's set to return in 2027",
+  "publisher": "Leader Live",
+  "date": "2026-12-25T08:18:00+00:00"
+ },
+ {
+  "query": "wedding venue hotel opening",
   "headline": "8 of the best wedding venues in Sheffield",
   "publisher": "SquareMeal",
   "date": "2026-11-30T08:00:00+00:00"
@@ -498,30 +576,6 @@
   "date": "2026-12-06T08:00:00+00:00"
  },
  {
-  "query": "wedding venue hotel opening",
-  "headline": "New Gibbon Bridge Hotel owners seek legal status for outdoor dining facilities",
-  "publisher": "Yahoo News UK",
-  "date": "2026-12-08T08:00:00+00:00"
- },
- {
-  "query": "events industry UK",
-  "headline": "UK events at risk if not 'set free' from red tape, say MPs",
-  "publisher": "C&IT",
-  "date": "2026-11-25T08:00:00+00:00"
- },
- {
-  "query": "events industry UK",
-  "headline": "MPs warn UK events industry risks losing world status unless red tape is cut",
-  "publisher": "Business Live",
-  "date": "2026-11-25T08:00:00+00:00"
- },
- {
-  "query": "events industry UK",
-  "headline": "Major sporting and cultural events: MPs urge new government approach to protect standing on world stage",
-  "publisher": "UK Parliament",
-  "date": "2026-11-25T08:00:00+00:00"
- },
- {
   "query": "events industry UK",
   "headline": "New service improves digital adverse event reporting for the animal medicines industry",
   "publisher": "GOV.UK",
@@ -535,14 +589,14 @@
  },
  {
   "query": "events industry UK",
-  "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
-  "publisher": "IMechE",
-  "date": "2026-12-16T08:00:00+00:00"
+  "headline": "Oh, the weather outside is frightful…. (Changes to the Christmas Festival this weekend in Grimsby)",
+  "publisher": "North East Lincolnshire Council",
+  "date": "2026-11-27T08:00:00+00:00"
  },
  {
   "query": "events industry UK",
-  "headline": "Oh, the weather outside is frightful…. (Changes to the Christmas Festival this weekend in Grimsby)",
-  "publisher": "North East Lincolnshire Council",
+  "headline": "DCMS acknowledges role major events play in new report",
+  "publisher": "StandOut Magazine",
   "date": "2026-11-27T08:00:00+00:00"
  },
  {
@@ -576,16 +630,28 @@
   "date": "2026-12-01T08:00:00+00:00"
  },
  {
+  "query": "events industry UK",
+  "headline": "Hospitality in the UK: industry profile",
+  "publisher": "ICAEW.com",
+  "date": "2026-12-22T08:00:00+00:00"
+ },
+ {
+  "query": "events industry UK",
+  "headline": "New All-Party Parliamentary Group for Esports to support UK esports, sim sports and virtual sports athletes",
+  "publisher": "Loughborough University",
+  "date": "2026-12-02T08:00:00+00:00"
+ },
+ {
+  "query": "events industry UK",
+  "headline": "Continued growth at Liverpool Experience Campus",
+  "publisher": "Liverpool Express",
+  "date": "2026-12-21T08:58:28+00:00"
+ },
+ {
   "query": "wedding survey UK",
   "headline": "Inside Cameron Norrie And Louise Jacobi’s Christmastime Wedding At Kensington Palace",
   "publisher": "British Vogue",
   "date": "2026-12-10T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Who is Roman Kemp's 'wife' Carmen Gaggero? All the details from secret wedding revealed",
-  "publisher": "Cosmopolitan",
-  "date": "2026-12-09T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -595,15 +661,21 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "Speak Now Or Forever Hold Your Cringe: 80 Mortifying Wedding Moments",
-  "publisher": "AOL.co.uk",
-  "date": "2026-12-06T08:00:00+00:00"
+  "headline": "Who is Roman Kemp's 'wife' Carmen Gaggero? All the details from secret wedding revealed",
+  "publisher": "Cosmopolitan",
+  "date": "2026-12-09T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
-  "headline": "OpenAI agents held 'virtual wedding' forcing tech giant to 'shut down' experiment",
-  "publisher": "LBC",
-  "date": "2026-12-21T08:49:48+00:00"
+  "headline": "A Grade-II-listed Victorian home, with two acres of idyllic grounds, is perfect for a Cotswolds wedding",
+  "publisher": "Country Life",
+  "date": "2026-12-22T09:00:00+00:00"
+ },
+ {
+  "query": "wedding survey UK",
+  "headline": "Speak Now Or Forever Hold Your Cringe: 80 Mortifying Wedding Moments",
+  "publisher": "AOL.co.uk",
+  "date": "2026-12-06T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -625,9 +697,9 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "Young Britons’ sex lives have fallen off a cliff, major survey shows",
-  "publisher": "CTV News",
-  "date": "2026-11-25T08:00:00+00:00"
+  "headline": "Rural sentiment improves, urban confidence stays flat, RBI surveys show",
+  "publisher": "Business Standard",
+  "date": "2026-12-07T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -649,9 +721,9 @@
  },
  {
   "query": "wedding costs",
-  "headline": "Southend Barns introduces interest-free wedding payment plans",
-  "publisher": "Your Local Guardian",
-  "date": "2026-12-23T11:27:12+00:00"
+  "headline": "Weight-loss jabs increase wedding dress alteration costs, West Midlands bridal businesses say",
+  "publisher": "BBC",
+  "date": "2026-12-19T07:14:26+00:00"
  },
  {
   "query": "wedding costs",
