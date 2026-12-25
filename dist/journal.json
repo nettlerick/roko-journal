@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:06:12+00:00",
+ "generated": "2026-12-25T08:55:16+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -9924,7 +9924,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-25T02:01+00:00",
+  "generated": "2026-12-25T08:55+00:00",
   "rising_searches": {
    "date": "2026-12-21",
    "compared_with": "2026-12-14",
@@ -12217,6 +12217,24 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.cnbctv18.com/india/band-baaja-and-big-budgets-indias-2026-weddings-dance-past-gold-volatility-and-global-woes-20060704.htm",
+    "title": "Band, baaja and big budgets: India's 2026 weddings dance past gold volatility and global woes",
+    "summary": "Despite economic and geopolitical headwinds, India's wedding industry thrived in 2026 with rising budgets, shifting destination trends, and strong jewellery dem ...",
+    "date": "2026-12-24T23:32:00+00:00",
+    "publisher": "CNBCTV18",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-ie/news/other/the-biggest-wedding-fashion-takeaways-for-2026/ar-AA2kiRnj",
+    "title": "The biggest wedding fashion takeaways for 2026",
+    "summary": "A bumper year for wedding style!",
+    "date": "2026-12-24T22:00:00+00:00",
+    "publisher": "One Fab Day on MSN",
+    "kind": "news",
+    "query": "wedding trends"
+   },
+   {
     "url": "https://www.vogue.com/slideshow/tanner-richie-and-fletcher-kasell-wedding",
     "title": "The Designers of Tanner Fletcher Married in a “Christmas Kitsch” Wedding in Vermont",
     "summary": "Between antique store cocktails, opera performances, and a private ‘White Christmas’ screening, Tanner Richie and Fletcher Kasell—the designers behind the brand Tanner Fletcher—gave their December wedding the full holiday-movie treatment.",
@@ -12360,6 +12378,15 @@
     "summary": "India’s destination wedding market is projected to double by 2035, says a KPMG and PHDCCI report. It may rise from $19.8 billion in 2026 to $44.4 billion by 2035 as demand increases. Wedding-services ...",
     "date": "2026-12-23T10:09:00+00:00",
     "publisher": "The Economic Times",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.aninews.in/topic/india-destination-weddings/",
+    "title": "India Destination Weddings",
+    "summary": "ANI brings the latest news on Politics and Current Affairs in India & around the World, Sports, Health & Fitness, Entertainment, News.",
+    "date": "2026-12-23T04:07:00+00:00",
+    "publisher": "Asian News International",
     "kind": "news",
     "query": "destination wedding"
    },
@@ -12717,31 +12744,6 @@
     "publisher": "Newspoint on MSN",
     "kind": "news",
     "query": "destination wedding"
-   },
-   {
-    "url": "https://www.tatler.com/article/princess-catharina-amalia-netherlands-landmark-year",
-    "title": "A landmark year for Princess Catharina-Amalia of the Netherlands: how 2026 saw the Dutch royal become a true Queen-in-waiting",
-    "summary": "From her impressive military accomplishments to a slew of solo engagements, the Princess of Orange has gone from strength to strength in the last 12 months",
-    "date": "2026-12-22T00:01:00+00:00",
-    "publisher": "Tatler",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://www.tatler.com/article/inside-the-wedding-of-the-vanderbilt-countess-and-the-indian-princely-scion",
-    "title": "Was this the wedding of the year? What happened when royals gathered for the rainbow-hued nuptials of a Vanderbilt countess and Indian princely scion in Austria",
-    "summary": "Countess Marie von und zu Eltz tied the knot with Kunwar Dhruv Raj Singh of Doongri in a multi-day wedding celebrating their respective cultures and faiths",
-    "date": "2026-12-22T00:01:00+00:00",
-    "publisher": "Tatler",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://theopenpress.in/article/gold-rate-today-in-lucknow-wedding-season-shopping",
-    "title": "Gold Rate Today in Lucknow: Wedding Season Is Near, Is This the Right Time to Buy Gold Jewellery?",
-    "summary": "With the wedding season approaching, families across Lucknow are once again turning their attention to gold jewellery. From bridal necklaces and bangles ...",
-    "date": "2026-12-21T22:45:00+00:00",
-    "publisher": "theopenpress",
-    "kind": "news",
-    "query": "wedding season India"
    }
   ],
   "headlines": [
@@ -12813,9 +12815,81 @@
    },
    {
     "query": "wedding trends",
-    "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
-    "publisher": "The Irish News",
+    "headline": "The biggest floral trends for 2027: Flowers as art",
+    "publisher": "FloralDaily",
+    "date": "2026-12-03T13:41:26+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Cornwall cake designer wins prestigious regional wedding industry award",
+    "publisher": "Cornwall's Rewind Radio",
+    "date": "2026-12-07T10:18:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Peterborough dog wedding chaperone wins at the wedding industry awards",
+    "publisher": "Peterborough Telegraph",
+    "date": "2026-11-30T12:45:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Birmingham bride says disabled people lack representation in weddings",
+    "publisher": "BBC",
+    "date": "2026-11-29T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Colwick wedding ice cream business wins East Midlands industry award",
+    "publisher": "West Bridgford Wire",
+    "date": "2026-12-02T16:19:09+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Wedding content creator highly commended in two award categories",
+    "publisher": "Basingstoke Gazette",
+    "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Yeovil wedding planner wins South West award after bold rebrand",
+    "publisher": "Somerset County Gazette",
+    "date": "2026-12-10T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
+    "publisher": "Keighley News",
     "date": "2026-12-05T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
+    "publisher": "Gedling Eye",
+    "date": "2026-12-03T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
+    "publisher": "Wilts and Gloucestershire Standard",
+    "date": "2026-12-09T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Bournemouth bridal boutique named among the best in the south west",
+    "publisher": "Bournemouth Echo",
+    "date": "2026-12-10T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Historic Oakham Castle named among best wedding spots in the region",
+    "publisher": "Oakham Nub News",
+    "date": "2026-11-27T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Wedding planner celebrates dream come true after scooping prestigious regional award",
+    "publisher": "InYourArea",
+    "date": "2026-12-02T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12843,21 +12917,27 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "'I'd divorce him' groom's shocking act at his £783k wedding sparks a fierce debate as people say he gave them 'the ick'",
-    "publisher": "The Irish Sun",
-    "date": "2026-12-21T14:23:34+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "‘Hard watch’: Groom’s wild wedding act stuns",
     "publisher": "News.com.au",
     "date": "2026-12-21T02:30:31+00:00"
    },
    {
     "query": "viral wedding TikTok",
+    "headline": "'I'd divorce him' groom's shocking act at his £783k wedding sparks a fierce debate as people say he gave them 'the ick'",
+    "publisher": "The Irish Sun",
+    "date": "2026-12-21T14:23:34+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
     "headline": "‘They create a sense of nostalgia’: NI schoolboy goes viral on TikTok with his take on classic Christmas carols",
     "publisher": "Belfast Telegraph",
     "date": "2026-12-19T17:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Viral wedding venue dispute in Frankford escalates into legal battle",
+    "publisher": "CoastTV",
+    "date": "2026-12-22T22:16:40+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12870,12 +12950,6 @@
     "headline": "Woman Discovers Wedding Crashers Showed Up At Her Reception. Then They Send Her A Handwritten Note—And Unexpected Gift",
     "publisher": "BroBible",
     "date": "2026-12-02T21:00:31+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "Viral wedding venue dispute in Frankford escalates into legal battle",
-    "publisher": "CoastTV",
-    "date": "2026-12-22T22:16:40+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12915,6 +12989,12 @@
    },
    {
     "query": "wedding Instagram trend",
+    "headline": "Jane Austen Dressing Will Be The Next Breakout Bridal Trend — Here's How To Wear It For 2027",
+    "publisher": "ELLE",
+    "date": "2026-12-04T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
     "headline": "Everyone is filming the Big Indian Wedding. Only a few brands make it into the reel",
     "publisher": "Storyboard18",
     "date": "2026-12-19T06:31:02+00:00"
@@ -12924,12 +13004,6 @@
     "headline": "Trending Wedding Products to Sell Online",
     "publisher": "Shopify",
     "date": "2026-12-02T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Yes, you can look great at weddings while pregnant – these dresses prove it",
-    "publisher": "Grazia Daily UK",
-    "date": "2026-11-25T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -12945,27 +13019,21 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "11 Best Frosty Winter Nail Designs To Elevate Your December Manicure, From 'Snow Chrome' To 'Cranberry Red'",
-    "publisher": "ELLE",
-    "date": "2026-12-04T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
     "headline": "Australian couple go viral after wedding on cable car roof",
     "publisher": "The Indian Express",
     "date": "2026-11-29T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
+    "headline": "OpenAI is giving its wedding-planning AI agents a second chance, with stricter rules",
+    "publisher": "Digital Trends",
+    "date": "2026-12-24T05:46:55+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
     "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
     "publisher": "Legit.ng",
     "date": "2026-12-06T08:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
-    "headline": "Pinterest Predicts 2027",
-    "publisher": "Pinterest Newsroom",
-    "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -12977,6 +13045,12 @@
     "query": "Pinterest wedding trends",
     "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
     "publisher": "Mamabella",
+    "date": "2026-12-08T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "Pinterest Predicts 2027",
+    "publisher": "Pinterest Newsroom",
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
@@ -13032,78 +13106,6 @@
     "headline": "Pinterest Says We’re About to Decorate Like We Live in Palaces and Ancient Cities (I’m Not Mad About It)",
     "publisher": "Apartment Therapy",
     "date": "2026-12-08T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Best wedding venues in Leeds: 10 must-see venues for every kind of celebration",
-    "publisher": "SquareMeal",
-    "date": "2026-12-10T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to Become a Luxury Wedding Venue",
-    "publisher": "The Wild Hunt",
-    "date": "2026-12-16T20:00:27+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "‘Grand re-opening’ of historic manor in Warwick as exclusive-use wedding venue",
-    "publisher": "Warwick Nub News",
-    "date": "2026-11-26T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to hold weddings inside stone circle from 2027",
-    "publisher": "BBC",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to become an official wedding venue in 2027 — but there's a catch",
-    "publisher": "Metro.co.uk",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge for the super-rich? £15,000 weddings spark debate over access to Britain’s prehistoric heritage",
-    "publisher": "HeritageDaily",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to become wedding venue",
-    "publisher": "London Evening Standard",
-    "date": "2026-12-06T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Southend Barns introduces interest-free wedding payment plans",
-    "publisher": "Your Local Guardian",
-    "date": "2026-12-23T11:27:12+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Ceredigion hotel wins wedding venue award",
-    "publisher": "Cambrian News",
-    "date": "2026-11-26T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Wedding venue celebrates team being named award-winning during 20th anniversary year",
-    "publisher": "Northampton Chronicle and Echo",
-    "date": "2026-11-26T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Whitchurch couple who built successful wedding venue take on major new project",
-    "publisher": "Whitchurch Herald",
-    "date": "2026-12-15T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Historic wedding venue wins prestigious Welsh award for second year running",
-    "publisher": "South Wales Argus",
-    "date": "2026-11-30T13:00:00+00:00"
    }
   ],
   "pages": {
