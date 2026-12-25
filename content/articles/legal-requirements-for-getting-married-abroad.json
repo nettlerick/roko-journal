@@ -95,7 +95,56 @@
  "series": "Journal",
  "date": "2026-12-25T02:04",
  "updated": "2026-12-25T02:04",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Dmitry Makeev, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Camera_Zenit_avtomat.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/legal-requirements-for-getting-married-abroad/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Camera on a plain background",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@c95cdc4a5ee4d39b3251a4b14c09b6f2dc71804a/media/legal-requirements-for-getting-married-abroad/cover.webp"
+  },
+  {
+   "credit": "Photo: Terragio67, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Livorno_-_Hotel_Palazzo,_visto_da_Terrazza_Mascagni_-_2026-09-16_20-24-13_001.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/legal-requirements-for-getting-married-abroad/1.webp",
+   "width": 1600,
+   "height": 917,
+   "alt": "Italian villa and gardens",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@c95cdc4a5ee4d39b3251a4b14c09b6f2dc71804a/media/legal-requirements-for-getting-married-abroad/1.webp"
+  },
+  {
+   "credit": "Photo: High Contrast, CC BY 3.0 de, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Albufeira_coast_in_Portugal.JPG",
+   "license": "CC BY 3.0 de",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+   "file": "media/legal-requirements-for-getting-married-abroad/2.webp",
+   "width": 1600,
+   "height": 1143,
+   "alt": "Rocky Atlantic coastline",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@c95cdc4a5ee4d39b3251a4b14c09b6f2dc71804a/media/legal-requirements-for-getting-married-abroad/2.webp"
+  },
+  {
+   "credit": "Photo: Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Batu_Bolong_Temple,_Tanah_Lot,_Bali,_Indonesia,_20220827_1010_1163.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/legal-requirements-for-getting-married-abroad/3.webp",
+   "width": 1600,
+   "height": 1068,
+   "alt": "Sea temple on the coast of Bali",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@c95cdc4a5ee4d39b3251a4b14c09b6f2dc71804a/media/legal-requirements-for-getting-married-abroad/3.webp"
+  }
+ ],
  "categories": [
   "wedding-destination-venues",
   "wedding-villas"
