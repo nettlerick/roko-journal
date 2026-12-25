@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:55:16+00:00",
+ "generated": "2026-12-25T12:07:46+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -9924,7 +9924,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-25T08:55+00:00",
+  "generated": "2026-12-25T12:07+00:00",
   "rising_searches": {
    "date": "2026-12-21",
    "compared_with": "2026-12-14",
@@ -12217,11 +12217,29 @@
   ],
   "feed_items": [
    {
+    "url": "https://money.rediff.com/news/market/2026-indian-weddings-budgets-up-industry-defies-gloom/60784520261225",
+    "title": "2026 Indian Weddings: Budgets Up, Industry Defies Gloom",
+    "summary": "Despite global challenges, India's 2026 wedding industry saw budgets rise, destination weddings thrive, and economic activity surge. Discover key trends and spending habits.",
+    "date": "2026-12-25T03:01:00+00:00",
+    "publisher": "Rediff Money",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
     "url": "https://www.cnbctv18.com/india/band-baaja-and-big-budgets-indias-2026-weddings-dance-past-gold-volatility-and-global-woes-20060704.htm",
     "title": "Band, baaja and big budgets: India's 2026 weddings dance past gold volatility and global woes",
     "summary": "Despite economic and geopolitical headwinds, India's wedding industry thrived in 2026 with rising budgets, shifting destination trends, and strong jewellery dem ...",
     "date": "2026-12-24T23:32:00+00:00",
     "publisher": "CNBCTV18",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.moneycontrol.com/news/india/band-baaja-and-big-budgets-india-s-2026-weddings-dance-past-gold-volatility-and-global-woes-14111272.html",
+    "title": "Band, baaja and big budgets: India's 2026 weddings dance past gold volatility and global woes",
+    "summary": "According to a report by a digital wedding planning platform, the average wedding budget in the country rose 4 per cent to Rs 40.9 lakh in 2026, while two-day destination weddings cost Rs 58 lakh on ...",
+    "date": "2026-12-24T22:32:00+00:00",
+    "publisher": "Moneycontrol",
     "kind": "news",
     "query": "destination wedding"
    },
@@ -12726,24 +12744,6 @@
     "publisher": "in.eventfaqs",
     "kind": "news",
     "query": "hospitality weddings"
-   },
-   {
-    "url": "https://www.msn.com/en-in/travel/travel-preparation/india-plans-to-develop-more-wedding-tourism-destinations-beyond-rajasthan-and-goa/ar-AA2k7njx",
-    "title": "India plans to develop more wedding tourism destinations beyond Rajasthan and Goa",
-    "summary": "India is looking to expand its destination wedding tourism industry by developing more locations with facilities suitable for large wedding celebrations. The Tourism Ministry has called on state ...",
-    "date": "2026-12-22T00:30:00+00:00",
-    "publisher": "Newspoint on MSN",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/india-plans-to-develop-more-wedding-tourism-destinations-beyond-rajasthan-and-goa/ar-AA2k7njx",
-    "title": "India plans to develop more wedding tourism destinations beyond Rajasthan and Goa",
-    "summary": "India is looking to expand its destination wedding tourism industry by developing more locations with facilities suitable for large wedding celebrations. The Tourism Ministry has called on state ...",
-    "date": "2026-12-22T00:30:00+00:00",
-    "publisher": "Newspoint on MSN",
-    "kind": "news",
-    "query": "destination wedding"
    }
   ],
   "headlines": [
@@ -12815,9 +12815,9 @@
    },
    {
     "query": "wedding trends",
-    "headline": "The biggest floral trends for 2027: Flowers as art",
-    "publisher": "FloralDaily",
-    "date": "2026-12-03T13:41:26+00:00"
+    "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
+    "publisher": "The Irish News",
+    "date": "2026-12-05T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -12869,15 +12869,15 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
-    "publisher": "Wilts and Gloucestershire Standard",
-    "date": "2026-12-09T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Bournemouth bridal boutique named among the best in the south west",
     "publisher": "Bournemouth Echo",
     "date": "2026-12-10T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
+    "publisher": "Wilts and Gloucestershire Standard",
+    "date": "2026-12-09T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -12902,12 +12902,6 @@
     "headline": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
     "publisher": "Upworthy",
     "date": "2026-12-23T18:13:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "The Holiday cottage wedding cake made in Norfolk is online hit",
-    "publisher": "BBC",
-    "date": "2026-12-22T08:33:46+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -12959,9 +12953,15 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Best and Worst Viral Social Media Moments of 2026",
-    "publisher": "The Hollywood Reporter",
-    "date": "2026-12-21T18:15:00+00:00"
+    "headline": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding'",
+    "publisher": "IGN",
+    "date": "2026-12-24T14:42:18+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Bride Reportedly Called Off Her Wedding After Discovering Her Fiancé Had Kept Another Man's Affair Secret for a Year. Even Her Decision Left Some People Questioning Her",
+    "publisher": "AOL.com",
+    "date": "2026-12-18T11:27:19+00:00"
    },
    {
     "query": "wedding Instagram trend",
