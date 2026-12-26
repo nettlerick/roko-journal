@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:32:54+00:00",
+ "generated": "2026-12-26T11:38:42+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -10107,7 +10107,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-26T08:32+00:00",
+  "generated": "2026-12-26T11:38+00:00",
   "rising_searches": {
    "date": "2026-12-21",
    "compared_with": "2026-12-14",
@@ -12400,6 +12400,32 @@
   ],
   "feed_items": [
    {
+    "url": "https://skift.com/2026/12/26/5-dilemmas-facing-luxury-hotel-companies-in-2027/",
+    "title": "5 Dilemmas Facing Luxury Hotel Companies in 2027",
+    "summary": "Luxury hotel groups want to grow without compromising their brands’ exclusivity or pricing power. The choices in 2026 on brands, ownership, revenue, and AI set up five dilemmas for 2027.",
+    "date": "2026-12-26T09:00:00+00:00",
+    "publisher": "Skift",
+    "kind": "travel"
+   },
+   {
+    "url": "https://www.herzindagi.com/fashion/tales-of-jhumkas-south-indian-temple-jhumka-designs-to-bookmark-for-wedding-season-article-1074452",
+    "title": "Tales Of Jhumkas: 5+ South Indian Temple Jhumka Designs To Bookmark For Wedding Season",
+    "summary": "Looking for wedding jhumkas? Bookmark these temple designs, with easy styling ideas for silk sarees, lehengas and bridal hairstyles.",
+    "date": "2026-12-26T01:09:00+00:00",
+    "publisher": "HerZindagi",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
+    "url": "https://www.storyboard18.com/brand-marketing/forget-the-metros-the-big-fat-indian-weddings-next-chapter-orrrr-bandra-has-competition-and-its-coming-dressed-for-a-wedding-ws-l-117519.htm",
+    "title": "Forget the Metros: The Big Fat Indian Wedding's Next Chapter ORRRR Bandra Has Competition. And It's Coming Dressed for a Wedding.",
+    "summary": "More than half the value of one platform's wedding-season fashion sales comes from Tier 2 markets and beyond, a hotel group says enquiries are growing faster outside the metros, and a jeweller says ...",
+    "date": "2026-12-25T23:31:00+00:00",
+    "publisher": "Storyboard18",
+    "kind": "news",
+    "query": "hospitality weddings"
+   },
+   {
     "url": "https://www.msn.com/en-gb/money/general/eaglescliffe-wedding-styling-firm-decorated-with-top-industry-gong/ar-AA2klmXb",
     "title": "Eaglescliffe wedding styling firm decorated with top industry gong",
     "summary": "Very Eventful, a wedding stylist and florist in Eaglescliffe, has won the 2027 Venue Stylist award at the North East and Yorkshire regional Wedding Industry Awards ...",
@@ -12505,6 +12531,15 @@
     "publisher": "The News International",
     "kind": "news",
     "query": "Instagram wedding trend"
+   },
+   {
+    "url": "https://travel.economictimes.indiatimes.com/blog/from-gccs-to-leisure-tourism-the-changing-demand-drivers-of-indian-hospitality/137040837",
+    "title": "From GCCs to leisure tourism, the changing demand drivers of Indian hospitality",
+    "summary": "The Indian hospitality market is no longer being shaped by one dominant category of traveller. The improvement in occupancy and room rates is particularly encouraging. It suggests that demand is ...",
+    "date": "2026-12-24T16:00:00+00:00",
+    "publisher": "ET TravelWorld",
+    "kind": "news",
+    "query": "hospitality weddings"
    },
    {
     "url": "https://in.eventfaqs.com/2026/12/24/indian-weddings-2026-the-year-of-bigger-experiences-smarter-spending-and-changing-celebrations/",
@@ -12891,42 +12926,6 @@
     "publisher": "The Tribune",
     "kind": "news",
     "query": "destination wedding"
-   },
-   {
-    "url": "https://sg.style.yahoo.com/woman-refuses-her-hotel-suite-140027143.html",
-    "title": "Woman Refuses to Give Up Her Hotel Suite at Destination Wedding, Leaving Couple Furious They Can't Share a Room",
-    "summary": "Destination weddings can be a lot of fun, but they take some organizing and planning, too. Weddings bring people together, but they also have the potential to start drama. This woman was invited to a ...",
-    "date": "2026-12-22T06:00:00+00:00",
-    "publisher": "Yahoo Life Singapore",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/your-money-funding-a-wedding-without-financial-stress/ar-AA2k8jfH",
-    "title": "Your Money: Funding a wedding without financial stress",
-    "summary": "Planning early, investing towards the goal and making smart choices can help families celebrate the big day without taking on years of debt or dipping into retirement savings ...",
-    "date": "2026-12-22T05:58:35+00:00",
-    "publisher": "Hindustan Times on MSN",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.traveltrendstoday.in/2nd-phdcci-wedding-tourism-summit-calls-on-the-need-for-separate-policy-simpler-mechanisms",
-    "title": "2nd PHDCCI Wedding Tourism Summit calls on the need for separate policy, simpler mechanisms",
-    "summary": "PHD Chamber of Commerce and Industry (PHDCCI), with the support of the Ministry of Tourism, Government of India at Le Méridien New Delhi, organised 2nd PHDCCI Wedding Tourism Summit & Expo. The summit ...",
-    "date": "2026-12-22T04:56:00+00:00",
-    "publisher": "Travel Trends Today",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/noor-mahal-award/ar-AA2k6SOu",
-    "title": "Noor Mahal by Marriott International, country’s first Autograph Collection hotel, wins best resort for weddings in India at Travel + Leisure India’s Best Awards 2026",
-    "summary": "The prestigious recognition reinforces the palace hotel’s positioning as a leading luxury destination for weddings and celebrations in India ...",
-    "date": "2026-12-22T04:03:14+00:00",
-    "publisher": "Press Trust of India on MSN",
-    "kind": "news",
-    "query": "hospitality weddings"
    }
   ],
   "headlines": [
@@ -12950,21 +12949,15 @@
    },
    {
     "query": "wedding trends",
-    "headline": "The 2026 wedding trends that are in—and out—this year",
-    "publisher": "Vogue Singapore",
-    "date": "2026-12-23T09:11:12+00:00"
-   },
-   {
-    "query": "wedding trends",
     "headline": "The 5 Wedding Flower Trends Florists Say Will Be Everywhere in 2027",
     "publisher": "ELLE",
     "date": "2026-12-07T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
-    "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
-    "publisher": "Vogue Arabia",
-    "date": "2026-12-17T05:48:49+00:00"
+    "headline": "The 2026 wedding trends that are in—and out—this year",
+    "publisher": "Vogue Singapore",
+    "date": "2026-12-23T09:11:12+00:00"
    },
    {
     "query": "wedding trends",
@@ -12974,15 +12967,9 @@
    },
    {
     "query": "wedding trends",
-    "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
-    "publisher": "The Irish News",
-    "date": "2026-12-05T08:00:00+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "A Shopping Director’s Wedding Essentials, From Designer Rentals to $22 Slippers",
-    "publisher": "Popsugar",
-    "date": "2026-12-22T15:45:02+00:00"
+    "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
+    "publisher": "Vogue Arabia",
+    "date": "2026-12-17T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -12992,9 +12979,21 @@
    },
    {
     "query": "wedding trends",
+    "headline": "A Shopping Director’s Wedding Essentials, From Designer Rentals to $22 Slippers",
+    "publisher": "Popsugar",
+    "date": "2026-12-22T15:45:02+00:00"
+   },
+   {
+    "query": "wedding trends",
     "headline": "This Couple's Rock and Roll Wedding Was Officiated by Feist",
     "publisher": "The Kit",
     "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
+    "publisher": "The Irish News",
+    "date": "2026-12-05T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -13040,27 +13039,21 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
-    "publisher": "Teesside Live",
-    "date": "2026-12-26T00:01:00+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
     "publisher": "Keighley News",
     "date": "2026-12-05T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
-    "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
-    "publisher": "Gedling Eye",
-    "date": "2026-12-03T08:00:00+00:00"
+    "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
+    "publisher": "Teesside Live",
+    "date": "2026-12-26T00:01:00+00:00"
    },
    {
     "query": "wedding industry",
-    "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
-    "publisher": "Telegraph and Argus",
-    "date": "2026-12-05T08:00:00+00:00"
+    "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
+    "publisher": "Gedling Eye",
+    "date": "2026-12-03T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -13073,6 +13066,12 @@
     "headline": "Historic Oakham Castle named among best wedding spots in the region",
     "publisher": "Oakham Nub News",
     "date": "2026-11-27T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
+    "publisher": "Wilts and Gloucestershire Standard",
+    "date": "2026-12-09T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -13160,33 +13159,27 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "The Wedding Sign Trend Taking Over Receptions Has a Surprisingly Complicated Backstory",
-    "publisher": "Cosmopolitan",
-    "date": "2026-12-23T15:58:36+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
     "headline": "Top 10 Trending Songs on Instagram This Week | Dec. 2nd, 2026",
     "publisher": "Metricool",
     "date": "2026-12-02T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Trending Wedding Products to Sell Online",
-    "publisher": "Shopify",
-    "date": "2026-12-02T08:00:00+00:00"
+    "headline": "The Wedding Sign Trend Taking Over Receptions Has a Surprisingly Complicated Backstory",
+    "publisher": "Cosmopolitan",
+    "date": "2026-12-23T15:58:36+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Are Theatrical Weddings the Next Big Trend? Inside Kanye West and Bianca Censori’s Creative Celebration",
+    "publisher": "Metro.Style",
+    "date": "2026-12-26T08:45:18+00:00"
    },
    {
     "query": "wedding Instagram trend",
     "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
     "publisher": "Who What Wear",
     "date": "2026-12-02T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "Are Theatrical Weddings the Next Big Trend? Inside Kanye West and Bianca Censori’s Creative Celebration",
-    "publisher": "Metro.Style",
-    "date": "2026-12-26T05:29:29+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -13217,6 +13210,12 @@
     "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
     "publisher": "Legit.ng",
     "date": "2026-12-06T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "52 Christmas Nails You’ll Want to Wear All Holiday Season Long",
+    "publisher": "Glamour",
+    "date": "2026-12-05T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
