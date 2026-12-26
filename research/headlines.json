@@ -127,21 +127,21 @@
  },
  {
   "query": "wedding industry",
-  "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
-  "publisher": "Wilts and Gloucestershire Standard",
-  "date": "2026-12-09T08:00:00+00:00"
- },
- {
-  "query": "wedding industry",
   "headline": "Historic Oakham Castle named among best wedding spots in the region",
   "publisher": "Oakham Nub News",
   "date": "2026-11-27T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
-  "headline": "Wedding planner celebrates dream come true after scooping prestigious regional award",
-  "publisher": "InYourArea",
-  "date": "2026-12-02T08:00:00+00:00"
+  "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
+  "publisher": "Wilts and Gloucestershire Standard",
+  "date": "2026-12-09T08:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
+  "publisher": "Teesside Live",
+  "date": "2026-12-26T00:01:00+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -247,12 +247,6 @@
  },
  {
   "query": "wedding Instagram trend",
-  "headline": "Everyone is filming the Big Indian Wedding. Only a few brands make it into the reel",
-  "publisher": "Storyboard18",
-  "date": "2026-12-19T06:31:02+00:00"
- },
- {
-  "query": "wedding Instagram trend",
   "headline": "Trending Wedding Products to Sell Online",
   "publisher": "Shopify",
   "date": "2026-12-02T08:00:00+00:00"
@@ -286,6 +280,12 @@
   "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
   "publisher": "Legit.ng",
   "date": "2026-12-06T08:00:00+00:00"
+ },
+ {
+  "query": "wedding Instagram trend",
+  "headline": "52 Christmas Nails You’ll Want to Wear All Holiday Season Long",
+  "publisher": "Glamour",
+  "date": "2026-12-05T08:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -403,9 +403,9 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Ceredigion hotel wins wedding venue award",
-  "publisher": "Cambrian News",
-  "date": "2026-11-26T08:00:00+00:00"
+  "headline": "Historic wedding venue wins prestigious Welsh award for second year running",
+  "publisher": "South Wales Argus",
+  "date": "2026-11-30T13:00:00+00:00"
  },
  {
   "query": "luxury wedding venue opening",
@@ -421,87 +421,15 @@
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Historic wedding venue wins prestigious Welsh award for second year running",
-  "publisher": "South Wales Argus",
-  "date": "2026-11-30T13:00:00+00:00"
+  "headline": "Ceredigion hotel wins wedding venue award",
+  "publisher": "Cambrian News",
+  "date": "2026-11-26T08:00:00+00:00"
  },
  {
   "query": "luxury wedding venue opening",
   "headline": "Six new UK attractions have been named the best in the world for 2026",
   "publisher": "Time Out Worldwide",
   "date": "2026-12-22T09:14:09+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-  "publisher": "SquareMeal",
-  "date": "2026-11-30T08:00:00+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
-  "publisher": "Vogue",
-  "date": "2026-12-05T08:00:00+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "The 2026 wedding trends that are in—and out—this year",
-  "publisher": "Vogue Singapore",
-  "date": "2026-12-23T09:11:12+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "How to Host a Destination Wedding That Everyone Will Enjoy",
-  "publisher": "The New York Times",
-  "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "The Wedding Sign Trend Taking Over Receptions Has a Surprisingly Complicated Backstory",
-  "publisher": "Cosmopolitan",
-  "date": "2026-12-23T15:58:36+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "This Art Historian Bride Said “I Do” To The (Pink) Bralette Trend",
-  "publisher": "British Vogue",
-  "date": "2026-12-18T14:53:35+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "Vows of Change",
-  "publisher": "The New Indian Express",
-  "date": "2026-12-20T00:34:00+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "No one is telling India’s rich what to spend on weddings. But must they be so vulgar?",
-  "publisher": "ThePrint",
-  "date": "2026-12-17T09:52:15+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "Rs 41 Lakh On A Wedding? Why Indian Households Spend Nearly A Year's Income On One Event",
-  "publisher": "NDTV Profit",
-  "date": "2026-12-10T08:00:00+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "Destination weddings reincarnate as wellness retreats",
-  "publisher": "The Financial Express",
-  "date": "2026-12-19T17:09:05+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "Hobby Hubs On the Rise as a New Travel Trend",
-  "publisher": "Travel Pulse",
-  "date": "2026-12-24T12:00:00+00:00"
- },
- {
-  "query": "destination wedding trend",
-  "headline": "23 Best Dress Brands To Know For Every Occasion in 2026",
-  "publisher": "ELLE",
-  "date": "2026-12-08T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -514,6 +442,12 @@
   "headline": "From wedding aisle to lunchtime table: Willington Hall is opening its doors to a new generation of guests",
   "publisher": "About Manchester",
   "date": "2026-12-16T10:32:17+00:00"
+ },
+ {
+  "query": "wedding venue hotel opening",
+  "headline": "Stonehenge to hold weddings inside stone circle from 2027",
+  "publisher": "BBC",
+  "date": "2026-12-07T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -565,12 +499,6 @@
  },
  {
   "query": "wedding venue hotel opening",
-  "headline": "The best five-star hotels in London",
-  "publisher": "Luxury London",
-  "date": "2026-12-15T08:00:00+00:00"
- },
- {
-  "query": "wedding venue hotel opening",
   "headline": "Andy and Kim Murray opens doors to their luxury Scottish hotel in new TV series tonight",
   "publisher": "ScottishNews.com",
   "date": "2026-12-06T08:00:00+00:00"
@@ -607,15 +535,15 @@
  },
  {
   "query": "events industry UK",
-  "headline": "What Can Event Organisers Learn from an Event That Has Lasted 250 Years?",
-  "publisher": "Event Industry News",
-  "date": "2026-12-08T12:32:10+00:00"
- },
- {
-  "query": "events industry UK",
   "headline": "Events industry must challenge convention in 2027, predicts Lemon Lane",
   "publisher": "Conference News",
   "date": "2026-12-21T11:13:37+00:00"
+ },
+ {
+  "query": "events industry UK",
+  "headline": "What Can Event Organisers Learn from an Event That Has Lasted 250 Years?",
+  "publisher": "Event Industry News",
+  "date": "2026-12-08T12:32:10+00:00"
  },
  {
   "query": "events industry UK",
@@ -643,9 +571,9 @@
  },
  {
   "query": "events industry UK",
-  "headline": "Continued growth at Liverpool Experience Campus",
-  "publisher": "Liverpool Express",
-  "date": "2026-12-21T08:58:28+00:00"
+  "headline": "NGR Group launches North American/EMEA business events community",
+  "publisher": "Conference & Meetings World",
+  "date": "2026-12-01T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -679,6 +607,12 @@
  },
  {
   "query": "wedding survey UK",
+  "headline": "Estate agents want AI to cut admin, not make decisions, Reapit finds",
+  "publisher": "Business Matters",
+  "date": "2026-12-21T09:46:48+00:00"
+ },
+ {
+  "query": "wedding survey UK",
   "headline": "Care Dorset survey finds 92 per cent of users positive about its services",
   "publisher": "Dorset Echo",
   "date": "2026-12-07T08:00:00+00:00"
@@ -709,21 +643,9 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "Vogue Retail: Bridal. 22 Wedding Must-Haves For All Brides-to-Be",
-  "publisher": "British Vogue",
-  "date": "2026-12-15T08:35:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Katrina Kaif plants a sweet kiss on Vicky Kaushal as they celebrate fifth wedding anniversary",
-  "publisher": "Lokmat",
-  "date": "2026-12-09T08:00:00+00:00"
- },
- {
-  "query": "wedding costs",
-  "headline": "Weight-loss jabs increase wedding dress alteration costs, West Midlands bridal businesses say",
-  "publisher": "BBC",
-  "date": "2026-12-19T07:14:26+00:00"
+  "headline": "Survey launched to make Bardiya free from child marriage",
+  "publisher": "The Rising Nepal",
+  "date": "2026-12-25T03:19:45+00:00"
  },
  {
   "query": "wedding costs",
@@ -736,6 +658,12 @@
   "headline": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
   "publisher": "Livemint",
   "date": "2026-12-11T08:00:00+00:00"
+ },
+ {
+  "query": "wedding costs",
+  "headline": "Cheshire businesswoman launches global wedding planning platform - follows £100k investment",
+  "publisher": "Insider Media Ltd",
+  "date": "2026-12-10T07:04:47+00:00"
  },
  {
   "query": "wedding costs",
