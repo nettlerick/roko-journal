@@ -72,7 +72,56 @@
  "series": "Journal",
  "date": "2026-12-26T02:05",
  "updated": "2026-12-26T02:05",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: AlexBoston1, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Rose_Foil_Invitation.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/how-to-write-your-wedding-guest-list/cover.webp",
+   "width": 1827,
+   "height": 1027,
+   "alt": "Wedding invitations and stationery",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@369e12ee2391b66a1e43e24d314d5f2933bfbea3/media/how-to-write-your-wedding-guest-list/cover.webp"
+  },
+  {
+   "credit": "Photo: Michael Gaylard from Horsham, UK, CC BY 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Formal_Dining_Hall_with_Floral_Centrepiece_and_Stag_Head_Decorations_(55255555612).jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "file": "media/how-to-write-your-wedding-guest-list/1.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Wide shot of a grand circular dining hall with long curved tables set for a banquet under a high domed ceiling.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@369e12ee2391b66a1e43e24d314d5f2933bfbea3/media/how-to-write-your-wedding-guest-list/1.webp"
+  },
+  {
+   "credit": "Photo: Ordovicianbeachresort, CC0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Ordovician_Beach_Resort_-_Aerial_View_-_Isla_Grande_Panama.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "file": "media/how-to-write-your-wedding-guest-list/2.webp",
+   "width": 1600,
+   "height": 900,
+   "alt": "Aerial view of a coastal resort with blue-roofed buildings, a pier, and turquoise water surrounding a lush island.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@369e12ee2391b66a1e43e24d314d5f2933bfbea3/media/how-to-write-your-wedding-guest-list/2.webp"
+  },
+  {
+   "credit": "Photo: Ordovicianbeachresort, CC0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Ordovician_Beach_Resort_-_Private_Beach_and_Breakwater_-_Isla_Grande_Panama.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "file": "media/how-to-write-your-wedding-guest-list/3.webp",
+   "width": 1600,
+   "height": 1200,
+   "alt": "Aerial view of a coastal resort with blue-roofed villas, a sandy beach area protected by a rock breakwater, and clear water.",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@369e12ee2391b66a1e43e24d314d5f2933bfbea3/media/how-to-write-your-wedding-guest-list/3.webp"
+  }
+ ],
  "categories": [
   "wedding-planning"
  ]
