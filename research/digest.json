@@ -1,6 +1,15 @@
 {
- "generated": "2026-12-27T08:42+00:00",
+ "generated": "2026-12-27T11:45+00:00",
  "feed_items": [
+  {
+   "url": "https://www.msn.com/en-in/money/general/radisson-sharpens-india-focus-on-weddings-mice-sees-india-among-top-global-feeder-mkts-executive/ar-AA2kpd2f",
+   "title": "Radisson sharpens India focus on weddings, MICE; sees India among top global feeder mkts: Executive",
+   "summary": "New Delhi, Dec 27 (PTI) Global hospitality major Radisson Hotel Group is sharpening its India strategy with a greater focus on weddings and meetings, incentives, conferences and exhibitions (MICE), wh ...",
+   "date": "2026-12-27T03:10:00+00:00",
+   "publisher": "Press Trust of India on MSN",
+   "kind": "news",
+   "query": "hospitality weddings"
+  },
   {
    "url": "https://www.bostonherald.com/2026/12/27/budget-friendly-wedding-planning-pointers/",
    "title": "Budget-friendly wedding planning pointers",
@@ -1760,15 +1769,6 @@
    "publisher": "Daily Record on MSN",
    "kind": "news",
    "query": "wedding venue opening hotel"
-  },
-  {
-   "url": "https://fleetworld.co.uk/geotab-returns-as-headline-sponsor-of-the-2027-great-british-fleet-event/",
-   "title": "Geotab returns as headline sponsor of the 2027 Great British Fleet Event",
-   "summary": "Global telematics and connected-vehicle specialist Geotab will return as a headline sponsor of the 2027 Great British Fleet Event, where attendees can explore connected-vehicle data, AI insights and ...",
-   "date": "2026-12-17T01:37:00+00:00",
-   "publisher": "Fleet World",
-   "kind": "news",
-   "query": "events industry UK"
   }
  ],
  "rising_searches": {
@@ -4054,6 +4054,12 @@
   },
   {
    "query": "wedding trends",
+   "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+   "publisher": "SquareMeal",
+   "date": "2026-11-30T08:00:00+00:00"
+  },
+  {
+   "query": "wedding trends",
    "headline": "Striking a ‘Tre Corde’ with Northern Ireland wedding trends",
    "publisher": "Belfast News Letter",
    "date": "2026-12-22T15:33:00+00:00"
@@ -4084,6 +4090,12 @@
   },
   {
    "query": "wedding trends",
+   "headline": "A Shopping Director’s Wedding Essentials, From Designer Rentals to $22 Slippers",
+   "publisher": "Popsugar",
+   "date": "2026-12-22T15:45:02+00:00"
+  },
+  {
+   "query": "wedding trends",
    "headline": "This Couple's Rock and Roll Wedding Was Officiated by Feist",
    "publisher": "The Kit",
    "date": "2026-11-30T08:00:00+00:00"
@@ -4107,18 +4119,6 @@
    "date": "2026-12-03T13:41:26+00:00"
   },
   {
-   "query": "wedding trends",
-   "headline": "8 Unexpected Wedding Food Ideas That Your Guests Will Love",
-   "publisher": "Washingtonian",
-   "date": "2026-12-23T18:40:37+00:00"
-  },
-  {
-   "query": "wedding trends",
-   "headline": "How a Wedding Coordinator Can Take the Stress Out of a D.I.Y. Wedding",
-   "publisher": "The New York Times",
-   "date": "2026-12-10T08:00:00+00:00"
-  },
-  {
    "query": "wedding industry",
    "headline": "Cornwall cake designer wins prestigious regional wedding industry award",
    "publisher": "Cornwall's Rewind Radio",
@@ -4126,15 +4126,15 @@
   },
   {
    "query": "wedding industry",
-   "headline": "Birmingham bride says disabled people lack representation in weddings",
-   "publisher": "BBC",
-   "date": "2026-11-29T08:00:00+00:00"
-  },
-  {
-   "query": "wedding industry",
    "headline": "Peterborough dog wedding chaperone wins at the wedding industry awards",
    "publisher": "Peterborough Telegraph",
    "date": "2026-11-30T12:45:00+00:00"
+  },
+  {
+   "query": "wedding industry",
+   "headline": "Birmingham bride says disabled people lack representation in weddings",
+   "publisher": "BBC",
+   "date": "2026-11-29T08:00:00+00:00"
   },
   {
    "query": "wedding industry",
@@ -4150,21 +4150,15 @@
   },
   {
    "query": "wedding industry",
-   "headline": "Yeovil wedding planner wins South West award after bold rebrand",
-   "publisher": "Somerset County Gazette",
-   "date": "2026-12-10T08:00:00+00:00"
-  },
-  {
-   "query": "wedding industry",
    "headline": "Wedding content creator highly commended in two award categories",
    "publisher": "Basingstoke Gazette",
    "date": "2026-11-30T08:00:00+00:00"
   },
   {
    "query": "wedding industry",
-   "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
-   "publisher": "Teesside Live",
-   "date": "2026-12-26T00:01:00+00:00"
+   "headline": "Yeovil wedding planner wins South West award after bold rebrand",
+   "publisher": "Somerset County Gazette",
+   "date": "2026-12-10T08:00:00+00:00"
   },
   {
    "query": "wedding industry",
@@ -4174,21 +4168,27 @@
   },
   {
    "query": "wedding industry",
+   "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
+   "publisher": "Teesside Live",
+   "date": "2026-12-26T00:01:00+00:00"
+  },
+  {
+   "query": "wedding industry",
    "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
    "publisher": "Gedling Eye",
    "date": "2026-12-03T08:00:00+00:00"
   },
   {
    "query": "wedding industry",
-   "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
-   "publisher": "Wilts and Gloucestershire Standard",
-   "date": "2026-12-09T08:00:00+00:00"
+   "headline": "Bournemouth bridal boutique named among the best in the south west",
+   "publisher": "Bournemouth Echo",
+   "date": "2026-12-10T08:00:00+00:00"
   },
   {
    "query": "wedding industry",
-   "headline": "Wedding planner celebrates dream come true after scooping prestigious regional award",
-   "publisher": "InYourArea",
-   "date": "2026-12-02T08:00:00+00:00"
+   "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
+   "publisher": "Wilts and Gloucestershire Standard",
+   "date": "2026-12-09T08:00:00+00:00"
   },
   {
    "query": "viral wedding TikTok",
@@ -4207,12 +4207,6 @@
    "headline": "The Holiday cottage wedding cake made in Norfolk is online hit",
    "publisher": "BBC",
    "date": "2026-12-22T08:33:46+00:00"
-  },
-  {
-   "query": "viral wedding TikTok",
-   "headline": "This 5-Minute ‘Bridal Arms’ Workout Has Millions of Views—I Tried It for 10 Days",
-   "publisher": "The Everygirl",
-   "date": "2026-12-22T17:10:48+00:00"
   },
   {
    "query": "viral wedding TikTok",
@@ -4258,9 +4252,15 @@
   },
   {
    "query": "viral wedding TikTok",
-   "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
-   "publisher": "Who What Wear",
-   "date": "2026-12-04T08:00:00+00:00"
+   "headline": "Best and Worst Viral Social Media Moments of 2026",
+   "publisher": "The Hollywood Reporter",
+   "date": "2026-12-21T18:15:00+00:00"
+  },
+  {
+   "query": "viral wedding TikTok",
+   "headline": "Inside the Nobu Los Cabos Wedding of Kamil Hage and Dr. Nikita Shams",
+   "publisher": "The Ritz Herald",
+   "date": "2026-12-23T19:56:52+00:00"
   },
   {
    "query": "wedding Instagram trend",
@@ -4312,6 +4312,12 @@
   },
   {
    "query": "wedding Instagram trend",
+   "headline": "25 Handbag Brands We'll Be Carrying In 2027",
+   "publisher": "ELLE",
+   "date": "2026-12-17T08:00:00+00:00"
+  },
+  {
+   "query": "wedding Instagram trend",
    "headline": "Caviar bar, beige dress code: Kanye West and Bianca Censori’s wedding",
    "publisher": "Kursiv Media",
    "date": "2026-12-23T20:11:37+00:00"
@@ -4327,12 +4333,6 @@
    "headline": "Australian couple go viral after wedding on cable car roof",
    "publisher": "The Indian Express",
    "date": "2026-11-29T08:00:00+00:00"
-  },
-  {
-   "query": "wedding Instagram trend",
-   "headline": "11 Best Frosty Winter Nail Designs To Elevate Your December Manicure, From 'Snow Chrome' To 'Cranberry Red'",
-   "publisher": "ELLE",
-   "date": "2026-12-04T08:00:00+00:00"
   },
   {
    "query": "Pinterest wedding trends",
@@ -4414,12 +4414,6 @@
   },
   {
    "query": "luxury wedding venue opening",
-   "headline": "Stonehenge to Become a Luxury Wedding Venue",
-   "publisher": "The Wild Hunt",
-   "date": "2026-12-16T20:00:27+00:00"
-  },
-  {
-   "query": "luxury wedding venue opening",
    "headline": "Stonehenge to hold weddings inside stone circle from 2027",
    "publisher": "BBC",
    "date": "2026-12-07T08:00:00+00:00"
@@ -4477,6 +4471,12 @@
    "headline": "Vogue Retail: Bridal. 22 Wedding Must-Haves For All Brides-to-Be",
    "publisher": "British Vogue",
    "date": "2026-12-15T08:00:00+00:00"
+  },
+  {
+   "query": "luxury wedding venue opening",
+   "headline": "Stonehenge to Allow Couples to Marry at Iconic Landmark for First Time in 5,000 Years",
+   "publisher": "People.com",
+   "date": "2026-12-07T08:00:00+00:00"
   },
   {
    "query": "destination wedding trend",
@@ -4650,7 +4650,7 @@
    "query": "events industry UK",
    "headline": "What Can Event Organisers Learn from an Event That Has Lasted 250 Years?",
    "publisher": "Event Industry News",
-   "date": "2026-12-08T08:00:00+00:00"
+   "date": "2026-12-08T12:32:10+00:00"
   },
   {
    "query": "events industry UK",
@@ -4714,15 +4714,15 @@
   },
   {
    "query": "wedding survey UK",
-   "headline": "A Grade-II-listed Victorian home, with two acres of idyllic grounds, is perfect for a Cotswolds wedding",
-   "publisher": "Country Life",
-   "date": "2026-12-22T09:00:00+00:00"
+   "headline": "Family's fight for justice after UK man dies during his wedding in Pakistan | ITV News Granada",
+   "publisher": "ITVX",
+   "date": "2026-12-22T08:46:11+00:00"
   },
   {
    "query": "wedding survey UK",
-   "headline": "Family's fight for justice after UK man dies during his wedding in Pakistan",
-   "publisher": "ITVX",
-   "date": "2026-12-22T08:46:11+00:00"
+   "headline": "A Grade-II-listed Victorian home, with two acres of idyllic grounds, is perfect for a Cotswolds wedding",
+   "publisher": "Country Life",
+   "date": "2026-12-22T09:00:00+00:00"
   },
   {
    "query": "wedding survey UK",
@@ -4750,12 +4750,6 @@
   },
   {
    "query": "wedding survey UK",
-   "headline": "Vogue Retail: Bridal. 22 Wedding Must-Haves For All Brides-to-Be",
-   "publisher": "British Vogue",
-   "date": "2026-12-15T08:00:00+00:00"
-  },
-  {
-   "query": "wedding survey UK",
    "headline": "Katrina Kaif plants a sweet kiss on Vicky Kaushal as they celebrate fifth wedding anniversary",
    "publisher": "Lokmat",
    "date": "2026-12-09T08:00:00+00:00"
@@ -4765,6 +4759,12 @@
    "headline": "Here's the average cost of a wedding in all 50 states",
    "publisher": "CNBC",
    "date": "2026-12-17T08:00:00+00:00"
+  },
+  {
+   "query": "wedding costs",
+   "headline": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
+   "publisher": "Livemint",
+   "date": "2026-12-11T08:00:00+00:00"
   }
  ],
  "page_changes": [
