@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:42:55+00:00",
+ "generated": "2026-12-27T11:45:17+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -10269,7 +10269,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-27T08:42+00:00",
+  "generated": "2026-12-27T11:45+00:00",
   "rising_searches": {
    "date": "2026-12-21",
    "compared_with": "2026-12-14",
@@ -12562,6 +12562,15 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.msn.com/en-in/money/general/radisson-sharpens-india-focus-on-weddings-mice-sees-india-among-top-global-feeder-mkts-executive/ar-AA2kpd2f",
+    "title": "Radisson sharpens India focus on weddings, MICE; sees India among top global feeder mkts: Executive",
+    "summary": "New Delhi, Dec 27 (PTI) Global hospitality major Radisson Hotel Group is sharpening its India strategy with a greater focus on weddings and meetings, incentives, conferences and exhibitions (MICE), wh ...",
+    "date": "2026-12-27T03:10:00+00:00",
+    "publisher": "Press Trust of India on MSN",
+    "kind": "news",
+    "query": "hospitality weddings"
+   },
+   {
     "url": "https://www.bostonherald.com/2026/12/27/budget-friendly-wedding-planning-pointers/",
     "title": "Budget-friendly wedding planning pointers",
     "summary": "Couples need not abandon their idea of the perfect wedding, particularly if they take note of some budget-friendly planning pointers that can help them save money.",
@@ -13081,15 +13090,6 @@
     "publisher": "Lokmat Times",
     "kind": "news",
     "query": "destination wedding trend"
-   },
-   {
-    "url": "https://www.tribuneindia.com/news/business/destination-weddings-in-india-to-become-rs-4-1-lakh-crore-market-by-2035-report/",
-    "title": "Destination weddings in India to become Rs 4.1 lakh crore market by 2035: Report",
-    "summary": "Indias destination wedding market is projected to grow from approximately Rs 1.84 lakh crore (USD 19.8 billion) in 2026 to Rs 4.12 lakh crore (USD 44.4 billion) by 2035, as weddings increasingly ...",
-    "date": "2026-12-22T22:37:00+00:00",
-    "publisher": "The Tribune",
-    "kind": "news",
-    "query": "destination wedding"
    }
   ],
   "headlines": [
@@ -13098,6 +13098,12 @@
     "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
     "publisher": "Vogue",
     "date": "2026-12-05T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -13131,6 +13137,12 @@
    },
    {
     "query": "wedding trends",
+    "headline": "A Shopping Director’s Wedding Essentials, From Designer Rentals to $22 Slippers",
+    "publisher": "Popsugar",
+    "date": "2026-12-22T15:45:02+00:00"
+   },
+   {
+    "query": "wedding trends",
     "headline": "This Couple's Rock and Roll Wedding Was Officiated by Feist",
     "publisher": "The Kit",
     "date": "2026-11-30T08:00:00+00:00"
@@ -13154,18 +13166,6 @@
     "date": "2026-12-03T13:41:26+00:00"
    },
    {
-    "query": "wedding trends",
-    "headline": "8 Unexpected Wedding Food Ideas That Your Guests Will Love",
-    "publisher": "Washingtonian",
-    "date": "2026-12-23T18:40:37+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "How a Wedding Coordinator Can Take the Stress Out of a D.I.Y. Wedding",
-    "publisher": "The New York Times",
-    "date": "2026-12-10T08:00:00+00:00"
-   },
-   {
     "query": "wedding industry",
     "headline": "Cornwall cake designer wins prestigious regional wedding industry award",
     "publisher": "Cornwall's Rewind Radio",
@@ -13173,15 +13173,15 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Birmingham bride says disabled people lack representation in weddings",
-    "publisher": "BBC",
-    "date": "2026-11-29T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Peterborough dog wedding chaperone wins at the wedding industry awards",
     "publisher": "Peterborough Telegraph",
     "date": "2026-11-30T12:45:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Birmingham bride says disabled people lack representation in weddings",
+    "publisher": "BBC",
+    "date": "2026-11-29T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -13197,21 +13197,15 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Yeovil wedding planner wins South West award after bold rebrand",
-    "publisher": "Somerset County Gazette",
-    "date": "2026-12-10T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Wedding content creator highly commended in two award categories",
     "publisher": "Basingstoke Gazette",
     "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
-    "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
-    "publisher": "Teesside Live",
-    "date": "2026-12-26T00:01:00+00:00"
+    "headline": "Yeovil wedding planner wins South West award after bold rebrand",
+    "publisher": "Somerset County Gazette",
+    "date": "2026-12-10T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -13221,21 +13215,27 @@
    },
    {
     "query": "wedding industry",
+    "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
+    "publisher": "Teesside Live",
+    "date": "2026-12-26T00:01:00+00:00"
+   },
+   {
+    "query": "wedding industry",
     "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
     "publisher": "Gedling Eye",
     "date": "2026-12-03T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
-    "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
-    "publisher": "Wilts and Gloucestershire Standard",
-    "date": "2026-12-09T08:00:00+00:00"
+    "headline": "Bournemouth bridal boutique named among the best in the south west",
+    "publisher": "Bournemouth Echo",
+    "date": "2026-12-10T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
-    "headline": "Wedding planner celebrates dream come true after scooping prestigious regional award",
-    "publisher": "InYourArea",
-    "date": "2026-12-02T08:00:00+00:00"
+    "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
+    "publisher": "Wilts and Gloucestershire Standard",
+    "date": "2026-12-09T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -13254,12 +13254,6 @@
     "headline": "The Holiday cottage wedding cake made in Norfolk is online hit",
     "publisher": "BBC",
     "date": "2026-12-22T08:33:46+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "This 5-Minute ‘Bridal Arms’ Workout Has Millions of Views—I Tried It for 10 Days",
-    "publisher": "The Everygirl",
-    "date": "2026-12-22T17:10:48+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -13305,9 +13299,15 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
-    "publisher": "Who What Wear",
-    "date": "2026-12-04T08:00:00+00:00"
+    "headline": "Best and Worst Viral Social Media Moments of 2026",
+    "publisher": "The Hollywood Reporter",
+    "date": "2026-12-21T18:15:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Inside the Nobu Los Cabos Wedding of Kamil Hage and Dr. Nikita Shams",
+    "publisher": "The Ritz Herald",
+    "date": "2026-12-23T19:56:52+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -13359,6 +13359,12 @@
    },
    {
     "query": "wedding Instagram trend",
+    "headline": "25 Handbag Brands We'll Be Carrying In 2027",
+    "publisher": "ELLE",
+    "date": "2026-12-17T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
     "headline": "Caviar bar, beige dress code: Kanye West and Bianca Censori’s wedding",
     "publisher": "Kursiv Media",
     "date": "2026-12-23T20:11:37+00:00"
@@ -13374,12 +13380,6 @@
     "headline": "Australian couple go viral after wedding on cable car roof",
     "publisher": "The Indian Express",
     "date": "2026-11-29T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "11 Best Frosty Winter Nail Designs To Elevate Your December Manicure, From 'Snow Chrome' To 'Cranberry Red'",
-    "publisher": "ELLE",
-    "date": "2026-12-04T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
