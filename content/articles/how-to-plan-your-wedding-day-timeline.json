@@ -59,7 +59,56 @@
  "series": "Journal",
  "date": "2026-12-27T02:03",
  "updated": "2026-12-27T02:03",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: vallgall, CC BY-SA 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:The_wine_glasses_-_Flickr_-_vallgall.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "file": "media/how-to-plan-your-wedding-day-timeline/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Drinks served at a table",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@85b349e3781216c064d05def570186d1ff465bba/media/how-to-plan-your-wedding-day-timeline/cover.webp"
+  },
+  {
+   "credit": "Photo: www.Pixel.la Free Stock Photos, CC0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "file": "media/how-to-plan-your-wedding-day-timeline/1.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Notebook and pen on a planning desk",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@85b349e3781216c064d05def570186d1ff465bba/media/how-to-plan-your-wedding-day-timeline/1.webp"
+  },
+  {
+   "credit": "Photo: Ezaproszeniaslubne, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Wedding_Invitations.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/how-to-plan-your-wedding-day-timeline/2.webp",
+   "width": 1600,
+   "height": 1303,
+   "alt": "Wedding invitations and stationery",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@85b349e3781216c064d05def570186d1ff465bba/media/how-to-plan-your-wedding-day-timeline/2.webp"
+  },
+  {
+   "credit": "Photo: Roger McLassus ( User:Roger McLassus ), CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:2006-01-21_Ring_of_love.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "file": "media/how-to-plan-your-wedding-day-timeline/3.webp",
+   "width": 1600,
+   "height": 918,
+   "alt": "Wedding rings",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@85b349e3781216c064d05def570186d1ff465bba/media/how-to-plan-your-wedding-day-timeline/3.webp"
+  }
+ ],
  "categories": [
   "wedding-planning"
  ]
