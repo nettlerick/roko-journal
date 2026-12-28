@@ -62,5 +62,12 @@
    "writer skipped: The provided material is insufficient to write a 1,700-word guide about getting married in Greece for a global audience. Material [0] only details legal documentation for British citizens, while Material [1] and [2] concern unrelated locations (Santa Barbara and Dubai). There is no material covering Greek geography, venues, costs, or traditions, which are necessary to meet the 'useful on its own' and 'specific beats general' editorial standards without fabricating facts."
   ],
   "count": 1
+ },
+ "how-to-plan-a-wedding-in-six-months": {
+  "date": "2026-12-28T02:09+00:00",
+  "errors": [
+   "generic opening: start with something specific"
+  ],
+  "count": 1
  }
 }
