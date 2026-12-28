@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:07+00:00",
+ "generated": "2026-12-28T09:41+00:00",
  "feed_items": [
   {
    "url": "https://www.tatler.com/gallery/chelsea-arts-club-ball-greatest-new-years-eve-fancy-dress-party",
@@ -16,6 +16,15 @@
    "date": "2026-12-28T00:01:00+00:00",
    "publisher": "Tatler",
    "kind": "luxury"
+  },
+  {
+   "url": "https://www.newsday.com/lifestyle/fashion-and-shopping/long-island-wedding-costs-2026-pzxstyo2",
+   "title": "How much I spent on my 2026 Long Island wedding, plus 4 other couples' costs",
+   "summary": "The average wedding on Long Island is estimated to cost close to $85,000, significantly exceeding last year's average of $70,000.",
+   "date": "2026-12-27T18:00:00+00:00",
+   "publisher": "Newsday",
+   "kind": "news",
+   "query": "wedding guests cost"
   },
   {
    "url": "https://www.news.com.au/lifestyle/relationships/marriage/aussie-couples-ditch-12month-wedding-rush-for-long-engagements-amid-rising-living-costs/news-story/c64ac83cba0cc6a7fa090290ce54e4de",
@@ -1758,15 +1767,6 @@
    "date": "2026-12-17T12:43:51+00:00",
    "publisher": "Hospitality Net",
    "kind": "travel"
-  },
-  {
-   "url": "https://www.cnbc.com/select/average-cost-of-a-wedding/",
-   "title": "Here's the average cost of a wedding in all 50 states",
-   "summary": "According to data from The Knot, New Jersey is the most expensive state to have a wedding while Alaska is the cheapest.",
-   "date": "2026-12-17T10:41:00+00:00",
-   "publisher": "CNBC",
-   "kind": "news",
-   "query": "wedding guests cost"
   }
  ],
  "rising_searches": {
@@ -3846,9 +3846,9 @@
   },
   {
    "query": "viral wedding TikTok",
-   "headline": "The Holiday cottage wedding cake made in Norfolk is online hit",
-   "publisher": "BBC",
-   "date": "2026-12-22T08:33:46+00:00"
+   "headline": "Delaware Wedding Venue Sues Newlyweds for Defamation Over Viral TikTok Videos",
+   "publisher": "Law Commentary",
+   "date": "2026-12-27T17:54:00+00:00"
   },
   {
    "query": "viral wedding TikTok",
@@ -3861,6 +3861,12 @@
    "headline": "‘Hard watch’: Groom’s wild wedding act stuns",
    "publisher": "News.com.au",
    "date": "2026-12-21T02:30:31+00:00"
+  },
+  {
+   "query": "viral wedding TikTok",
+   "headline": "Harpist Goes Viral After Wedding Officiant Tells Her She Can't Do The Very Thing She's There To Do",
+   "publisher": "Yahoo News Singapore",
+   "date": "2026-12-21T16:59:10+00:00"
   },
   {
    "query": "viral wedding TikTok",
@@ -3891,12 +3897,6 @@
    "headline": "Woman Discovers Wedding Crashers Showed Up At Her Reception. Then They Send Her A Handwritten Note—And Unexpected Gift",
    "publisher": "BroBible",
    "date": "2026-12-02T21:00:31+00:00"
-  },
-  {
-   "query": "viral wedding TikTok",
-   "headline": "Best and Worst Viral Social Media Moments of 2026",
-   "publisher": "The Hollywood Reporter",
-   "date": "2026-12-21T18:15:00+00:00"
   },
   {
    "query": "viral wedding TikTok",
@@ -3936,21 +3936,15 @@
   },
   {
    "query": "wedding Instagram trend",
-   "headline": "Everyone is filming the Big Indian Wedding. Only a few brands make it into the reel",
-   "publisher": "Storyboard18",
-   "date": "2026-12-19T06:31:02+00:00"
+   "headline": "Instagram Hashtags: How to Use Hashtags in 2027",
+   "publisher": "Shopify",
+   "date": "2026-12-15T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
    "headline": "Are Theatrical Weddings the Next Big Trend? Inside Kanye West and Bianca Censori’s Creative Celebration",
    "publisher": "Metro.Style",
    "date": "2026-12-26T15:34:45+00:00"
-  },
-  {
-   "query": "wedding Instagram trend",
-   "headline": "Trending Wedding Products to Sell Online",
-   "publisher": "Shopify",
-   "date": "2026-12-02T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
@@ -3966,15 +3960,21 @@
   },
   {
    "query": "wedding Instagram trend",
-   "headline": "25 Handbag Brands We'll Be Carrying In 2027",
+   "headline": "23 Best Dress Brands To Know For Every Occasion in 2026",
    "publisher": "ELLE",
-   "date": "2026-12-17T08:00:00+00:00"
+   "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
    "headline": "I’m getting married.",
    "publisher": "The Up and Up | Rachel Janfaza",
    "date": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "query": "wedding Instagram trend",
+   "headline": "Australian couple go viral after wedding on cable car roof",
+   "publisher": "The Indian Express",
+   "date": "2026-11-29T08:00:00+00:00"
   },
   {
    "query": "Pinterest wedding trends",
@@ -3990,14 +3990,14 @@
   },
   {
    "query": "Pinterest wedding trends",
-   "headline": "Pinterest Predicts 2027",
-   "publisher": "Pinterest Newsroom",
+   "headline": "Pinterest Predicts 2027: Top Beauty & Nail Trends",
+   "publisher": "Professional Beauty",
    "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "query": "Pinterest wedding trends",
-   "headline": "Pinterest Predicts 2027: Top Beauty & Nail Trends",
-   "publisher": "Professional Beauty",
+   "headline": "Pinterest Predicts 2027",
+   "publisher": "Pinterest Newsroom",
    "date": "2026-12-08T08:00:00+00:00"
   },
   {
@@ -4020,15 +4020,15 @@
   },
   {
    "query": "Pinterest wedding trends",
-   "headline": "Pinterest Trends Report 2027: Maximalist Looks, Feathered Friends",
-   "publisher": "nationaljeweler.com",
-   "date": "2026-12-17T19:03:57+00:00"
-  },
-  {
-   "query": "Pinterest wedding trends",
    "headline": "Pinterest Just Revealed Its 2027 Trend Forecast—and Apparently, the Older Your Home Looks, the Better",
    "publisher": "Real Simple",
    "date": "2026-12-08T08:00:00+00:00"
+  },
+  {
+   "query": "Pinterest wedding trends",
+   "headline": "Pinterest Trends Report 2027: Maximalist Looks, Feathered Friends",
+   "publisher": "nationaljeweler.com",
+   "date": "2026-12-17T08:00:00+00:00"
   },
   {
    "query": "Pinterest wedding trends",
@@ -4038,21 +4038,21 @@
   },
   {
    "query": "Pinterest wedding trends",
+   "headline": "From pigeons to cyber grime: These are the lifestyle trends that you will see in 2027",
+   "publisher": "AOL.co.uk",
+   "date": "2026-12-28T06:00:00+00:00"
+  },
+  {
+   "query": "Pinterest wedding trends",
    "headline": "Charity Lawson’s Wedding Style",
    "publisher": "The New York Times",
    "date": "2026-12-08T08:00:00+00:00"
   },
   {
-   "query": "Pinterest wedding trends",
-   "headline": "Pinterest Says We’re About to Decorate Like We Live in Palaces and Ancient Cities (I’m Not Mad About It)",
-   "publisher": "Apartment Therapy",
-   "date": "2026-12-08T08:00:00+00:00"
-  },
-  {
    "query": "luxury wedding venue opening",
-   "headline": "Best wedding venues in Leeds: 10 must-see venues for every kind of celebration",
+   "headline": "Best wedding venues in West Sussex: 19 fairytale settings",
    "publisher": "SquareMeal",
-   "date": "2026-12-10T08:00:00+00:00"
+   "date": "2026-12-21T08:00:00+00:00"
   },
   {
    "query": "luxury wedding venue opening",
@@ -4092,15 +4092,15 @@
   },
   {
    "query": "luxury wedding venue opening",
-   "headline": "Six new UK attractions have been named the best in the world for 2026",
-   "publisher": "Time Out Worldwide",
-   "date": "2026-12-22T09:14:09+00:00"
+   "headline": "Best wedding venues in Leeds: 10 must-see venues for every kind of celebration",
+   "publisher": "SquareMeal",
+   "date": "2026-12-10T08:00:00+00:00"
   },
   {
    "query": "luxury wedding venue opening",
-   "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-   "publisher": "SquareMeal",
-   "date": "2026-11-30T08:00:00+00:00"
+   "headline": "Six new UK attractions have been named the best in the world for 2026",
+   "publisher": "Time Out Worldwide",
+   "date": "2026-12-22T09:14:09+00:00"
   },
   {
    "query": "luxury wedding venue opening",
@@ -4188,9 +4188,9 @@
   },
   {
    "query": "destination wedding trend",
-   "headline": "The Hottest Destination Wedding of 2027: Stonehenge",
-   "publisher": "The New York Times",
-   "date": "2026-12-07T08:00:00+00:00"
+   "headline": "23 Best Dress Brands To Know For Every Occasion in 2026",
+   "publisher": "ELLE",
+   "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "query": "wedding venue hotel opening",
@@ -4278,21 +4278,15 @@
   },
   {
    "query": "events industry UK",
+   "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
+   "publisher": "IMechE",
+   "date": "2026-12-24T04:45:19+00:00"
+  },
+  {
+   "query": "events industry UK",
    "headline": "The AHDB Big Scottish Crops Conference",
    "publisher": "AHDB",
    "date": "2026-12-10T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
-   "publisher": "IMechE",
-   "date": "2026-12-24T20:55:56+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "OPTI-6G project workshop",
-   "publisher": "Brunel University",
-   "date": "2026-12-01T08:00:00+00:00"
   },
   {
    "query": "events industry UK",
@@ -4305,6 +4299,12 @@
    "headline": "What Can Event Organisers Learn from an Event That Has Lasted 250 Years?",
    "publisher": "Event Industry News",
    "date": "2026-12-08T08:00:00+00:00"
+  },
+  {
+   "query": "events industry UK",
+   "headline": "OPTI-6G project workshop",
+   "publisher": "Brunel University",
+   "date": "2026-12-01T08:00:00+00:00"
   },
   {
    "query": "events industry UK",
@@ -4326,15 +4326,15 @@
   },
   {
    "query": "events industry UK",
-   "headline": "Industry News: Isle of Skye restaurant manager crowned best in UK",
-   "publisher": "Scottish Tourism Alliance",
-   "date": "2026-12-14T11:22:43+00:00"
-  },
-  {
-   "query": "events industry UK",
    "headline": "UK Events Sector Sees Surge in Mid-Career Switchers From Marketing, HR, and Hospitality, Reports Event Academy",
    "publisher": "The National Law Review",
    "date": "2026-12-08T08:00:00+00:00"
+  },
+  {
+   "query": "events industry UK",
+   "headline": "Industry News: Isle of Skye restaurant manager crowned best in UK",
+   "publisher": "Scottish Tourism Alliance",
+   "date": "2026-12-14T11:22:43+00:00"
   },
   {
    "query": "wedding survey UK",
@@ -4353,12 +4353,6 @@
    "headline": "What are Britons doing for Christmas in 2026?",
    "publisher": "YouGov",
    "date": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "query": "wedding survey UK",
-   "headline": "Who is Roman Kemp's 'wife' Carmen Gaggero? All the details from secret wedding revealed",
-   "publisher": "Cosmopolitan",
-   "date": "2026-12-09T08:00:00+00:00"
   },
   {
    "query": "wedding survey UK",
@@ -4395,6 +4389,12 @@
    "headline": "This Festive Mayfair Wedding Was Straight Out Of A Richard Curtis Rom-Com",
    "publisher": "British Vogue",
    "date": "2026-12-23T15:00:05+00:00"
+  },
+  {
+   "query": "wedding survey UK",
+   "headline": "OpenAI agents held 'virtual wedding' forcing tech giant to 'shut down' experiment",
+   "publisher": "LBC",
+   "date": "2026-12-21T08:49:48+00:00"
   },
   {
    "query": "wedding survey UK",
