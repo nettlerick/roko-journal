@@ -69,7 +69,56 @@
  "series": "Journal",
  "date": "2026-12-28T09:44",
  "updated": "2026-12-28T09:44",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/how-to-plan-a-wedding-in-six-months/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Notebook and pen on a planning desk",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@964c52afd22baf49baa28983929d71997b5e4cfe/media/how-to-plan-a-wedding-in-six-months/cover.webp"
+  },
+  {
+   "credit": "Photo: Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Reunificaci%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_08.JPG",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/how-to-plan-a-wedding-in-six-months/1.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Banquet hall laid for dinner under chandeliers",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@964c52afd22baf49baa28983929d71997b5e4cfe/media/how-to-plan-a-wedding-in-six-months/1.webp"
+  },
+  {
+   "credit": "Photo: Vivaystn, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Wearing_of_engagement_ring.JPG",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/how-to-plan-a-wedding-in-six-months/2.webp",
+   "width": 1600,
+   "height": 1064,
+   "alt": "Wedding rings",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@964c52afd22baf49baa28983929d71997b5e4cfe/media/how-to-plan-a-wedding-in-six-months/2.webp"
+  },
+  {
+   "credit": "Photo: Pravito, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Chandeliers_at_a_wedding_reception_hall,_Jakarta,_Indonesia.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/how-to-plan-a-wedding-in-six-months/3.webp",
+   "width": 1600,
+   "height": 2133,
+   "alt": "Decorated event hall set for a reception",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@964c52afd22baf49baa28983929d71997b5e4cfe/media/how-to-plan-a-wedding-in-six-months/3.webp"
+  }
+ ],
  "categories": [
   "wedding-planning"
  ]
