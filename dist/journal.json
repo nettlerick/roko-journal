@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T09:29:45+00:00",
+ "generated": "2026-12-29T13:29:10+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -10621,7 +10621,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-29T09:25+00:00",
+  "generated": "2026-12-29T13:29+00:00",
   "rising_searches": {
    "date": "2026-12-28",
    "compared_with": "2026-12-21",
@@ -12572,12 +12572,64 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.hospitalitynet.org/casestudy/4136255/how-gaiarooms-went-from-one-pilot-to-more-than-80-properties-on-pricepoint",
+    "title": "How Gaiarooms went from one pilot to more than 80 properties on Pricepoint",
+    "summary": "Spanish operator Gaiarooms grew from one Pricepoint pilot in 2023 to 80+ properties, with nine early adopters earning 13.8% more revenue in their first year on the platform.",
+    "date": "2026-12-29T13:03:20+00:00",
+    "publisher": "Hospitality Net",
+    "kind": "travel"
+   },
+   {
+    "url": "https://www.vogue.com/article/top-wedding-dress-trends-vogue-brides-2026",
+    "title": "5 Wedding Dress Trends We Spotted on Vogue Brides in 2026",
+    "summary": "Planning a wedding? Look to Vogue brides for inspiration: From re-imagined minis to classic ballgowns, these are the 2026 wedding dress trends worth bookmarking for your own day.",
+    "date": "2026-12-29T11:00:00+00:00",
+    "publisher": "Vogue",
+    "kind": "luxury"
+   },
+   {
     "url": "https://www.hospitalitynet.org/opinion/4136231/stop-calling-your-spa-an-amenity",
     "title": "Stop Calling Your Spa an Amenity",
     "summary": "An operator-focused argument for treating hotel spas as profit centers, covering room utilization, membership pricing, day passes, and how to quantify the spa's true contribution to hotel revenue.",
     "date": "2026-12-29T09:00:00+00:00",
     "publisher": "Hospitality Net",
     "kind": "travel"
+   },
+   {
+    "url": "https://in.eventfaqs.com/2026/12/29/wedding-season-demand-expected-to-support-industrial-activity-in-coming-months-bob/",
+    "title": "Wedding season demand expected to support industrial activity in coming months: BoB",
+    "summary": "India’s ongoing wedding season is expected to provide a boost to domestic consumption and support industrial activity in the coming months, according to a report by Bank of Baroda (BoB) Research. The ...",
+    "date": "2026-12-29T03:21:00+00:00",
+    "publisher": "in.eventfaqs",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
+    "url": "https://www.msn.com/en-in/money/economy/from-destination-weddings-to-wildlife-gujarat-rolls-out-ambitious-tourism-policy-for-2030/ar-AA2kwXg6",
+    "title": "From destination weddings to wildlife: Gujarat rolls out ambitious tourism policy for 2030",
+    "summary": "Gujarat's tourism policy aims to expand tourism across every district, including lesser-explored regions. The state will also upgrade 48 existing eco-tourism sites and identify 50 new destinations to ...",
+    "date": "2026-12-29T03:07:10+00:00",
+    "publisher": "Business Today on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.businessoutreach.in/indian-wedding-industry-market-size-revenue/",
+    "title": "India’s Wedding Industry: How Much Money Does This Market Generate?",
+    "summary": "Explore the Indian wedding industry market size, estimated ₹10 lakh crore revenue, 2026 spending trends, major business sectors and industry growth.",
+    "date": "2026-12-29T03:02:00+00:00",
+    "publisher": "Business Outreach",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
+    "url": "https://in.eventfaqs.com/2026/12/29/indias-19-8-billion-wedding-tourism-race-can-it-stand-alongside-thailand-italy-and-bali/",
+    "title": "India’s $19.8 Billion Wedding Tourism Race: Can It Stand Alongside Thailand, Italy and Bali?",
+    "summary": "Bali, meanwhile, continues to attract couples looking for tropical settings and resort-led celebrations. The Indonesian destination hosts an estimated 2,500 to 3,000 weddings annually, with average ...",
+    "date": "2026-12-29T01:20:00+00:00",
+    "publisher": "in.eventfaqs",
+    "kind": "news",
+    "query": "Italy wedding destination"
    },
    {
     "url": "https://www.tatler.com/article/weddings-2026-celebrations-nuptials",
@@ -12628,6 +12680,15 @@
     "summary": "Destination weddings can be fun and exciting, and a nice vacation for everyone. They can be a bit tricky to organize, though. Not everyone has the time or means to take a few days away from everything ...",
     "date": "2026-12-28T04:15:00+00:00",
     "publisher": "Yahoo",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://goss.ie/showbiz/the-biggest-irish-celebrity-weddings-of-2026-495326",
+    "title": "The Biggest Irish Celebrity Weddings of 2026",
+    "summary": "Check out our roundup of the top Irish celebrity weddings from 2026: Roz Purcell and her longtime partner Zach Desmond celebrated their wedding in style this year, with not one but two ceremonies.",
+    "date": "2026-12-28T04:05:00+00:00",
+    "publisher": "Goss.ie",
     "kind": "news",
     "query": "destination wedding"
    },
@@ -13036,66 +13097,6 @@
     "date": "2026-12-24T00:01:00+00:00",
     "publisher": "Tatler",
     "kind": "luxury"
-   },
-   {
-    "url": "https://www.tatler.com/article/could-royal-bride-eleanor-ekserdjian-wear-one-of-these-heirloom-tiaras",
-    "title": "Could royal bride Eleanor Ekserdjian wear one of these heirloom tiaras when she marries Princess Margaret's grandson, Sam Chatto?",
-    "summary": "Sam Chatto, the grandson of Princess Margaret and son of Lady Sarah Chatto, is to marry his longterm girlfriend in the spring",
-    "date": "2026-12-24T00:01:00+00:00",
-    "publisher": "Tatler",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://www.indiatvnews.com/lifestyle/spirituality/marriage-muhurat-2027-check-month-wise-list-of-auspicious-hindu-wedding-dates-from-january-to-december-2026-12-24-1062718",
-    "title": "Marriage Muhurat 2027: Check month-wise list of auspicious Hindu wedding dates from January to December",
-    "summary": "Planning to get married in 2027? Several auspicious dates are available from January to December, according to the Hindu calendar. Check the month-wise list of Shubh Vivah Muhurat dates and find out ...",
-    "date": "2026-12-23T22:54:00+00:00",
-    "publisher": "India TV News",
-    "kind": "news",
-    "query": "wedding season India"
-   },
-   {
-    "url": "https://www.vogue.com/slideshow/tini-stoessel-and-rodrigo-de-paul-wedding",
-    "title": "Inside Argentine Pop Star Tini Stoessel and Soccer Star Rodrigo De Paul’s Fairy Tale Wedding in Buenos Aires",
-    "summary": "For her outdoor ceremony—which she mapped out in a 180-page document—the bride wore a custom Ludovic de Saint Sernin gown inspired by Rapunzel.",
-    "date": "2026-12-23T18:14:51+00:00",
-    "publisher": "Vogue",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://www.vogue.com/slideshow/emily-costantino-and-jordan-alexander-wedding",
-    "title": "This Costume Designer Bride Made a ‘Deconstructed Ballet Slipper’ Dress for Her Hometown Wedding",
-    "summary": "Between styling FKA Twigs on tour and planning a wedding in three months, ‘Club Kid’ costume designer Emily Costantino worked with a handful of designers to craft four custom looks—including a tea-dyed silk gown designed to feel like an antique artifact.",
-    "date": "2026-12-23T16:17:12+00:00",
-    "publisher": "Vogue",
-    "kind": "luxury"
-   },
-   {
-    "url": "https://www.hotelierindia.com/operations/the-changing-face-of-hospitality-what-travellers-will-seek-in-2027",
-    "title": "The changing face of hospitality: What travellers will seek in 2027",
-    "summary": "A look at how personalisation, wellness, sustainability, local experiences and intimate celebrations are shaping hospitality and travel in 2027.",
-    "date": "2026-12-23T16:00:00+00:00",
-    "publisher": "Hotelier India",
-    "kind": "news",
-    "query": "hospitality weddings"
-   },
-   {
-    "url": "https://www.msn.com/en-in/money/general/what-the-wedding-season-cost-7-numbers-to-add-up-now/ar-AA2ke9KD",
-    "title": "What the wedding season cost: 7 numbers to add up now",
-    "summary": "The last baraat has moved on. The gift envelopes are gone, the lehengas are back in their bags, and somewhere in your phone are three different UPI transaction histories you have not looked at ...",
-    "date": "2026-12-23T16:00:00+00:00",
-    "publisher": "Timeslife on MSN",
-    "kind": "news",
-    "query": "wedding season India"
-   },
-   {
-    "url": "https://www.msn.com/en-in/health/nutrition/5-health-tests-worth-doing-after-a-month-away-from-wedding-season/ar-AA2keoVY",
-    "title": "5 Health Tests Worth Doing After a Month Away from Wedding Season",
-    "summary": "The shehnai stops, the flower garlands dry out, and somewhere between the fourth wedding and the fifth, your body stopped keeping score out loud. A month of rich food, irregular sleep, alcohol at ...",
-    "date": "2026-12-23T16:00:00+00:00",
-    "publisher": "Timeslife on MSN",
-    "kind": "news",
-    "query": "wedding season India"
    }
   ],
   "headlines": [
@@ -13197,15 +13198,15 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Yeovil wedding planner wins South West award after bold rebrand",
-    "publisher": "Somerset County Gazette",
-    "date": "2026-12-10T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Wedding content creator highly commended in two award categories",
     "publisher": "Basingstoke Gazette",
     "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Yeovil wedding planner wins South West award after bold rebrand",
+    "publisher": "Somerset County Gazette",
+    "date": "2026-12-10T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -13227,6 +13228,12 @@
    },
    {
     "query": "wedding industry",
+    "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
+    "publisher": "Wilts and Gloucestershire Standard",
+    "date": "2026-12-09T08:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
     "headline": "Bournemouth bridal boutique named among the best in the south west",
     "publisher": "Bournemouth Echo",
     "date": "2026-12-10T08:00:00+00:00"
@@ -13236,12 +13243,6 @@
     "headline": "Wedding planner celebrates dream come true after scooping prestigious regional award",
     "publisher": "InYourArea",
     "date": "2026-12-02T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "South Cheshire Dog Lady wins wedding industry honour",
-    "publisher": "Nantwich News",
-    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -13287,15 +13288,21 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "Harpist Goes Viral After Wedding Officiant Tells Her She Can't Do The Very Thing She's There To Do",
-    "publisher": "Yahoo News Singapore",
-    "date": "2026-12-21T16:59:10+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "'I'd divorce him' groom's shocking act at his £783k wedding sparks a fierce debate as people say he gave them 'the ick'",
     "publisher": "The Irish Sun",
     "date": "2026-12-21T14:23:34+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Bride’s Video Sparks Debate Over Sister and Maid of Honour’s Looks at Groom",
+    "publisher": "International Business Times",
+    "date": "2026-12-15T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Woman Discovers Wedding Crashers Showed Up At Her Reception. Then They Send Her A Handwritten Note—And Unexpected Gift",
+    "publisher": "BroBible",
+    "date": "2026-12-02T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -13308,12 +13315,6 @@
     "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
     "publisher": "MadameNoire",
     "date": "2026-12-08T08:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "Woman Discovers Wedding Crashers Showed Up At Her Reception. Then They Send Her A Handwritten Note—And Unexpected Gift",
-    "publisher": "BroBible",
-    "date": "2026-12-02T21:00:31+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -13389,26 +13390,26 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
-    "publisher": "SquareMeal",
-    "date": "2026-11-30T08:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
     "headline": "Pinterest Predicts 2027: Pigeon nails, swamp weddings and beans lead the annual trend forecast",
     "publisher": "Mamabella",
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Pinterest Predicts 2027: Top Beauty & Nail Trends",
-    "publisher": "Professional Beauty",
-    "date": "2026-12-08T08:00:00+00:00"
+    "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
+    "publisher": "SquareMeal",
+    "date": "2026-11-30T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
     "headline": "Pinterest Predicts 2027",
     "publisher": "Pinterest Newsroom",
+    "date": "2026-12-08T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "Pinterest Predicts 2027: Top Beauty & Nail Trends",
+    "publisher": "Professional Beauty",
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
