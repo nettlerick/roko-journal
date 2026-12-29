@@ -1,5 +1,13 @@
 [
  {
+  "url": "https://www.hospitalitynet.org/opinion/4136231/stop-calling-your-spa-an-amenity",
+  "title": "Stop Calling Your Spa an Amenity",
+  "summary": "An operator-focused argument for treating hotel spas as profit centers, covering room utilization, membership pricing, day passes, and how to quantify the spa's true contribution to hotel revenue.",
+  "date": "2026-12-29T09:00:00+00:00",
+  "publisher": "Hospitality Net",
+  "kind": "travel"
+ },
+ {
   "url": "https://www.tatler.com/article/weddings-2026-celebrations-nuptials",
   "title": "The best weddings of 2026: from glittering Sicilian celebrations to a very British event in Belgravia",
   "summary": "Tiaras, feather boas and ruffles galore!",
@@ -14,6 +22,15 @@
   "date": "2026-12-29T00:01:00+00:00",
   "publisher": "Tatler",
   "kind": "luxury"
+ },
+ {
+  "url": "https://economictimes.indiatimes.com/news/economy/indicators/wedding-season-demand-strong-domestic-indicators-to-support-industrial-activity-in-coming-months-bob/articleshow/137127132.cms",
+  "title": "Wedding-season demand, strong domestic indicators to support industrial activity in coming months: BoB",
+  "summary": "Industrial activity is expected to gain support from wedding-season demand and improving indicators, despite continuing tariff and global uncertainties. Recent GST collections, export growth, ...",
+  "date": "2026-12-28T20:02:00+00:00",
+  "publisher": "The Economic Times",
+  "kind": "news",
+  "query": "wedding season India"
  },
  {
   "url": "https://gulfnews.com/uae/government/watch-little-boy-walks-up-to-sheikh-mohammed-at-dubai-wedding-steals-the-show-1.500798811",
@@ -8102,6 +8119,15 @@
   "query": "TikTok wedding trend"
  },
  {
+  "url": "https://www.msn.com/en-nz/news/other/what-we-can-learn-from-tiktok-s-stop-the-wedding-trend/ar-AA2hDAEO",
+  "title": "What we can learn from TikTok’s stop the wedding trend",
+  "summary": "TikTok has a way of turning deeply personal experiences into viral conversations, and its latest \"Stop the Wedding\" trend is no exception. Set to Ashe's song of the same name, the trend features ...",
+  "date": "2026-11-17T08:55:00+00:00",
+  "publisher": "MSN",
+  "kind": "news",
+  "query": "TikTok wedding trend"
+ },
+ {
   "url": "https://www.msn.com/en-gb/lifestyle/other/wedding-trends-that-you-ll-regret-later-according-to-experts/ar-AA21YQyL",
   "title": "Wedding trends that you'll regret later, according to experts",
   "summary": "Save money and face – leave these common faux pas in the past ...",
@@ -11673,14 +11699,5 @@
   "publisher": "Yahoo Finance",
   "kind": "news",
   "query": "hospitality weddings"
- },
- {
-  "url": "https://www.msn.com/en-ie/news/other/katja-mia-shares-final-wedding-preparations-before-leaving-for-her-destination-wedding-in-italy/ar-AA2bhkXx",
-  "title": "Katja Mia shares final wedding preparations before leaving for her destination wedding in Italy",
-  "summary": "2FM presenter Katja Mia is sharing her last few wedding day preparations as she's waited all summer to head to Italy for her destination wedding to husband Daragh Curran ...",
-  "date": "2026-08-31T08:08:10+00:00",
-  "publisher": "RSVP Live on MSN",
-  "kind": "news",
-  "query": "Italy wedding destination"
  }
 ]
