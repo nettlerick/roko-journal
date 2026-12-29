@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:08:34+00:00",
+ "generated": "2026-12-29T02:03:00+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -790,7 +790,7 @@
     "url": "/wedding-planning",
     "label": "Find wedding planners on Roko"
    },
-   "status": "planned"
+   "status": "failed 1x"
   },
   {
    "n": 45,
@@ -10449,10 +10449,17 @@
     "generic opening: start with something specific"
    ],
    "count": 1
+  },
+  "wedding-insurance-explained": {
+   "date": "2026-12-29T02:02+00:00",
+   "errors": [
+    "writer skipped: The supplied material focuses on general wedding budgeting and cost-saving tips, and lacks information regarding wedding insurance coverage, policy options, legalities, or industry standards necessary to write an accurate guide on this topic."
+   ],
+   "count": 1
   }
  },
  "research": {
-  "generated": "2026-12-28T14:08+00:00",
+  "generated": "2026-12-29T02:02+00:00",
   "rising_searches": {
    "date": "2026-12-28",
    "compared_with": "2026-12-21",
@@ -12376,6 +12383,20 @@
     "key": "which_wedding_tips",
     "title": "Which?: Tips on how to save money on weddings",
     "url": "https://www.which.co.uk/news/article/tips-on-how-to-save-money-on-weddings-from-which-experts-aTCUy8u5Xbpy",
+    "date": "2026-12-29",
+    "excerpt": "free member article 29 May 2026 11 ways to save money on weddings from Which? experts From DIY invites to BYOB receptions, here’s how Which? experts kept wedding costs under control Ruby Flanagan Senior Content Producer With a background in financial journalism across national titles, Ruby loves helping people take control of their money and specialises in pensions, tax, banking and benefits. Save article Set as preferred source\nWith wedding season underway, costs can quickly spiral whether you’re planning the big day or attending as a guest.\nResearch from wedding planning website Bridebook estimates the average UK wedding now costs £20,604, excluding the honeymoon and engagement ring.\nFrom cutting the cost on your venue to savvy catering hacks, Which? experts share their tried and tested tips for saving money on their big day.\n## Be more money savvy\n## How much does a wedding cost in 20"
+   },
+   {
+    "key": "pinterest_predicts",
+    "title": "Pinterest Predicts",
+    "url": "https://business.pinterest.com/en-gb/pinterest-predicts/",
+    "date": "2026-12-29",
+    "excerpt": "Bahasa Indonesia\nBahasa Malaysia\nČeština\nDansk\nDeutsch\nEnglish (Australia)\nEnglish (Canada)\nEnglish (India)\nEnglish (UK)\nEspañol\nFrançais\nItaliano\nMagyar\nNederlands\nNorsk bokmål\nPolski\nPortuguês (Brasil)\nPortuguês (Europeu)\nRomână\nSlovenčina\nSuomi\nSvenska\nTagalog\nTiếng Việt\nTürkçe\nΕλληνικά\nРусский\nУкраїнська\nहिन्दी\nภาษาไทย\n한국어\n日本語\n## Trends that people live, not just like.\nOur not-yet-trending report is back for 2027. Discover the trends breaking out in culture and into people’s lives.\n## DetourCore\nTake the long way on purpose. Your ride will become a four-door portal for your crew: spontaneous pit stops, silly games and roadside dives you’ll talk about for years. Gen Z and Millennials will start by following the route that looks mildly confusing. It’s time to choose your own adventure.\n## Real-life trending searches¹\nPinterest internal search data, global, analysis period September 202"
+   },
+   {
+    "key": "which_wedding_tips",
+    "title": "Which?: Tips on how to save money on weddings",
+    "url": "https://www.which.co.uk/news/article/tips-on-how-to-save-money-on-weddings-from-which-experts-aTCUy8u5Xbpy",
     "date": "2026-11-30",
     "excerpt": "free member article 29 May 2026 11 ways to save money on weddings from Which? experts From DIY invites to BYOB receptions, here’s how Which? experts kept wedding costs under control Ruby Flanagan Senior Content Producer With a background in financial journalism across national titles, Ruby loves helping people take control of their money and specialises in pensions, tax, banking and benefits. Save article Set as preferred source\nWith wedding season underway, costs can quickly spiral whether you’re planning the big day or attending as a guest.\nResearch from wedding planning website Bridebook estimates the average UK wedding now costs £20,604, excluding the honeymoon and engagement ring.\nFrom cutting the cost on your venue to savvy catering hacks, Which? experts share their tried and tested tips for saving money on their big day.\n## Be more money savvy\n## How much does a wedding cost in 20"
    },
@@ -12388,6 +12409,31 @@
    }
   ],
   "feed_items": [
+   {
+    "url": "https://www.tatler.com/article/weddings-2026-celebrations-nuptials",
+    "title": "The best weddings of 2026: from glittering Sicilian celebrations to a very British event in Belgravia",
+    "summary": "Tiaras, feather boas and ruffles galore!",
+    "date": "2026-12-29T00:01:00+00:00",
+    "publisher": "Tatler",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://www.tatler.com/article/harriet-sperling-is-resplendent-in-a-lace-gown-topped-with-a-diamond-tiara-for-her-royal-wedding-to-peter-phillips",
+    "title": "Harriet Sperling sparkles in a diamond and pearl wedding tiara with a surprising royal history",
+    "summary": "Harriet Sperling looked radiant as she arrived for the intimate service at All Saints Church, Cirencester",
+    "date": "2026-12-29T00:01:00+00:00",
+    "publisher": "Tatler",
+    "kind": "luxury"
+   },
+   {
+    "url": "https://gulfnews.com/uae/government/watch-little-boy-walks-up-to-sheikh-mohammed-at-dubai-wedding-steals-the-show-1.500798811",
+    "title": "Watch: Little boy walks up to Sheikh Mohammed at Dubai wedding, steals the show",
+    "summary": "A little boy’s unexpected hug for Sheikh Mohammed at a Dubai wedding has captured attention online, with the Dubai Ruler’s warm response winning hearts.",
+    "date": "2026-12-28T13:41:00+00:00",
+    "publisher": "Gulf News",
+    "kind": "news",
+    "query": "Dubai wedding"
+   },
    {
     "url": "https://goss.ie/latest/just-got-engaged-heres-your-ultimate-guide-to-planning-a-wedding-in-ireland-499399",
     "title": "Just Got Engaged? Here’s Your Ultimate Guide To Planning A Wedding In Ireland",
@@ -12717,6 +12763,15 @@
     "query": "destination wedding"
    },
    {
+    "url": "https://www.msn.com/en-in/news/other/band-baaja-and-big-budgets-indias-2026-weddings-dance-past-gold-volatility-and-global-woes/ar-AA2kjnF8",
+    "title": "Band, baaja and big budgets: India's 2026 weddings dance past gold volatility and global woes",
+    "summary": "India's wedding industry continued to grow in 2026 despite economic uncertainty, volatile gold prices and calls to reduce overseas travel and gold purchases. The average wedding budget rose 4% to Rs ...",
+    "date": "2026-12-24T22:24:11+00:00",
+    "publisher": "The Economic Times on MSN",
+    "kind": "news",
+    "query": "wedding season India"
+   },
+   {
     "url": "https://www.msn.com/en-ie/news/other/the-biggest-wedding-fashion-takeaways-for-2026/ar-AA2kiRnj",
     "title": "The biggest wedding fashion takeaways for 2026",
     "summary": "A bumper year for wedding style!",
@@ -12880,42 +12935,6 @@
     "publisher": "Timeslife on MSN",
     "kind": "news",
     "query": "wedding season India"
-   },
-   {
-    "url": "https://curlytales.com/middle-east/ct-scoop/getting-married-in-dubai-read-this-before-you-book-a-photographer/",
-    "title": "Getting Married In Dubai? Read This Before You Book A Photographer",
-    "summary": "Dubai wedding photographers need a AED500 permit per event from January 2027. Here is what couples and guests should know before the big day.",
-    "date": "2026-12-23T11:32:00+00:00",
-    "publisher": "Curly Tales",
-    "kind": "news",
-    "query": "Dubai wedding"
-   },
-   {
-    "url": "https://economictimes.indiatimes.com/industry/services/travel/indias-destination-wedding-market-projected-to-more-than-double-to-44-4-billion-by-2035/articleshow/136974254.cms",
-    "title": "India's destination wedding market projected to more than double to $44.4 billion by 2035",
-    "summary": "India’s destination wedding market is projected to double by 2035, says a KPMG and PHDCCI report. It may rise from $19.8 billion in 2026 to $44.4 billion by 2035 as demand increases. Wedding-services ...",
-    "date": "2026-12-23T10:09:00+00:00",
-    "publisher": "The Economic Times",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.aninews.in/topic/india-destination-weddings/",
-    "title": "India Destination Weddings",
-    "summary": "ANI brings the latest news on Politics and Current Affairs in India & around the World, Sports, Health & Fitness, Entertainment, News.",
-    "date": "2026-12-23T04:07:00+00:00",
-    "publisher": "Asian News International",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.cntraveler.com/story/how-the-creative-director-of-pellicano-hotels-planned-her-own-italian-wedding",
-    "title": "How the Creative Director of Pellicano Hotels Planned Her Own Italian Wedding",
-    "summary": "Erin Florio is the Global Features Director at Conde Nast Traveler, working across print, digital social and video on features, hotel news, major tentpole moments, and more. Her work has brought her ...",
-    "date": "2026-12-23T04:00:00+00:00",
-    "publisher": "Condé Nast Traveler",
-    "kind": "news",
-    "query": "Italy wedding destination"
    }
   ],
   "headlines": [
@@ -12951,21 +12970,27 @@
    },
    {
     "query": "wedding trends",
+    "headline": "Karen Millen returns to bridal with new collection ‘The Art of Forever’",
+    "publisher": "FashionUnited UK",
+    "date": "2026-12-23T10:39:09+00:00"
+   },
+   {
+    "query": "wedding trends",
     "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
     "publisher": "Vogue Arabia",
     "date": "2026-12-17T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
-    "headline": "Karen Millen returns to bridal with new collection ‘The Art of Forever’",
-    "publisher": "FashionUnited",
-    "date": "2026-12-23T10:39:09+00:00"
-   },
-   {
-    "query": "wedding trends",
     "headline": "This Couple's Rock and Roll Wedding Was Officiated by Feist",
     "publisher": "The Kit",
     "date": "2026-11-30T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Camille Rowe's Minimalist Elegant Wedding Look in Paris",
+    "publisher": "Who What Wear",
+    "date": "2026-12-18T08:00:00+00:00"
    },
    {
     "query": "wedding trends",
@@ -12984,12 +13009,6 @@
     "headline": "The biggest floral trends for 2027: Flowers as art",
     "publisher": "FloralDaily",
     "date": "2026-12-03T13:41:26+00:00"
-   },
-   {
-    "query": "wedding trends",
-    "headline": "Getting married in 2027? These are the bridal outfit trends worth bookmarking",
-    "publisher": "Vogue India",
-    "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -13095,6 +13114,12 @@
    },
    {
     "query": "viral wedding TikTok",
+    "headline": "‘They create a sense of nostalgia’: NI schoolboy goes viral on TikTok with his take on classic Christmas carols",
+    "publisher": "Belfast Telegraph",
+    "date": "2026-12-19T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
     "headline": "‘The best Christmas present’: Man goes viral on TikTok with Kent panto stage proposal",
     "publisher": "Kent Online",
     "date": "2026-12-23T16:54:00+00:00"
@@ -13107,9 +13132,15 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "‘They create a sense of nostalgia’: NI schoolboy goes viral on TikTok with his take on classic Christmas carols",
-    "publisher": "Belfast Telegraph",
-    "date": "2026-12-19T08:00:00+00:00"
+    "headline": "'I'd divorce him' groom's shocking act at his £783k wedding sparks a fierce debate as people say he gave them 'the ick'",
+    "publisher": "The Irish Sun",
+    "date": "2026-12-21T14:23:34+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Bride’s Video Sparks Debate Over Sister and Maid of Honour’s Looks at Groom",
+    "publisher": "International Business Times",
+    "date": "2026-12-15T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -13124,18 +13155,6 @@
     "date": "2026-12-22T22:16:40+00:00"
    },
    {
-    "query": "viral wedding TikTok",
-    "headline": "Woman Discovers Wedding Crashers Showed Up At Her Reception. Then They Send Her A Handwritten Note—And Unexpected Gift",
-    "publisher": "BroBible",
-    "date": "2026-12-02T21:00:31+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
-    "publisher": "Who What Wear",
-    "date": "2026-12-04T08:00:00+00:00"
-   },
-   {
     "query": "wedding Instagram trend",
     "headline": "Wedding trends 2027: The hottest themes and ideas set to define the year",
     "publisher": "SquareMeal",
@@ -13146,12 +13165,6 @@
     "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
     "publisher": "Vogue",
     "date": "2026-12-05T08:00:00+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "This Art Historian Bride Said “I Do” To The (Pink) Bralette Trend",
-    "publisher": "British Vogue",
-    "date": "2026-12-18T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -13173,6 +13186,12 @@
    },
    {
     "query": "wedding Instagram trend",
+    "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
+    "publisher": "Who What Wear",
+    "date": "2026-12-02T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
     "headline": "Are Theatrical Weddings the Next Big Trend? Inside Kanye West and Bianca Censori’s Creative Celebration",
     "publisher": "Metro.Style",
     "date": "2026-12-26T15:34:45+00:00"
@@ -13182,12 +13201,6 @@
     "headline": "Caviar bar, beige dress code: Kanye West and Bianca Censori’s wedding",
     "publisher": "Kursiv Media",
     "date": "2026-12-23T20:11:37+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
-    "headline": "They're Here: The Only 2027 Dress Trends Fashion People Will Wear",
-    "publisher": "Who What Wear",
-    "date": "2026-12-17T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -13206,6 +13219,12 @@
     "headline": "Australian couple go viral after wedding on cable car roof",
     "publisher": "The Indian Express",
     "date": "2026-11-29T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
+    "publisher": "Legit.ng",
+    "date": "2026-12-06T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -13271,7 +13290,7 @@
     "query": "Pinterest wedding trends",
     "headline": "From pigeons to cyber grime: These are the lifestyle trends that you will see in 2027",
     "publisher": "AOL.co.uk",
-    "date": "2026-12-28T06:00:00+00:00"
+    "date": "2026-12-28T13:08:48+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -13282,134 +13301,134 @@
   ],
   "pages": {
    "ons_marriages": {
-    "checked": "2026-11-30T16:51:03.581509+00:00",
+    "checked": "2026-12-29T02:01:45.223947+00:00",
     "error": "HTTP Error 404: Not Found"
    },
    "ons_marriages_2024_2025": {
-    "checked": "2026-11-30T16:51:03.821382+00:00",
+    "checked": "2026-12-29T02:01:45.459929+00:00",
     "hash": "4fc3d5a5f8d21e6b794d4ae8008e5c1b363cd82d",
     "title": "Marriages and civil partnerships in England and Wales: 2024 and 2025 - Office for National Statistics",
     "chars": 822,
     "error": ""
    },
    "savills_weddings": {
-    "checked": "2026-11-30T16:51:06.957420+00:00",
+    "checked": "2026-12-29T02:02:11.165715+00:00",
     "hash": "df473105d9ec0b6bbd3e0eb2b86b54a6e4bc4211",
     "title": "Savills UK | Weddings",
     "chars": 5781,
-    "error": ""
+    "error": "The read operation timed out"
    },
    "pinterest_wedding_2026": {
-    "checked": "2026-11-30T16:51:07.556843+00:00",
+    "checked": "2026-12-29T02:02:11.196235+00:00",
     "error": "HTTP Error 403: Forbidden"
    },
    "pinterest_predicts": {
-    "checked": "2026-11-30T16:51:09.218105+00:00",
-    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-    "title": "Pinterest Predicts™: Top Trends for 2026",
-    "chars": 0,
+    "checked": "2026-12-29T02:02:11.831882+00:00",
+    "hash": "10d844ad63c3a123ba7fcc02bb9f05b99c301154",
+    "title": "Pinterest Predicts™: Top trends for 2027",
+    "chars": 7617,
     "error": ""
    },
    "gov_marriage_abroad": {
-    "checked": "2026-11-30T16:51:10.906615+00:00",
+    "checked": "2026-12-29T02:02:12.608325+00:00",
     "hash": "5f7b00a5d3d8fa186682da9ef445f58a209a5580",
     "title": "Getting married or registering a civil partnership abroad: Check if you can get married or register a civil partnership abroad - GOV.UK",
     "chars": 1522,
     "error": ""
    },
    "gov_marriage_uk": {
-    "checked": "2026-11-30T16:51:12.310054+00:00",
+    "checked": "2026-12-29T02:02:13.256541+00:00",
     "hash": "39e77c132ce1f10debc33434530339398bec994a",
     "title": "Marriages and civil partnerships in England and Wales: Check if you can get married or form a civil partnership - GOV.UK",
     "chars": 652,
     "error": ""
    },
    "gov_italy": {
-    "checked": "2026-11-30T16:51:13.600720+00:00",
+    "checked": "2026-12-29T02:02:13.891706+00:00",
     "hash": "f0b3cbee63d7a30ce801f8a8692f68e6a4cae091",
     "title": "Birth, death and marriage abroad in Italy - GOV.UK",
     "chars": 1228,
     "error": ""
    },
    "gov_italy_nulla_osta": {
-    "checked": "2026-11-30T16:51:14.312866+00:00",
+    "checked": "2026-12-29T02:02:14.539548+00:00",
     "hash": "1b4efaa80601b9860c70111462961907bf2f90c9",
     "title": "Italy: certificate of no impediment application documents - GOV.UK",
     "chars": 1224,
     "error": ""
    },
    "gov_france": {
-    "checked": "2026-11-30T16:51:15.603269+00:00",
+    "checked": "2026-12-29T02:02:15.210813+00:00",
     "hash": "c16298d05c072164eeca109a27917dd9ebe0ddc6",
     "title": "Birth, death and marriage abroad in France - GOV.UK",
     "chars": 1018,
     "error": ""
    },
    "gov_greece": {
-    "checked": "2026-11-30T16:51:17.022359+00:00",
+    "checked": "2026-12-29T02:02:15.879467+00:00",
     "hash": "9c72621a675230f7515bf4407677e0f4085c262f",
     "title": "Birth, death and marriage abroad in Greece - GOV.UK",
     "chars": 1038,
     "error": ""
    },
    "gov_portugal": {
-    "checked": "2026-11-30T16:51:18.336200+00:00",
+    "checked": "2026-12-29T02:02:16.535449+00:00",
     "hash": "139bd40370d969691171dec8ac05c4a4cca2414b",
     "title": "Birth, death and marriage abroad in Portugal - GOV.UK",
     "chars": 1193,
     "error": ""
    },
    "gov_spain": {
-    "checked": "2026-11-30T16:51:19.729842+00:00",
+    "checked": "2026-12-29T02:02:17.192560+00:00",
     "hash": "cf85fccca74ba2c0f27be789955663e09319314f",
     "title": "Birth, death and marriage abroad in Spain - GOV.UK",
     "chars": 1036,
     "error": ""
    },
    "gov_uae": {
-    "checked": "2026-11-30T16:51:20.902453+00:00",
+    "checked": "2026-12-29T02:02:17.847018+00:00",
     "hash": "8248a4ff531e6ca20b32c76ecbf64e326670ff6e",
     "title": "Birth, death and marriage abroad in the United Arab Emirates - GOV.UK",
     "chars": 1286,
     "error": ""
    },
    "visitdubai_weddings": {
-    "checked": "2026-11-30T16:51:22.194111+00:00",
+    "checked": "2026-12-29T02:02:18.680882+00:00",
     "error": "HTTP Error 403: Forbidden"
    },
    "visititaly_weddings": {
-    "checked": "2026-11-30T16:51:23.105683+00:00",
+    "checked": "2026-12-29T02:02:19.240348+00:00",
     "error": "HTTP Error 404: Not Found"
    },
    "maps_guests_2026": {
-    "checked": "2026-11-30T16:51:23.174720+00:00",
+    "checked": "2026-12-29T02:02:19.343473+00:00",
     "error": "HTTP Error 403: Forbidden"
    },
    "maps_guests_2025": {
-    "checked": "2026-11-30T16:51:23.241837+00:00",
+    "checked": "2026-12-29T02:02:19.363619+00:00",
     "error": "HTTP Error 403: Forbidden"
    },
    "which_wedding_tips": {
-    "checked": "2026-11-30T16:51:23.729042+00:00",
-    "hash": "3b86862c1f0954076c2c550a535e9f2ba052b3e4",
+    "checked": "2026-12-29T02:02:19.741486+00:00",
+    "hash": "0e362862bd7f709c21164490ba84e04f3a469276",
     "title": "Tips on how to save money on weddings from Which? experts - Which?",
     "chars": 12000,
     "error": ""
    },
    "us_marriage_abroad": {
-    "checked": "2026-11-30T16:51:24.413155+00:00",
+    "checked": "2026-12-29T02:02:20.279356+00:00",
     "error": "HTTP Error 403: Forbidden"
    },
    "cdc_marriage": {
-    "checked": "2026-11-30T16:51:24.483956+00:00",
+    "checked": "2026-12-29T02:02:20.305426+00:00",
     "error": "HTTP Error 403: Forbidden"
    },
    "abs_marriages": {
-    "checked": "2026-11-30T16:51:24.986126+00:00",
+    "checked": "2026-12-29T02:02:20.782854+00:00",
     "hash": "ba5ef2dbc7f576d6b9983140618331e757b002ca",
     "title": "Marriages and Divorces, Australia, 2025 | Australian Bureau of Statistics",
     "chars": 12000,
-    "error": ""
+    "error": "HTTP Error 503: Service Temporarily Unavailable"
    }
   }
  }
