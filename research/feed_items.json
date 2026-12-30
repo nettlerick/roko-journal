@@ -1,5 +1,30 @@
 [
  {
+  "url": "https://www.tatler.com/article/made-to-measure-11-of-the-most-spectacular-wedding-dresses-of-all-time",
+  "title": "Made to measure: 11 of the most spectacular wedding dresses of all time",
+  "summary": "From Katharine, Duchess of Kent to Paris Hilton, these society brides delivered wedding dresses for the ages…",
+  "date": "2026-12-30T00:01:00+00:00",
+  "publisher": "Tatler",
+  "kind": "luxury"
+ },
+ {
+  "url": "https://www.hospitalitynet.org/casestudy/4136004/how-dream-inn-santa-cruz-drives-revenue-and-keeps-guests-informed-with-digital-compendium",
+  "title": "How Dream Inn Santa Cruz Drives Revenue and Keeps Guests Informed With Digital Compendium",
+  "summary": "Dream Inn Santa Cruz saw a 48% increase in upsell requests in the first month after deploying Canary's Digital Compendium, which lets guests access hotel info and request add-ons via QR code.",
+  "date": "2026-12-29T19:00:00+00:00",
+  "publisher": "Hospitality Net",
+  "kind": "travel"
+ },
+ {
+  "url": "https://timesofindia.indiatimes.com/relationships/want-a-big-fat-wedding-but-short-on-guests-delhi-agencies-are-offering-rent-a-guest-services-with-men-charging-rs-3500-and-women-rs-4500/articleshow/137116722.cms",
+  "title": "Want a big fat wedding but short on guests? Delhi agencies are offering ‘rent-a-guest’ services, with men charging Rs 3,500 and women Rs 4,500",
+  "summary": "In Delhi, several agencies now offer people for hire to fill empty seats, mingle with relatives and make celebrations look bigger than they are, according to a report by The New Indian Express.",
+  "date": "2026-12-29T14:30:00+00:00",
+  "publisher": "The Times of India",
+  "kind": "news",
+  "query": "wedding guests cost"
+ },
+ {
   "url": "https://www.hospitalitynet.org/casestudy/4136255/how-gaiarooms-went-from-one-pilot-to-more-than-80-properties-on-pricepoint",
   "title": "How Gaiarooms went from one pilot to more than 80 properties on Pricepoint",
   "summary": "Spanish operator Gaiarooms grew from one Pricepoint pilot in 2023 to 80+ properties, with nine early adopters earning 13.8% more revenue in their first year on the platform.",
@@ -34,6 +59,15 @@
  },
  {
   "url": "https://www.msn.com/en-in/money/economy/from-destination-weddings-to-wildlife-gujarat-rolls-out-ambitious-tourism-policy-for-2030/ar-AA2kwXg6",
+  "title": "From destination weddings to wildlife: Gujarat rolls out ambitious tourism policy for 2030",
+  "summary": "Gujarat's tourism policy aims to expand tourism across every district, including lesser-explored regions. The state will also upgrade 48 existing eco-tourism sites and identify 50 new destinations to ...",
+  "date": "2026-12-29T03:07:10+00:00",
+  "publisher": "Business Today on MSN",
+  "kind": "news",
+  "query": "destination wedding"
+ },
+ {
+  "url": "https://www.msn.com/en-in/travel/parks/from-destination-weddings-to-wildlife-gujarat-rolls-out-ambitious-tourism-policy-for-2030/ar-AA2kwXg6",
   "title": "From destination weddings to wildlife: Gujarat rolls out ambitious tourism policy for 2030",
   "summary": "Gujarat's tourism policy aims to expand tourism across every district, including lesser-explored regions. The state will also upgrade 48 existing eco-tourism sites and identify 50 new destinations to ...",
   "date": "2026-12-29T03:07:10+00:00",
@@ -1347,6 +1381,15 @@
   "query": "destination wedding"
  },
  {
+  "url": "https://economictimes.indiatimes.com/news/new-updates/dutch-woman-says-indians-take-their-hospitality-for-granted-shares-guests-sometimes-pay-for-their-wedding-meal-in-the-netherlands/articleshow/136908223.cms",
+  "title": "Dutch woman says Indians take their hospitality for granted, shares guests sometimes pay for their wedding meal in the Netherlands",
+  "summary": "A Dutch woman living in Mumbai has said that food is not always given to wedding guests in the Netherlands. In a video on Instagram, she compared this with Indian homes and weddings. She said many ...",
+  "date": "2026-12-20T18:27:00+00:00",
+  "publisher": "The Economic Times",
+  "kind": "news",
+  "query": "hospitality weddings"
+ },
+ {
   "url": "https://economictimes.indiatimes.com/wealth/spend/average-indian-wedding-costs-rs-40-9-lakh-nearly-a-years-household-income-how-families-fund-the-big-day/articleshow/136858295.cms",
   "title": "Average Indian wedding costs Rs 40.9 lakh, nearly a year's household income: How families fund the big day",
   "summary": "The ‘big fat Indian wedding’ trend shows little signs of slowing down, as households are spending nearly a year’s income on marriage festivities and the average budget has risen 4% over a year ago, a ...",
@@ -1930,6 +1973,15 @@
   "summary": "From a miniature goat accompanying the bride down the aisle to guests feeding cows, Ashley Riser and Daniel Schooling put animals at the heart of their wedding ...",
   "date": "2026-12-17T12:52:00+00:00",
   "publisher": "Yahoo News Canada",
+  "kind": "news",
+  "query": "destination wedding"
+ },
+ {
+  "url": "https://nz.news.yahoo.com/couple-ditches-destination-wedding-plans-205129945.html",
+  "title": "Couple Ditches Destination Wedding Plans to Marry at Animal Sanctuary, Where a Mini Goat Walks Bride Down the Aisle (Exclusive)",
+  "summary": "From a miniature goat accompanying the bride down the aisle to guests feeding cows, Ashley Riser and Daniel Schooling put animals at the heart of their wedding ...",
+  "date": "2026-12-17T12:52:00+00:00",
+  "publisher": "Yahoo News New Zealand",
   "kind": "news",
   "query": "destination wedding"
  },
