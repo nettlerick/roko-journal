@@ -69,7 +69,56 @@
  "series": "Journal",
  "date": "2026-12-30T02:05",
  "updated": "2026-12-30T02:05",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "file": "media/planning-a-multicultural-wedding/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Notebook and pen on a planning desk",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@6fdb8367aaa66b60c3ae34777657d0e4279507ce/media/planning-a-multicultural-wedding/cover.webp"
+  },
+  {
+   "credit": "Photo: Diego Delso, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Reunificaci%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_36.JPG",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/planning-a-multicultural-wedding/1.webp",
+   "width": 1600,
+   "height": 1111,
+   "alt": "Banquet hall laid for dinner under chandeliers",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@6fdb8367aaa66b60c3ae34777657d0e4279507ce/media/planning-a-multicultural-wedding/1.webp"
+  },
+  {
+   "credit": "Photo: DimiTalen, CC0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Banquet_hall,_Royal_Castle,_Laeken,_2026.jpg",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "file": "media/planning-a-multicultural-wedding/2.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Palace ballroom interior",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@6fdb8367aaa66b60c3ae34777657d0e4279507ce/media/planning-a-multicultural-wedding/2.webp"
+  },
+  {
+   "credit": "Photo: Mike1979 Russia, CC BY-SA 3.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Bolshiye_Vyazyomy_Manor_House_2025-08-10_6034.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "file": "media/planning-a-multicultural-wedding/3.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Country manor house and courtyard",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@6fdb8367aaa66b60c3ae34777657d0e4279507ce/media/planning-a-multicultural-wedding/3.webp"
+  }
+ ],
  "categories": [
   "wedding-ceremony",
   "wedding-indian-catering"
