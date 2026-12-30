@@ -151,12 +151,6 @@
  },
  {
   "query": "viral wedding TikTok",
-  "headline": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
-  "publisher": "Yahoo",
-  "date": "2026-12-23T18:13:00+00:00"
- },
- {
-  "query": "viral wedding TikTok",
   "headline": "This 5-Minute ‘Bridal Arms’ Workout Has Millions of Views—I Tried It for 10 Days",
   "publisher": "The Everygirl",
   "date": "2026-12-22T17:10:48+00:00"
@@ -169,21 +163,9 @@
  },
  {
   "query": "viral wedding TikTok",
-  "headline": "‘They create a sense of nostalgia’: NI schoolboy goes viral on TikTok with his take on classic Christmas carols",
-  "publisher": "Belfast Telegraph",
-  "date": "2026-12-19T08:00:00+00:00"
- },
- {
-  "query": "viral wedding TikTok",
   "headline": "‘The best Christmas present’: Man goes viral on TikTok with Kent panto stage proposal",
   "publisher": "Kent Online",
   "date": "2026-12-23T16:54:00+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "Bride’s Video Sparks Debate Over Sister and Maid of Honour’s Looks at Groom",
-  "publisher": "International Business Times",
-  "date": "2026-12-15T08:00:00+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -214,6 +196,24 @@
   "headline": "Chester County Couple's Viral Wedding Dance Videos Spark a Cross-Country Tour Plan",
   "publisher": "Hoodline",
   "date": "2026-12-23T01:23:35+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "Peller, Jarvis Disclose Total Dollars Sprayed At Wedding",
+  "publisher": "LEADERSHIP Newspapers",
+  "date": "2026-12-30T06:01:13+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
+  "publisher": "Legit.ng",
+  "date": "2026-12-06T08:00:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
+  "headline": "A 29 year old spent $680 on a Sony camcorder and $290 on a website; her wedding side hustle generated $36",
+  "publisher": "The Times of India",
+  "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -277,15 +277,15 @@
  },
  {
   "query": "wedding Instagram trend",
-  "headline": "Sunil Mittal's son's Bhutan wedding was a showcase of stunning couture, brides-to-be take notes | Fashion Trends",
-  "publisher": "Hindustan Times",
-  "date": "2026-12-30T06:45:07+00:00"
+  "headline": "Vows of Change",
+  "publisher": "The New Indian Express",
+  "date": "2026-12-20T08:00:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
-  "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
-  "publisher": "India Today",
-  "date": "2026-12-20T08:00:00+00:00"
+  "headline": "Marc Anthony snubbed by eldest daughter at her wedding after skipping his twins’ graduation",
+  "publisher": "Yahoo",
+  "date": "2026-12-17T08:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -307,6 +307,12 @@
  },
  {
   "query": "Pinterest wedding trends",
+  "headline": "I Dressed Like My Pinterest Board for a Week",
+  "publisher": "Who What Wear",
+  "date": "2026-12-06T08:00:00+00:00"
+ },
+ {
+  "query": "Pinterest wedding trends",
   "headline": "Pinterest Thinks These Trends Will Take Over In 2027, So I Did The Shopping For You",
   "publisher": "HuffPost UK",
   "date": "2026-12-29T07:05:17+00:00"
@@ -325,9 +331,9 @@
  },
  {
   "query": "Pinterest wedding trends",
-  "headline": "I Dressed Like My Pinterest Board for a Week",
-  "publisher": "Who What Wear",
-  "date": "2026-12-06T08:00:00+00:00"
+  "headline": "Pinterest Just Revealed Its 2027 Trend Forecast—and Apparently, the Older Your Home Looks, the Better",
+  "publisher": "Real Simple",
+  "date": "2026-12-08T08:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -337,8 +343,8 @@
  },
  {
   "query": "Pinterest wedding trends",
-  "headline": "Pinterest Just Revealed Its 2027 Trend Forecast—and Apparently, the Older Your Home Looks, the Better",
-  "publisher": "Real Simple",
+  "headline": "Our Favourite Trend From The Pinterest Predicts 2027 Report",
+  "publisher": "29Secrets",
   "date": "2026-12-08T08:00:00+00:00"
  },
  {
@@ -349,14 +355,8 @@
  },
  {
   "query": "Pinterest wedding trends",
-  "headline": "Our Favourite Trend From The Pinterest Predicts 2027 Report",
-  "publisher": "29Secrets",
-  "date": "2026-12-08T08:00:00+00:00"
- },
- {
-  "query": "Pinterest wedding trends",
-  "headline": "Pinterest predicts 2027's top food, fashion and lifestyle trends",
-  "publisher": "RTE.ie",
+  "headline": "Pinterest's 2027 forecast: 21 trends, 189 numbers and no time frame",
+  "publisher": "PPC Land",
   "date": "2026-12-09T08:00:00+00:00"
  },
  {
@@ -381,12 +381,6 @@
   "query": "luxury wedding venue opening",
   "headline": "Stonehenge for the super-rich? £15,000 weddings spark debate over access to Britain’s prehistoric heritage",
   "publisher": "HeritageDaily",
-  "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "luxury wedding venue opening",
-  "headline": "With this ring: Stonehenge to become wedding venue",
-  "publisher": "The Telegraph",
   "date": "2026-12-07T08:00:00+00:00"
  },
  {
@@ -421,15 +415,21 @@
  },
  {
   "query": "luxury wedding venue opening",
+  "headline": "Hotel near Helensburgh ‘in administration’ as bookings cancelled",
+  "publisher": "Helensburgh Advertiser",
+  "date": "2026-12-01T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
   "headline": "Want a wedding venue unlike any other? You can now get married at Stonehenge",
   "publisher": "FOX Weather",
   "date": "2026-12-13T08:00:00+00:00"
  },
  {
   "query": "luxury wedding venue opening",
-  "headline": "Hotel near Helensburgh ‘in administration’ as bookings cancelled",
-  "publisher": "Helensburgh Advertiser",
-  "date": "2026-12-01T08:00:00+00:00"
+  "headline": "The rise of The Quickie and the wedding decision that could save thousands",
+  "publisher": "Wales Online",
+  "date": "2026-12-26T06:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
@@ -499,9 +499,9 @@
  },
  {
   "query": "destination wedding trend",
-  "headline": "23 Best Dress Brands To Know For Every Occasion in 2026",
-  "publisher": "ELLE",
-  "date": "2026-12-08T08:00:00+00:00"
+  "headline": "Indian wedding budgets rise to ₹40.9 lakh as couples rethink celebrations",
+  "publisher": "Business Standard",
+  "date": "2026-12-07T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -526,12 +526,6 @@
   "headline": "Readers share their memories from Mold wedding venue that's set to return in 2027",
   "publisher": "Leader Live",
   "date": "2026-12-25T08:18:00+00:00"
- },
- {
-  "query": "wedding venue hotel opening",
-  "headline": "Whitchurch couple who built successful wedding venue take on major new project",
-  "publisher": "Whitchurch Herald",
-  "date": "2026-12-15T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -576,6 +570,12 @@
   "date": "2026-12-22T23:10:58+00:00"
  },
  {
+  "query": "wedding venue hotel opening",
+  "headline": "Radisson Hotel Group signs 10 hotels across India and Nepal, strengthening its presence in key business and leisure destinations",
+  "publisher": "Hospitality Net",
+  "date": "2026-12-01T08:00:00+00:00"
+ },
+ {
   "query": "events industry UK",
   "headline": "Event industry trends 2027: 9 predictions to plan around",
   "publisher": "SquareMeal",
@@ -603,7 +603,7 @@
   "query": "events industry UK",
   "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
   "publisher": "IMechE",
-  "date": "2026-12-24T01:57:09+00:00"
+  "date": "2026-12-24T09:08:08+00:00"
  },
  {
   "query": "events industry UK",
@@ -637,15 +637,15 @@
  },
  {
   "query": "events industry UK",
-  "headline": "New All-Party Parliamentary Group for Esports to support UK esports, sim sports and virtual sports athletes",
-  "publisher": "Loughborough University",
+  "headline": "Opinions from credit industry professionals - A look back at Credit Week City Series 2026 with Kitty Wood",
+  "publisher": "Credit Strategy",
   "date": "2026-12-02T08:00:00+00:00"
  },
  {
   "query": "events industry UK",
-  "headline": "NGR Group launches North American/EMEA business events community",
-  "publisher": "Conference & Meetings World",
-  "date": "2026-12-01T08:00:00+00:00"
+  "headline": "New All-Party Parliamentary Group for Esports to support UK esports, sim sports and virtual sports athletes",
+  "publisher": "Loughborough University",
+  "date": "2026-12-02T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -691,9 +691,9 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "Matt Damon Picks Zendaya’s Wedding Over Taylor Swift’s",
-  "publisher": "AOL.co.uk",
-  "date": "2026-12-03T08:00:00+00:00"
+  "headline": "Event industry trends 2027: 9 predictions to plan around",
+  "publisher": "SquareMeal",
+  "date": "2026-12-09T08:00:00+00:00"
  },
  {
   "query": "wedding survey UK",
@@ -703,21 +703,9 @@
  },
  {
   "query": "wedding survey UK",
-  "headline": "Rural sentiment improves, urban confidence stays flat, RBI surveys show",
-  "publisher": "Business Standard",
-  "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
   "headline": "Indian Bride Walks Out of Government-Sponsored Wedding After Officials Refuse to Let Her Marry in Jeans",
   "publisher": "Fashion Times UK",
   "date": "2026-12-27T13:19:53+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Katrina Kaif plants a sweet kiss on Vicky Kaushal as they celebrate fifth wedding anniversary",
-  "publisher": "Lokmat",
-  "date": "2026-12-09T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
