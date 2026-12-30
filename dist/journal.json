@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T09:15:03+00:00",
+ "generated": "2026-12-30T12:46:45+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -10790,7 +10790,7 @@
   }
  },
  "research": {
-  "generated": "2026-12-30T09:14+00:00",
+  "generated": "2026-12-30T12:46+00:00",
   "rising_searches": {
    "date": "2026-12-28",
    "compared_with": "2026-12-21",
@@ -12741,6 +12741,14 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.hospitalitynet.org/opinion/4136262/dont-keep-your-best-experiences-a-secret-why-promoting-on-site-offers-is-a-win-win",
+    "title": "Don’t Keep Your Best Experiences a Secret: Why Promoting On-Site Offers Is a Win-Win",
+    "summary": "Hotels leave ancillary revenue on the table by failing to promote spas, restaurants and experiences; well-timed digital channels can automate offers and boost both guest satisfaction and yield.",
+    "date": "2026-12-30T11:13:05+00:00",
+    "publisher": "Hospitality Net",
+    "kind": "travel"
+   },
+   {
     "url": "https://www.tatler.com/article/made-to-measure-11-of-the-most-spectacular-wedding-dresses-of-all-time",
     "title": "Made to measure: 11 of the most spectacular wedding dresses of all time",
     "summary": "From Katharine, Duchess of Kent to Paris Hilton, these society brides delivered wedding dresses for the ages…",
@@ -12827,6 +12835,15 @@
    },
    {
     "url": "https://www.msn.com/en-in/travel/parks/from-destination-weddings-to-wildlife-gujarat-rolls-out-ambitious-tourism-policy-for-2030/ar-AA2kwXg6",
+    "title": "From destination weddings to wildlife: Gujarat rolls out ambitious tourism policy for 2030",
+    "summary": "Gujarat's tourism policy aims to expand tourism across every district, including lesser-explored regions. The state will also upgrade 48 existing eco-tourism sites and identify 50 new destinations to ...",
+    "date": "2026-12-29T03:07:10+00:00",
+    "publisher": "Business Today on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
+    "url": "https://www.msn.com/en-in/money/general/from-destination-weddings-to-wildlife-gujarat-rolls-out-ambitious-tourism-policy-for-2030/ar-AA2kwXg6",
     "title": "From destination weddings to wildlife: Gujarat rolls out ambitious tourism policy for 2030",
     "summary": "Gujarat's tourism policy aims to expand tourism across every district, including lesser-explored regions. The state will also upgrade 48 existing eco-tourism sites and identify 50 new destinations to ...",
     "date": "2026-12-29T03:07:10+00:00",
@@ -13248,24 +13265,6 @@
     "date": "2026-12-24T19:01:58+00:00",
     "publisher": "Vogue",
     "kind": "luxury"
-   },
-   {
-    "url": "https://www.thenews.com.pk/latest/1428960-bianca-censori-unveils-unusual-wedding-performance-for-kanye-west",
-    "title": "Bianca Censori unveils unusual wedding performance for Kanye West",
-    "summary": "Bianca Censori gave her husband, Kanye West, a dramatic performance during their wedding celebration.The 31-year-old designer shared an insider look at it as well by dropping the video on ...",
-    "date": "2026-12-24T17:37:00+00:00",
-    "publisher": "The News International",
-    "kind": "news",
-    "query": "Instagram wedding trend"
-   },
-   {
-    "url": "https://travel.economictimes.indiatimes.com/blog/from-gccs-to-leisure-tourism-the-changing-demand-drivers-of-indian-hospitality/137040837",
-    "title": "From GCCs to leisure tourism, the changing demand drivers of Indian hospitality",
-    "summary": "The Indian hospitality market is no longer being shaped by one dominant category of traveller. The improvement in occupancy and room rates is particularly encouraging. It suggests that demand is ...",
-    "date": "2026-12-24T16:00:00+00:00",
-    "publisher": "ET TravelWorld",
-    "kind": "news",
-    "query": "hospitality weddings"
    }
   ],
   "headlines": [
@@ -13421,12 +13420,6 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
-    "publisher": "Yahoo",
-    "date": "2026-12-23T18:13:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "This 5-Minute ‘Bridal Arms’ Workout Has Millions of Views—I Tried It for 10 Days",
     "publisher": "The Everygirl",
     "date": "2026-12-22T17:10:48+00:00"
@@ -13439,21 +13432,9 @@
    },
    {
     "query": "viral wedding TikTok",
-    "headline": "‘They create a sense of nostalgia’: NI schoolboy goes viral on TikTok with his take on classic Christmas carols",
-    "publisher": "Belfast Telegraph",
-    "date": "2026-12-19T08:00:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
     "headline": "‘The best Christmas present’: Man goes viral on TikTok with Kent panto stage proposal",
     "publisher": "Kent Online",
     "date": "2026-12-23T16:54:00+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "Bride’s Video Sparks Debate Over Sister and Maid of Honour’s Looks at Groom",
-    "publisher": "International Business Times",
-    "date": "2026-12-15T08:00:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -13484,6 +13465,24 @@
     "headline": "Chester County Couple's Viral Wedding Dance Videos Spark a Cross-Country Tour Plan",
     "publisher": "Hoodline",
     "date": "2026-12-23T01:23:35+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Peller, Jarvis Disclose Total Dollars Sprayed At Wedding",
+    "publisher": "LEADERSHIP Newspapers",
+    "date": "2026-12-30T06:01:13+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
+    "publisher": "Legit.ng",
+    "date": "2026-12-06T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "A 29 year old spent $680 on a Sony camcorder and $290 on a website; her wedding side hustle generated $36",
+    "publisher": "The Times of India",
+    "date": "2026-12-10T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -13547,15 +13546,15 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Sunil Mittal's son's Bhutan wedding was a showcase of stunning couture, brides-to-be take notes | Fashion Trends",
-    "publisher": "Hindustan Times",
-    "date": "2026-12-30T06:45:07+00:00"
+    "headline": "Vows of Change",
+    "publisher": "The New Indian Express",
+    "date": "2026-12-20T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
-    "publisher": "India Today",
-    "date": "2026-12-20T08:00:00+00:00"
+    "headline": "Marc Anthony snubbed by eldest daughter at her wedding after skipping his twins’ graduation",
+    "publisher": "Yahoo",
+    "date": "2026-12-17T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -13577,6 +13576,12 @@
    },
    {
     "query": "Pinterest wedding trends",
+    "headline": "I Dressed Like My Pinterest Board for a Week",
+    "publisher": "Who What Wear",
+    "date": "2026-12-06T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
     "headline": "Pinterest Thinks These Trends Will Take Over In 2027, So I Did The Shopping For You",
     "publisher": "HuffPost UK",
     "date": "2026-12-29T07:05:17+00:00"
@@ -13595,9 +13600,9 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "I Dressed Like My Pinterest Board for a Week",
-    "publisher": "Who What Wear",
-    "date": "2026-12-06T08:00:00+00:00"
+    "headline": "Pinterest Just Revealed Its 2027 Trend Forecast—and Apparently, the Older Your Home Looks, the Better",
+    "publisher": "Real Simple",
+    "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -13607,8 +13612,8 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Pinterest Just Revealed Its 2027 Trend Forecast—and Apparently, the Older Your Home Looks, the Better",
-    "publisher": "Real Simple",
+    "headline": "Our Favourite Trend From The Pinterest Predicts 2027 Report",
+    "publisher": "29Secrets",
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
@@ -13619,14 +13624,8 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Our Favourite Trend From The Pinterest Predicts 2027 Report",
-    "publisher": "29Secrets",
-    "date": "2026-12-08T08:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
-    "headline": "Pinterest predicts 2027's top food, fashion and lifestyle trends",
-    "publisher": "RTE.ie",
+    "headline": "Pinterest's 2027 forecast: 21 trends, 189 numbers and no time frame",
+    "publisher": "PPC Land",
     "date": "2026-12-09T08:00:00+00:00"
    }
   ],
