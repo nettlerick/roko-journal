@@ -73,7 +73,56 @@
  "series": "Journal",
  "date": "2026-12-31T02:04",
  "updated": "2026-12-31T02:04",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Friedrich Haag, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:2015_04_07_006_Adox_Roll-film_box-camera.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-guest-etiquette-for-couples-and-guests/cover.webp",
+   "width": 1802,
+   "height": 1013,
+   "alt": "Camera on a plain background",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@6bd5d7741788a2a8d67864d9d0406675207c7ac0/media/wedding-guest-etiquette-for-couples-and-guests/cover.webp"
+  },
+  {
+   "credit": "Photo: Nadiaweb83, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Banquet_Hall_Nadiya_hotel.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-guest-etiquette-for-couples-and-guests/1.webp",
+   "width": 1600,
+   "height": 1067,
+   "alt": "Banquet hall laid for dinner under chandeliers",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@6bd5d7741788a2a8d67864d9d0406675207c7ac0/media/wedding-guest-etiquette-for-couples-and-guests/1.webp"
+  },
+  {
+   "credit": "Photo: Petar Milošević, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Christmas_table_(Serbian_cuisine).jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-guest-etiquette-for-couples-and-guests/2.webp",
+   "width": 1600,
+   "height": 1157,
+   "alt": "Dinner table set for guests",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@6bd5d7741788a2a8d67864d9d0406675207c7ac0/media/wedding-guest-etiquette-for-couples-and-guests/2.webp"
+  },
+  {
+   "credit": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Entrance_lobby_of_Amantaka_luxury_Resort_%26_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/wedding-guest-etiquette-for-couples-and-guests/3.webp",
+   "width": 1600,
+   "height": 1010,
+   "alt": "Lobby of a luxury hotel",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@6bd5d7741788a2a8d67864d9d0406675207c7ac0/media/wedding-guest-etiquette-for-couples-and-guests/3.webp"
+  }
+ ],
  "categories": [
   "wedding-planning"
  ]
