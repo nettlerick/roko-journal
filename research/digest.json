@@ -1,6 +1,22 @@
 {
- "generated": "2026-12-31T13:01+00:00",
+ "generated": "2027-01-01T02:01+00:00",
  "feed_items": [
+  {
+   "url": "https://www.tatler.com/article/best-society-weddings-2027",
+   "title": "The 7 best weddings on the horizon in 2027: so will you make the guestlist?",
+   "summary": "From the grandson of Princess Margaret to the princess of Saville Row, these are the weddings to know about in 2027",
+   "date": "2027-01-01T00:01:00+00:00",
+   "publisher": "Tatler",
+   "kind": "luxury"
+  },
+  {
+   "url": "https://www.vogue.com/slideshow/memorable-celebrity-couple-style-2026",
+   "title": "The Most Memorable Celebrity Couple Style From 2026",
+   "summary": "What is 2026’s answer to Britney and Justin’s matching denim or Posh and Becks’ purple wedding get-ups?",
+   "date": "2026-12-31T13:00:00+00:00",
+   "publisher": "Vogue",
+   "kind": "luxury"
+  },
   {
    "url": "https://www.hospitalitynet.org/editorial/4136116/2027-on-the-calendar-events-connections-and-the-year-ahead-in-hospitality",
    "title": "2027 on the Calendar: Events, Connections, and the Year Ahead in Hospitality",
@@ -8,6 +24,15 @@
    "date": "2026-12-31T08:27:00+00:00",
    "publisher": "Hospitality Net",
    "kind": "travel"
+  },
+  {
+   "url": "https://www.thescarboroughnews.co.uk/news/people/ten-years-after-saying-i-do-couple-return-to-reopen-historic-scarborough-hotel-9534365",
+   "title": "Ten years after Saying ‘I Do’, couple return to reopen historic Scarborough hotel",
+   "summary": "Chloe and Wes Nunns have returned to the former Ox Pasture Hall, where they married a decade ago, to reopen the much-loved North Yorkshire venue as Asquith Hall Hotel & Spa.",
+   "date": "2026-12-31T05:10:00+00:00",
+   "publisher": "The Scarborough News",
+   "kind": "news",
+   "query": "hospitality weddings"
   },
   {
    "url": "https://www.forbes.com/sites/rebeccahughes/2026/12/31/why-couples-are-looking-to-morocco-for-destination-weddings-in-2027/",
@@ -1739,32 +1764,6 @@
    "publisher": "Hindustan Times",
    "kind": "news",
    "query": "wedding trends"
-  },
-  {
-   "url": "https://menafn.com/1112143658/Dubai-To-Require-Paid-Permit-For-Wedding-And-Social-Event-Photography-From-Jan-2027",
-   "title": "Dubai To Require Paid Permit For Wedding And Social Event Photography From Jan 2027",
-   "summary": "(MENAFN- Khaleej Times) Photographers and photography companies in Dubai will need to obtain a permit to cover weddings and public social events from January 1, 2027, the Dubai Media Council has ...",
-   "date": "2026-12-20T00:36:00+00:00",
-   "publisher": "Mena FN",
-   "kind": "news",
-   "query": "Dubai wedding"
-  },
-  {
-   "url": "https://www.msn.com/en-in/news/other/the-latest-wedding-flex-getting-a-gorilla-to-embarrass-the-groom/ar-AA2jXzHm",
-   "title": "The latest wedding flex? Getting a gorilla to embarrass the groom",
-   "summary": "From wedding dance floors to viral Instagram Reels, men in gorilla suits are giving a whole new meaning to the term 'party animal'. What some dismiss as cringe has grown into a business of its own.",
-   "date": "2026-12-19T20:44:00+00:00",
-   "publisher": "India Today on MSN",
-   "kind": "news",
-   "query": "Instagram wedding trend"
-  },
-  {
-   "url": "https://www.hospitalitynet.org/whitepaper/4136167/how-hotel-groups-roll-out-ai-agents-across-a-portfolio-lessons-from-dextr-ais-work-with-a-50-property-chain",
-   "title": "How Hotel Groups Roll Out AI Agents Across a Portfolio: Lessons From Dextr AI's Work With a 50+ Property Chain",
-   "summary": "Dextr AI outlines a seven-step portfolio rollout framework based on a 50+ property chain deployment that generated $80K incremental revenue per property in two months, with 70%+ call containment.",
-   "date": "2026-12-19T19:09:44+00:00",
-   "publisher": "Hospitality Net",
-   "kind": "travel"
   }
  ],
  "rising_searches": {
@@ -3687,76 +3686,76 @@
  ],
  "headlines": [
   {
-   "query": "wedding industry",
-   "headline": "Cornwall cake designer wins prestigious regional wedding industry award",
-   "publisher": "Cornwall's Rewind Radio",
-   "date": "2026-12-07T10:18:00+00:00"
-  },
-  {
-   "query": "wedding industry",
-   "headline": "Drenagh Estate wins two awards at National Wedding Industry Awards 2026",
-   "publisher": "www.limavadynow.co.uk",
-   "date": "2026-12-03T14:28:00+00:00"
-  },
-  {
-   "query": "wedding industry",
-   "headline": "Colwick wedding ice cream business wins East Midlands industry award",
-   "publisher": "West Bridgford Wire",
-   "date": "2026-12-02T16:19:09+00:00"
-  },
-  {
-   "query": "wedding industry",
-   "headline": "Yeovil wedding planner wins South West award after bold rebrand",
-   "publisher": "Somerset County Gazette",
-   "date": "2026-12-10T08:00:00+00:00"
-  },
-  {
-   "query": "wedding industry",
-   "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
-   "publisher": "Teesside Live",
-   "date": "2026-12-26T00:01:00+00:00"
-  },
-  {
-   "query": "wedding industry",
-   "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
-   "publisher": "Keighley News",
+   "query": "wedding trends",
+   "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
+   "publisher": "Vogue",
    "date": "2026-12-05T08:00:00+00:00"
   },
   {
-   "query": "wedding industry",
-   "headline": "Lechlade mum-of-three scoops prestigious wedding industry award",
-   "publisher": "Wilts and Gloucestershire Standard",
-   "date": "2026-12-09T08:00:00+00:00"
+   "query": "wedding trends",
+   "headline": "Striking a ‘Tre Corde’ with Northern Ireland wedding trends",
+   "publisher": "NorthernIrelandWorld",
+   "date": "2026-12-30T09:37:00+00:00"
   },
   {
-   "query": "wedding industry",
-   "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
-   "publisher": "Gedling Eye",
-   "date": "2026-12-03T08:00:00+00:00"
+   "query": "wedding trends",
+   "headline": "The 2026 wedding trends that are in—and out—this year",
+   "publisher": "Vogue Singapore",
+   "date": "2026-12-23T09:11:12+00:00"
   },
   {
-   "query": "wedding industry",
-   "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
-   "publisher": "Telegraph and Argus",
-   "date": "2026-12-05T08:00:00+00:00"
+   "query": "wedding trends",
+   "headline": "The 5 Wedding Flower Trends Florists Say Will Be Everywhere in 2027",
+   "publisher": "ELLE",
+   "date": "2026-12-07T08:00:00+00:00"
   },
   {
-   "query": "wedding industry",
-   "headline": "Bournemouth bridal boutique named among the best in the south west",
-   "publisher": "Bournemouth Echo",
+   "query": "wedding trends",
+   "headline": "Best wedding venues in Leeds: 10 must-see venues for every kind of celebration",
+   "publisher": "SquareMeal",
    "date": "2026-12-10T08:00:00+00:00"
   },
   {
-   "query": "wedding industry",
-   "headline": "Wedding planner celebrates dream come true after scooping prestigious regional award",
-   "publisher": "InYourArea",
-   "date": "2026-12-02T08:00:00+00:00"
+   "query": "wedding trends",
+   "headline": "Karen Millen returns to bridal with new collection ‘The Art of Forever’",
+   "publisher": "FashionUnited UK",
+   "date": "2026-12-23T10:39:09+00:00"
   },
   {
-   "query": "wedding industry",
-   "headline": "Hampshire wedding photographer wins wedding photography award for fifth time",
-   "publisher": "Hampshire Chronicle",
-   "date": "2026-12-23T12:00:00+00:00"
+   "query": "wedding trends",
+   "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
+   "publisher": "Vogue Arabia",
+   "date": "2026-12-17T08:00:00+00:00"
+  },
+  {
+   "query": "wedding trends",
+   "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
+   "publisher": "The Irish News",
+   "date": "2026-12-05T08:00:00+00:00"
+  },
+  {
+   "query": "wedding trends",
+   "headline": "Camille Rowe's Minimalist Elegant Wedding Look in Paris",
+   "publisher": "Who What Wear",
+   "date": "2026-12-18T08:00:00+00:00"
+  },
+  {
+   "query": "wedding trends",
+   "headline": "The biggest floral trends for 2027: Flowers as art",
+   "publisher": "FloralDaily",
+   "date": "2026-12-03T13:41:26+00:00"
+  },
+  {
+   "query": "wedding trends",
+   "headline": "A Shopping Director’s Wedding Essentials, From Designer Rentals to $22 Slippers",
+   "publisher": "Popsugar",
+   "date": "2026-12-22T08:00:00+00:00"
+  },
+  {
+   "query": "wedding trends",
+   "headline": "Getting married in 2027? These are the bridal outfit trends worth bookmarking",
+   "publisher": "Vogue India",
+   "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "query": "viral wedding TikTok",
@@ -3820,15 +3819,15 @@
   },
   {
    "query": "viral wedding TikTok",
-   "headline": "Peller, Jarvis Disclose Total Dollars Sprayed At Wedding",
-   "publisher": "LEADERSHIP Newspapers",
-   "date": "2026-12-31T09:23:08+00:00"
-  },
-  {
-   "query": "viral wedding TikTok",
    "headline": "Chester County Couple's Viral Wedding Dance Videos Spark a Cross-Country Tour Plan",
    "publisher": "Hoodline",
    "date": "2026-12-23T01:23:35+00:00"
+  },
+  {
+   "query": "viral wedding TikTok",
+   "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
+   "publisher": "Legit.ng",
+   "date": "2026-12-06T08:00:00+00:00"
   },
   {
    "query": "wedding Instagram trend",
@@ -3898,8 +3897,8 @@
   },
   {
    "query": "wedding Instagram trend",
-   "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
-   "publisher": "India Today",
+   "headline": "Vows of Change",
+   "publisher": "The New Indian Express",
    "date": "2026-12-20T08:00:00+00:00"
   },
   {
@@ -4066,6 +4065,12 @@
   },
   {
    "query": "destination wedding trend",
+   "headline": "Destination Weddings Pakistan's Changing Wedding Trends | Awaz Promo",
+   "publisher": "Aaj English TV",
+   "date": "2026-12-30T18:17:03+00:00"
+  },
+  {
+   "query": "destination wedding trend",
    "headline": "The Wedding Sign Trend Taking Over Receptions Has a Surprisingly Complicated Backstory",
    "publisher": "Cosmopolitan",
    "date": "2026-12-23T15:58:36+00:00"
@@ -4078,6 +4083,12 @@
   },
   {
    "query": "destination wedding trend",
+   "headline": "‘Luxury of time’: New Aussie wedding trend",
+   "publisher": "News.com.au",
+   "date": "2026-12-27T17:01:04+00:00"
+  },
+  {
+   "query": "destination wedding trend",
    "headline": "Destination weddings reincarnate as wellness retreats",
    "publisher": "The Financial Express",
    "date": "2026-12-19T17:09:05+00:00"
@@ -4087,12 +4098,6 @@
    "headline": "Rs 41 Lakh On A Wedding? Why Indian Households Spend Nearly A Year's Income On One Event",
    "publisher": "NDTV Profit",
    "date": "2026-12-10T08:00:00+00:00"
-  },
-  {
-   "query": "destination wedding trend",
-   "headline": "‘Luxury of time’: New Aussie wedding trend",
-   "publisher": "News.com.au",
-   "date": "2026-12-27T17:01:04+00:00"
   },
   {
    "query": "destination wedding trend",
@@ -4111,12 +4116,6 @@
    "headline": "Are Theatrical Weddings the Next Big Trend? Inside Kanye West and Bianca Censori’s Creative Celebration",
    "publisher": "Metro.Style",
    "date": "2026-12-26T15:34:45+00:00"
-  },
-  {
-   "query": "destination wedding trend",
-   "headline": "Not Emerald-Cut, Not Oval: Elle Fanning's Engagement Ring Will Be a Major 2027 Trend",
-   "publisher": "Who What Wear",
-   "date": "2026-12-02T08:00:00+00:00"
   },
   {
    "query": "wedding venue hotel opening",
@@ -4138,6 +4137,12 @@
   },
   {
    "query": "wedding venue hotel opening",
+   "headline": "Best wedding venues in Yorkshire: 18 picturesque spots",
+   "publisher": "SquareMeal",
+   "date": "2026-12-21T08:00:00+00:00"
+  },
+  {
+   "query": "wedding venue hotel opening",
    "headline": "These are the hottest hotels opening in the UK for 2027",
    "publisher": "The Times",
    "date": "2026-12-24T05:00:00+00:00"
@@ -4156,15 +4161,15 @@
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "New Gibbon Bridge Hotel owners seek legal status for outdoor dining facilities",
-   "publisher": "Lancashire Telegraph",
-   "date": "2026-12-09T08:00:00+00:00"
+   "headline": "New UK hotels 2027: The year’s most-anticipated openings",
+   "publisher": "Boutique Hotelier",
+   "date": "2026-12-16T08:00:00+00:00"
   },
   {
    "query": "wedding venue hotel opening",
-   "headline": "Crewe Hall Hotel rounds off major refurbishment",
-   "publisher": "Boutique Hotelier",
-   "date": "2026-12-16T07:46:12+00:00"
+   "headline": "New Gibbon Bridge Hotel owners seek legal status for outdoor dining facilities",
+   "publisher": "Lancashire Telegraph",
+   "date": "2026-12-09T08:00:00+00:00"
   },
   {
    "query": "wedding venue hotel opening",
@@ -4183,84 +4188,6 @@
    "headline": "Where is Pemberley in Pride and Prejudice? 11 Netflix sets",
    "publisher": "La Revue des Hôtels",
    "date": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "query": "wedding venue hotel opening",
-   "headline": "Cricklade House cancels weddings after going into administration",
-   "publisher": "BBC",
-   "date": "2026-12-09T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Bank of England conference on growth: Long-term capital and high-growth firms",
-   "publisher": "Bank of England",
-   "date": "2026-12-16T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Creative Industries Jobs Plan",
-   "publisher": "GOV.UK",
-   "date": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "In-person event: CRE Roundtable - UK and Europe Commercial Property Outlook 2027 - what to watch out for",
-   "publisher": "Capital Economics",
-   "date": "2026-12-02T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Formula Student - Institution of Mechanical Engineers - Institution of Mechanical Engineers",
-   "publisher": "IMechE",
-   "date": "2026-12-16T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "The AHDB Big Scottish Crops Conference",
-   "publisher": "AHDB",
-   "date": "2026-12-10T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Events industry must challenge convention in 2027, predicts Lemon Lane",
-   "publisher": "Conference News",
-   "date": "2026-12-21T11:13:37+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "What Can Event Organisers Learn from an Event That Has Lasted 250 Years?",
-   "publisher": "Event Industry News",
-   "date": "2026-12-08T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Hospitality in the UK: industry profile",
-   "publisher": "ICAEW.com",
-   "date": "2026-12-22T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "How UK developers can adapt and overcome recent global economic events",
-   "publisher": "Planning, Building & Construction Today",
-   "date": "2026-12-15T12:23:54+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "New All-Party Parliamentary Group for Esports to support UK esports, sim sports and virtual sports athletes",
-   "publisher": "Loughborough University",
-   "date": "2026-12-02T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Festive cheer: How Hearst UK uses its annual Christmas Market to deepen audience engagement",
-   "publisher": "FIPP",
-   "date": "2026-12-16T08:00:00+00:00"
-  },
-  {
-   "query": "events industry UK",
-   "headline": "Industry News: Isle of Skye restaurant manager crowned best in UK",
-   "publisher": "Scottish Tourism Alliance",
-   "date": "2026-12-14T08:00:00+00:00"
   },
   {
    "query": "wedding survey UK",
@@ -4336,12 +4263,6 @@
   },
   {
    "query": "wedding costs",
-   "headline": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
-   "publisher": "Livemint",
-   "date": "2026-12-11T08:00:00+00:00"
-  },
-  {
-   "query": "wedding costs",
    "headline": "Wedding planner's new global platform to help couples take stress out of the big day",
    "publisher": "Chester Standard",
    "date": "2026-12-07T08:00:00+00:00"
@@ -4360,9 +4281,21 @@
   },
   {
    "query": "wedding costs",
+   "headline": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
+   "publisher": "Livemint",
+   "date": "2026-12-11T08:00:00+00:00"
+  },
+  {
+   "query": "wedding costs",
    "headline": "Tech-led global wedding planning platform launches in Lancashire",
    "publisher": "Lancashire Business View",
    "date": "2026-12-07T08:00:00+00:00"
+  },
+  {
+   "query": "wedding costs",
+   "headline": "“Too Petty”: Woman Excludes Brother’s Long-Term GF From Wedding, He Cancels Her $12K Venue Gift",
+   "publisher": "Bored Panda",
+   "date": "2026-12-28T19:07:31+00:00"
   },
   {
    "query": "wedding costs",
@@ -4375,12 +4308,6 @@
    "headline": "A season for giving: how to pass on wealth tax-efficiently",
    "publisher": "St Albans Times",
    "date": "2026-12-16T18:30:56+00:00"
-  },
-  {
-   "query": "wedding costs",
-   "headline": "“Too Petty”: Woman Excludes Brother’s Long-Term GF From Wedding, He Cancels Her $12K Venue Gift",
-   "publisher": "Bored Panda",
-   "date": "2026-12-28T19:07:31+00:00"
   },
   {
    "query": "wedding costs",

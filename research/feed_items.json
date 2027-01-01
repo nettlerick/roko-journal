@@ -1,11 +1,36 @@
 [
  {
+  "url": "https://www.tatler.com/article/best-society-weddings-2027",
+  "title": "The 7 best weddings on the horizon in 2027: so will you make the guestlist?",
+  "summary": "From the grandson of Princess Margaret to the princess of Saville Row, these are the weddings to know about in 2027",
+  "date": "2027-01-01T00:01:00+00:00",
+  "publisher": "Tatler",
+  "kind": "luxury"
+ },
+ {
+  "url": "https://www.vogue.com/slideshow/memorable-celebrity-couple-style-2026",
+  "title": "The Most Memorable Celebrity Couple Style From 2026",
+  "summary": "What is 2026’s answer to Britney and Justin’s matching denim or Posh and Becks’ purple wedding get-ups?",
+  "date": "2026-12-31T13:00:00+00:00",
+  "publisher": "Vogue",
+  "kind": "luxury"
+ },
+ {
   "url": "https://www.hospitalitynet.org/editorial/4136116/2027-on-the-calendar-events-connections-and-the-year-ahead-in-hospitality",
   "title": "2027 on the Calendar: Events, Connections, and the Year Ahead in Hospitality",
   "summary": "For the tenth year running, Hospitality Net closes the year with its calendar of industry events, so you can plan your 2027 online or as a PDF.",
   "date": "2026-12-31T08:27:00+00:00",
   "publisher": "Hospitality Net",
   "kind": "travel"
+ },
+ {
+  "url": "https://www.thescarboroughnews.co.uk/news/people/ten-years-after-saying-i-do-couple-return-to-reopen-historic-scarborough-hotel-9534365",
+  "title": "Ten years after Saying ‘I Do’, couple return to reopen historic Scarborough hotel",
+  "summary": "Chloe and Wes Nunns have returned to the former Ox Pasture Hall, where they married a decade ago, to reopen the much-loved North Yorkshire venue as Asquith Hall Hotel & Spa.",
+  "date": "2026-12-31T05:10:00+00:00",
+  "publisher": "The Scarborough News",
+  "kind": "news",
+  "query": "hospitality weddings"
  },
  {
   "url": "https://www.forbes.com/sites/rebeccahughes/2026/12/31/why-couples-are-looking-to-morocco-for-destination-weddings-in-2027/",
@@ -11963,14 +11988,5 @@
   "publisher": "IBTimes UK",
   "kind": "news",
   "query": "wedding guests cost"
- },
- {
-  "url": "https://www.vogue.com/article/meet-the-indian-wedding-stylists-brands-need-to-know",
-  "title": "Meet the Indian Wedding Stylists Brands Need to Know",
-  "summary": "The $130 billion Indian wedding market is one of luxury’s biggest opportunities. It’s estimated that Indians spend almost twice as much on weddings as they do on education, with eight to 10 million ...",
-  "date": "2026-09-02T21:30:00+00:00",
-  "publisher": "Vogue",
-  "kind": "news",
-  "query": "wedding season India"
  }
 ]
