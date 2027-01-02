@@ -85,12 +85,6 @@
  },
  {
   "query": "wedding industry",
-  "headline": "Colwick wedding ice cream business wins East Midlands industry award",
-  "publisher": "West Bridgford Wire",
-  "date": "2026-12-02T16:19:09+00:00"
- },
- {
-  "query": "wedding industry",
   "headline": "Yeovil wedding planner wins South West award after bold rebrand",
   "publisher": "Somerset County Gazette",
   "date": "2026-12-10T08:00:00+00:00"
@@ -103,27 +97,15 @@
  },
  {
   "query": "wedding industry",
+  "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
+  "publisher": "Teesside Live",
+  "date": "2026-12-26T00:01:00+00:00"
+ },
+ {
+  "query": "wedding industry",
   "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
   "publisher": "Gedling Eye",
   "date": "2026-12-03T08:00:00+00:00"
- },
- {
-  "query": "wedding industry",
-  "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
-  "publisher": "Telegraph and Argus",
-  "date": "2026-12-05T08:00:00+00:00"
- },
- {
-  "query": "wedding industry",
-  "headline": "Double honour for bridal shop less than two years after opening",
-  "publisher": "Burnley Express",
-  "date": "2026-12-11T08:00:00+00:00"
- },
- {
-  "query": "wedding industry",
-  "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
-  "publisher": "Yahoo News UK",
-  "date": "2026-12-26T00:01:00+00:00"
  },
  {
   "query": "wedding industry",
@@ -133,15 +115,33 @@
  },
  {
   "query": "wedding industry",
-  "headline": "Leading honour for Macdonald Norwood Hall’s weddings team",
-  "publisher": "Aberdeen & Grampian Chamber of Commerce",
-  "date": "2026-12-23T14:17:23+00:00"
+  "headline": "Double honour for bridal shop less than two years after opening",
+  "publisher": "Burnley Express",
+  "date": "2026-12-11T08:00:00+00:00"
  },
  {
   "query": "wedding industry",
   "headline": "Normanton travel business owner celebrates Yorkshire Wedding Awards win just 12 months after launch",
   "publisher": "Wakefield Express",
   "date": "2026-12-27T14:00:00+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Leading honour for Macdonald Norwood Hall’s weddings team",
+  "publisher": "Aberdeen & Grampian Chamber of Commerce",
+  "date": "2026-12-23T14:17:23+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Las Vegas Wedding Industry Feels the Strain as Marriage Licenses Drop",
+  "publisher": "102.7 Coyote Country",
+  "date": "2026-12-29T15:57:22+00:00"
+ },
+ {
+  "query": "wedding industry",
+  "headline": "Buyout firms bet on weddings in fast-aging South Korea",
+  "publisher": "KED Global",
+  "date": "2026-12-31T11:18:00+00:00"
  },
  {
   "query": "viral wedding TikTok",
@@ -152,7 +152,7 @@
  {
   "query": "viral wedding TikTok",
   "headline": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
-  "publisher": "Upworthy",
+  "publisher": "Yahoo News Singapore",
   "date": "2026-12-23T18:13:00+00:00"
  },
  {
@@ -193,6 +193,12 @@
  },
  {
   "query": "viral wedding TikTok",
+  "headline": "Man shares how not getting a wedding invite made him end a 10-year friendship, and it struck a chord",
+  "publisher": "Upworthy",
+  "date": "2026-12-21T08:00:00+00:00"
+ },
+ {
+  "query": "viral wedding TikTok",
   "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
   "publisher": "MadameNoire",
   "date": "2026-12-08T08:00:00+00:00"
@@ -208,12 +214,6 @@
   "headline": "Chester County Couple's Viral Wedding Dance Videos Spark a Cross-Country Tour Plan",
   "publisher": "Hoodline",
   "date": "2026-12-23T01:23:35+00:00"
- },
- {
-  "query": "viral wedding TikTok",
-  "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
-  "publisher": "Legit.ng",
-  "date": "2026-12-06T08:00:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -259,15 +259,15 @@
  },
  {
   "query": "wedding Instagram trend",
-  "headline": "Amna Youzasaif ties the knot, shares glimpses of wedding celebrations",
-  "publisher": "The Express Tribune",
-  "date": "2026-12-30T16:04:34+00:00"
- },
- {
-  "query": "wedding Instagram trend",
   "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
   "publisher": "Legit.ng",
   "date": "2026-12-06T08:00:00+00:00"
+ },
+ {
+  "query": "wedding Instagram trend",
+  "headline": "Amna Youzasaif ties the knot, shares glimpses of wedding celebrations",
+  "publisher": "The Express Tribune",
+  "date": "2026-12-30T16:04:34+00:00"
  },
  {
   "query": "wedding Instagram trend",
@@ -277,15 +277,15 @@
  },
  {
   "query": "wedding Instagram trend",
-  "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
-  "publisher": "India Today",
-  "date": "2026-12-20T08:00:00+00:00"
+  "headline": "Bride Demands N8.5m Compensation From Fashion Designer Over Delayed Wedding Outfit",
+  "publisher": "TVC News",
+  "date": "2026-12-24T16:24:00+00:00"
  },
  {
   "query": "wedding Instagram trend",
-  "headline": "Dutch woman says Indians take their hospitality for granted, shares guests sometimes pay for their wedding",
-  "publisher": "The Economic Times",
-  "date": "2026-12-21T08:00:00+00:00"
+  "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
+  "publisher": "India Today",
+  "date": "2026-12-20T08:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
@@ -295,20 +295,20 @@
  },
  {
   "query": "Pinterest wedding trends",
-  "headline": "Pinterest Predicts 2027: Top Beauty & Nail Trends",
+  "headline": "Pinterest Predicts 2027: Top Beauty & Nail Trends | PB news",
   "publisher": "Professional Beauty",
-  "date": "2026-12-08T08:00:00+00:00"
- },
- {
-  "query": "Pinterest wedding trends",
-  "headline": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
-  "publisher": "BeautyMatter",
   "date": "2026-12-08T08:00:00+00:00"
  },
  {
   "query": "Pinterest wedding trends",
   "headline": "Pinterest Predicts 2027",
   "publisher": "Pinterest Newsroom",
+  "date": "2026-12-08T08:00:00+00:00"
+ },
+ {
+  "query": "Pinterest wedding trends",
+  "headline": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
+  "publisher": "BeautyMatter",
   "date": "2026-12-08T08:00:00+00:00"
  },
  {
@@ -355,9 +355,81 @@
  },
  {
   "query": "Pinterest wedding trends",
-  "headline": "10 Polished January Nail Trends To Kick Off 2027 With, From Soft Cashmere To The Micro French",
-  "publisher": "ELLE",
-  "date": "2027-01-01T07:03:51+00:00"
+  "headline": "Is 2027 the year consumers break up with the algorithm?",
+  "publisher": "Marketing-Interactive",
+  "date": "2026-12-09T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Stonehenge to Become a Luxury Wedding Venue",
+  "publisher": "The Wild Hunt",
+  "date": "2026-12-16T20:00:27+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Best wedding venues in West Sussex: 19 fairytale settings",
+  "publisher": "SquareMeal",
+  "date": "2026-12-21T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Stonehenge to hold weddings inside stone circle from 2027",
+  "publisher": "BBC",
+  "date": "2026-12-07T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Stonehenge to become an official wedding venue in 2027 — but there's a catch",
+  "publisher": "Metro.co.uk",
+  "date": "2026-12-07T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Stonehenge for the super-rich? £15,000 weddings spark debate over access to Britain’s prehistoric heritage",
+  "publisher": "HeritageDaily",
+  "date": "2026-12-07T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Stonehenge to become wedding venue",
+  "publisher": "London Evening Standard",
+  "date": "2026-12-06T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Whitchurch couple who built successful wedding venue take on major new project",
+  "publisher": "Whitchurch Herald",
+  "date": "2026-12-15T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Six new UK attractions have been named the best in the world for 2026",
+  "publisher": "Time Out Worldwide",
+  "date": "2026-12-22T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Want a wedding venue unlike any other? You can now get married at Stonehenge",
+  "publisher": "FOX Weather",
+  "date": "2026-12-13T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Best wedding venues in Yorkshire: 18 picturesque spots",
+  "publisher": "SquareMeal",
+  "date": "2026-12-21T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Stonehenge to Allow Couples to Marry at Iconic Landmark for First Time in 5,000 Years",
+  "publisher": "People.com",
+  "date": "2026-12-07T08:00:00+00:00"
+ },
+ {
+  "query": "luxury wedding venue opening",
+  "headline": "Vogue Retail: Bridal. 22 Wedding Must-Haves For All Brides-to-Be",
+  "publisher": "British Vogue",
+  "date": "2026-12-15T08:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
@@ -397,15 +469,15 @@
  },
  {
   "query": "destination wedding trend",
-  "headline": "Rs 41 Lakh On A Wedding? Why Indian Households Spend Nearly A Year's Income On One Event",
-  "publisher": "NDTV Profit",
-  "date": "2026-12-10T08:00:00+00:00"
- },
- {
-  "query": "destination wedding trend",
   "headline": "‘Luxury of time’: New Aussie wedding trend",
   "publisher": "News.com.au",
   "date": "2026-12-27T17:01:04+00:00"
+ },
+ {
+  "query": "destination wedding trend",
+  "headline": "Rs 41 Lakh On A Wedding? Why Indian Households Spend Nearly A Year's Income On One Event",
+  "publisher": "NDTV Profit",
+  "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "destination wedding trend",
@@ -445,15 +517,15 @@
  },
  {
   "query": "wedding venue hotel opening",
-  "headline": "Readers share their memories from Mold wedding venue that's set to return in 2027",
-  "publisher": "Leader Live",
-  "date": "2026-12-25T08:18:00+00:00"
- },
- {
-  "query": "wedding venue hotel opening",
   "headline": "Best wedding venues in Yorkshire: 18 picturesque spots",
   "publisher": "SquareMeal",
   "date": "2026-12-21T08:00:00+00:00"
+ },
+ {
+  "query": "wedding venue hotel opening",
+  "headline": "Flintshire wedding venue set to re-open with new owners and new name in 2027",
+  "publisher": "Leader Live",
+  "date": "2026-12-15T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -472,6 +544,12 @@
   "headline": "Weddings and Business Travel Put Hotels on Track for a Bumper Quarter",
   "publisher": "Industry Odisha",
   "date": "2026-12-30T00:00:05+00:00"
+ },
+ {
+  "query": "wedding venue hotel opening",
+  "headline": "New Gibbon Bridge Hotel owners seek legal status for outdoor dining facilities",
+  "publisher": "Lancashire Telegraph",
+  "date": "2026-12-09T08:00:00+00:00"
  },
  {
   "query": "wedding venue hotel opening",
@@ -496,12 +574,6 @@
   "headline": "Where is Pemberley in Pride and Prejudice? 11 Netflix sets",
   "publisher": "La Revue des Hôtels",
   "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "wedding venue hotel opening",
-  "headline": "The best hotels and resorts in the world: The Gold List 2027",
-  "publisher": "Condé Nast Traveller Middle East",
-  "date": "2026-12-15T08:00:00+00:00"
  },
  {
   "query": "events industry UK",
@@ -573,55 +645,7 @@
   "query": "events industry UK",
   "headline": "UK government to explore scaling up reusable packaging for events",
   "publisher": "Packaging Europe",
-  "date": "2026-12-18T13:52:14+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Public support for one-man one-woman marriage has grown over last decade",
-  "publisher": "The Christian Institute",
-  "date": "2026-12-09T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "What are Britons doing for Christmas in 2026?",
-  "publisher": "YouGov",
-  "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Gateshead pub now hosting weddings and couples can take over the whole premises from £3,500",
-  "publisher": "Chronicle Live",
-  "date": "2026-12-28T13:50:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "AnnaLynne McCord addresses wedding registry controversy",
-  "publisher": "Yahoo News UK",
-  "date": "2026-12-16T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Who is Roman Kemp's 'wife' Carmen Gaggero? All the details from secret wedding revealed",
-  "publisher": "Cosmopolitan",
-  "date": "2026-12-09T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Vogue Retail: Bridal. 22 Wedding Must-Haves For All Brides-to-Be",
-  "publisher": "British Vogue",
-  "date": "2026-12-15T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Care Dorset survey finds 92 per cent of users positive about its services",
-  "publisher": "Dorset Echo",
-  "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "wedding survey UK",
-  "headline": "Indian Bride Walks Out of Government-Sponsored Wedding After Officials Refuse to Let Her Marry in Jeans",
-  "publisher": "Fashion Times UK",
-  "date": "2026-12-27T13:19:53+00:00"
+  "date": "2026-12-18T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
@@ -637,26 +661,32 @@
  },
  {
   "query": "wedding costs",
-  "headline": "Cheshire businesswoman launches global wedding planning platform - follows £100k investment",
-  "publisher": "Insider Media Ltd",
-  "date": "2026-12-10T08:00:00+00:00"
- },
- {
-  "query": "wedding costs",
   "headline": "30,000-yen wedding gift not enough? Rising costs put pressure on newlyweds in Japan",
   "publisher": "毎日新聞",
   "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
-  "headline": "Wedding planner's new global platform to help couples take stress out of the big day",
-  "publisher": "Chester Standard",
+  "headline": "Couples can marry at Stonehenge for the first time, but there’s a hefty price tag",
+  "publisher": "Cleveland.com",
   "date": "2026-12-07T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
-  "headline": "Couples can marry at Stonehenge for the first time, but there’s a hefty price tag",
-  "publisher": "Cleveland.com",
+  "headline": "Cheshire businesswoman launches global wedding planning platform - follows £100k investment",
+  "publisher": "Insider Media Ltd",
+  "date": "2026-12-10T08:00:00+00:00"
+ },
+ {
+  "query": "wedding costs",
+  "headline": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
+  "publisher": "Livemint",
+  "date": "2026-12-11T08:00:00+00:00"
+ },
+ {
+  "query": "wedding costs",
+  "headline": "Wedding planner's new global platform to help couples take stress out of the big day",
+  "publisher": "Chester Standard",
   "date": "2026-12-07T08:00:00+00:00"
  },
  {
@@ -667,21 +697,15 @@
  },
  {
   "query": "wedding costs",
-  "headline": "Planning a wedding in India? Costs now equal 11.5 months of household income. Here’s how couples can budget wisely",
-  "publisher": "Livemint",
-  "date": "2026-12-11T08:00:00+00:00"
+  "headline": "Rs 41 Lakh On A Wedding? Why Indian Households Spend Nearly A Year's Income On One Event",
+  "publisher": "NDTV Profit",
+  "date": "2026-12-10T08:00:00+00:00"
  },
  {
   "query": "wedding costs",
-  "headline": "Tech-led global wedding planning platform launches in Lancashire",
-  "publisher": "Lancashire Business View",
+  "headline": "Say 'I do' at Stonehenge after custodians of the ancient stones open site to wedding ceremonies",
+  "publisher": "AP News",
   "date": "2026-12-07T08:00:00+00:00"
- },
- {
-  "query": "wedding costs",
-  "headline": "“Too Petty”: Woman Excludes Brother’s Long-Term GF From Wedding, He Cancels Her $12K Venue Gift",
-  "publisher": "Bored Panda",
-  "date": "2026-12-28T19:07:31+00:00"
  },
  {
   "query": "wedding costs",
