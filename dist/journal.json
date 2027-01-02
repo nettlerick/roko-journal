@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:36:07+00:00",
+ "generated": "2027-01-02T02:02:32+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -875,7 +875,7 @@
     "url": "/wedding-flowers-and-decor",
     "label": "Find florists and stylists on Roko"
    },
-   "status": "planned"
+   "status": "failed 1x"
   },
   {
    "n": 50,
@@ -11146,10 +11146,17 @@
     "writer skipped: The supplied material focuses on general wedding budgeting and cost-saving tips, and lacks information regarding wedding insurance coverage, policy options, legalities, or industry standards necessary to write an accurate guide on this topic."
    ],
    "count": 1
+  },
+  "seasonal-wedding-flowers-by-month-in-both-hemispheres": {
+   "date": "2027-01-02T02:02+00:00",
+   "errors": [
+    "plan had only 0 sections"
+   ],
+   "count": 1
   }
  },
  "research": {
-  "generated": "2027-01-01T13:36+00:00",
+  "generated": "2027-01-02T02:01+00:00",
   "rising_searches": {
    "date": "2026-12-28",
    "compared_with": "2026-12-21",
@@ -13100,6 +13107,24 @@
   ],
   "feed_items": [
    {
+    "url": "https://www.moneycrashers.com/wedding-guest-cost-before-rsvp/",
+    "title": "Invited to a Wedding? Price It Before You RSVP – The Trip Costs the Most",
+    "summary": "Flying to a wedding costs the average guest far more than the gift. Price the trip, outfit & parties before you RSVP, and learn which costs to cut first.",
+    "date": "2027-01-01T14:20:00+00:00",
+    "publisher": "Money Crashers",
+    "kind": "news",
+    "query": "wedding guests cost"
+   },
+   {
+    "url": "https://www.msn.com/en-us/news/other/romance-meets-luxury-at-this-french-riviera-wedding/vi-AA2kJsmI",
+    "title": "Romance meets luxury at this French Riviera wedding",
+    "summary": "Step inside a luxurious destination wedding at the iconic Grand-Hôtel du Cap-Ferrat on the French Riviera. The cinematic celebration features breathtaking coastal views and elegant preparations ...",
+    "date": "2027-01-01T06:39:19+00:00",
+    "publisher": "Martha Stewart Weddings on MSN",
+    "kind": "news",
+    "query": "destination wedding"
+   },
+   {
     "url": "https://www.tatler.com/article/best-society-weddings-2027",
     "title": "The 7 best weddings on the horizon in 2027: so will you make the guestlist?",
     "summary": "From the grandson of Princess Margaret to the princess of Saville Row, these are the weddings to know about in 2027",
@@ -13131,6 +13156,15 @@
     "date": "2026-12-31T08:27:00+00:00",
     "publisher": "Hospitality Net",
     "kind": "travel"
+   },
+   {
+    "url": "https://www.outlookbusiness.com/spotlight/news-wire/why-pratapsons-jaipur-is-a-preferred-destination-for-wedding-shopping-in-jaipur",
+    "title": "Why Pratapsons Jaipur Is A Preferred Destination For Wedding Shopping In Jaipur",
+    "summary": "Pratapsons is a place worth exploring. From stunning lehengas and graceful sarees to stylish ethnic wear, it brings together variety, comfortable shopping experience and a beautiful collection of ...",
+    "date": "2026-12-31T07:01:00+00:00",
+    "publisher": "Outlook Business",
+    "kind": "news",
+    "query": "destination wedding"
    },
    {
     "url": "https://www.moneycontrol.com/entertainment/celebrity-weddings-of-2026-aamir-khan-gauri-spratt-rashmika-mandanna-vijay-deverakonda-anirudh-ravichander-kavya-maran-and-other-stars-who-tied-the-knot-article-14114705.html",
@@ -13597,33 +13631,6 @@
     "date": "2026-12-26T17:35:33+00:00",
     "publisher": "Hospitality Net",
     "kind": "travel"
-   },
-   {
-    "url": "https://www.msn.com/en-in/news/other/kharmas-month-what-the-wedding-pause-does-to-venues-photographers-and-families/ar-AA2koe4e",
-    "title": "Kharmas month: What the wedding pause does to venues, photographers and families",
-    "summary": "Sometime in mid-December, banquet hall managers in Varanasi, Patna, Lucknow and Bhopal stop taking new wedding bookings. Not because the season is over, but because the solar calendar says so. Kharmas ...",
-    "date": "2026-12-26T16:00:00+00:00",
-    "publisher": "Timeslife on MSN",
-    "kind": "news",
-    "query": "wedding season India"
-   },
-   {
-    "url": "https://travelbizmonitor.com/top-stories/india-eyes-growth-in-global-wedding-tourism-market/",
-    "title": "India eyes growth in global wedding tourism market",
-    "summary": "With approximately 10 million weddings taking place annually in India, wedding tourism presents significant business opportunities across ...",
-    "date": "2026-12-26T16:00:00+00:00",
-    "publisher": "TravelBiz Monitor",
-    "kind": "news",
-    "query": "destination wedding"
-   },
-   {
-    "url": "https://www.msn.com/en-us/lifestyle/other/classic-wedding-dress-styles-that-still-feel-fresh/vi-AA2aDI8f",
-    "title": "Classic wedding dress styles that still feel fresh",
-    "summary": "Martha Stewart Weddings explores bridal dress trends that continue to stay stylish through the years. From flattering peplum silhouettes and elegant sleeves to romantic lace and modern one-shoulder ...",
-    "date": "2026-12-26T14:58:57+00:00",
-    "publisher": "Martha Stewart Weddings on MSN",
-    "kind": "news",
-    "query": "wedding trends"
    }
   ],
   "headlines": [
@@ -13713,12 +13720,6 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Colwick wedding ice cream business wins East Midlands industry award",
-    "publisher": "West Bridgford Wire",
-    "date": "2026-12-02T16:19:09+00:00"
-   },
-   {
-    "query": "wedding industry",
     "headline": "Yeovil wedding planner wins South West award after bold rebrand",
     "publisher": "Somerset County Gazette",
     "date": "2026-12-10T08:00:00+00:00"
@@ -13731,27 +13732,15 @@
    },
    {
     "query": "wedding industry",
+    "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
+    "publisher": "Teesside Live",
+    "date": "2026-12-26T00:01:00+00:00"
+   },
+   {
+    "query": "wedding industry",
     "headline": "Colwick ice cream business scoops prestigious wedding industry award and heads for national final",
     "publisher": "Gedling Eye",
     "date": "2026-12-03T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "Local DJ goes from youth club decks to back-to-back industry awards",
-    "publisher": "Telegraph and Argus",
-    "date": "2026-12-05T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "Double honour for bridal shop less than two years after opening",
-    "publisher": "Burnley Express",
-    "date": "2026-12-11T08:00:00+00:00"
-   },
-   {
-    "query": "wedding industry",
-    "headline": "Eaglescliffe wedding styling firm decorated with top industry gong",
-    "publisher": "Yahoo News UK",
-    "date": "2026-12-26T00:01:00+00:00"
    },
    {
     "query": "wedding industry",
@@ -13761,15 +13750,33 @@
    },
    {
     "query": "wedding industry",
-    "headline": "Leading honour for Macdonald Norwood Hall’s weddings team",
-    "publisher": "Aberdeen & Grampian Chamber of Commerce",
-    "date": "2026-12-23T14:17:23+00:00"
+    "headline": "Double honour for bridal shop less than two years after opening",
+    "publisher": "Burnley Express",
+    "date": "2026-12-11T08:00:00+00:00"
    },
    {
     "query": "wedding industry",
     "headline": "Normanton travel business owner celebrates Yorkshire Wedding Awards win just 12 months after launch",
     "publisher": "Wakefield Express",
     "date": "2026-12-27T14:00:00+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Leading honour for Macdonald Norwood Hall’s weddings team",
+    "publisher": "Aberdeen & Grampian Chamber of Commerce",
+    "date": "2026-12-23T14:17:23+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Las Vegas Wedding Industry Feels the Strain as Marriage Licenses Drop",
+    "publisher": "102.7 Coyote Country",
+    "date": "2026-12-29T15:57:22+00:00"
+   },
+   {
+    "query": "wedding industry",
+    "headline": "Buyout firms bet on weddings in fast-aging South Korea",
+    "publisher": "KED Global",
+    "date": "2026-12-31T11:18:00+00:00"
    },
    {
     "query": "viral wedding TikTok",
@@ -13780,7 +13787,7 @@
    {
     "query": "viral wedding TikTok",
     "headline": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
-    "publisher": "Upworthy",
+    "publisher": "Yahoo News Singapore",
     "date": "2026-12-23T18:13:00+00:00"
    },
    {
@@ -13821,6 +13828,12 @@
    },
    {
     "query": "viral wedding TikTok",
+    "headline": "Man shares how not getting a wedding invite made him end a 10-year friendship, and it struck a chord",
+    "publisher": "Upworthy",
+    "date": "2026-12-21T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
     "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
     "publisher": "MadameNoire",
     "date": "2026-12-08T08:00:00+00:00"
@@ -13836,12 +13849,6 @@
     "headline": "Chester County Couple's Viral Wedding Dance Videos Spark a Cross-Country Tour Plan",
     "publisher": "Hoodline",
     "date": "2026-12-23T01:23:35+00:00"
-   },
-   {
-    "query": "viral wedding TikTok",
-    "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
-    "publisher": "Legit.ng",
-    "date": "2026-12-06T08:00:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -13887,15 +13894,15 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Amna Youzasaif ties the knot, shares glimpses of wedding celebrations",
-    "publisher": "The Express Tribune",
-    "date": "2026-12-30T16:04:34+00:00"
-   },
-   {
-    "query": "wedding Instagram trend",
     "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
     "publisher": "Legit.ng",
     "date": "2026-12-06T08:00:00+00:00"
+   },
+   {
+    "query": "wedding Instagram trend",
+    "headline": "Amna Youzasaif ties the knot, shares glimpses of wedding celebrations",
+    "publisher": "The Express Tribune",
+    "date": "2026-12-30T16:04:34+00:00"
    },
    {
     "query": "wedding Instagram trend",
@@ -13905,15 +13912,15 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
-    "publisher": "India Today",
-    "date": "2026-12-20T08:00:00+00:00"
+    "headline": "Bride Demands N8.5m Compensation From Fashion Designer Over Delayed Wedding Outfit",
+    "publisher": "TVC News",
+    "date": "2026-12-24T16:24:00+00:00"
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Dutch woman says Indians take their hospitality for granted, shares guests sometimes pay for their wedding",
-    "publisher": "The Economic Times",
-    "date": "2026-12-21T08:00:00+00:00"
+    "headline": "The latest wedding flex? Getting a gorilla to embarrass the groom",
+    "publisher": "India Today",
+    "date": "2026-12-20T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
@@ -13923,20 +13930,20 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Pinterest Predicts 2027: Top Beauty & Nail Trends",
+    "headline": "Pinterest Predicts 2027: Top Beauty & Nail Trends | PB news",
     "publisher": "Professional Beauty",
-    "date": "2026-12-08T08:00:00+00:00"
-   },
-   {
-    "query": "Pinterest wedding trends",
-    "headline": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
-    "publisher": "BeautyMatter",
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
     "headline": "Pinterest Predicts 2027",
     "publisher": "Pinterest Newsroom",
+    "date": "2026-12-08T08:00:00+00:00"
+   },
+   {
+    "query": "Pinterest wedding trends",
+    "headline": "Pinterest Predicts 2027: 10 Trends Shaping the Beauty Industry",
+    "publisher": "BeautyMatter",
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
@@ -13983,9 +13990,9 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "10 Polished January Nail Trends To Kick Off 2027 With, From Soft Cashmere To The Micro French",
-    "publisher": "ELLE",
-    "date": "2027-01-01T07:03:51+00:00"
+    "headline": "Is 2027 the year consumers break up with the algorithm?",
+    "publisher": "Marketing-Interactive",
+    "date": "2026-12-09T08:00:00+00:00"
    }
   ],
   "pages": {
