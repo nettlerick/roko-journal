@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T09:05:16+00:00",
+ "generated": "2027-01-02T12:07:59+00:00",
  "repo": "nettlerick/roko-journal",
  "clusters": {
   "planning": {
@@ -11310,7 +11310,7 @@
   }
  },
  "research": {
-  "generated": "2027-01-02T09:01+00:00",
+  "generated": "2027-01-02T12:07+00:00",
   "rising_searches": {
    "date": "2026-12-28",
    "compared_with": "2026-12-21",
@@ -13330,6 +13330,15 @@
     "query": "destination wedding"
    },
    {
+    "url": "https://vietnamnet.vn/en/luxury-cruise-weddings-put-ha-long-bay-on-the-global-wedding-tourism-map-2590335.html",
+    "title": "Luxury cruise weddings put Ha Long Bay on the global wedding tourism map",
+    "summary": "With spectacular natural scenery and luxury cruise venues accommodating nearly 700 guests, Ha Long Bay is emerging as an attractive destination for international weddings, particularly among Indian ...",
+    "date": "2026-12-31T06:15:00+00:00",
+    "publisher": "VietNamNet",
+    "kind": "news",
+    "query": "luxury wedding venue"
+   },
+   {
     "url": "https://www.moneycontrol.com/entertainment/celebrity-weddings-of-2026-aamir-khan-gauri-spratt-rashmika-mandanna-vijay-deverakonda-anirudh-ravichander-kavya-maran-and-other-stars-who-tied-the-knot-article-14114705.html",
     "title": "Celebrity weddings of 2026: Aamir Khan-Gauri Spratt, Rashmika Mandanna-Vijay Deverakonda, Anirudh Ravichander-Kavya Maran and other stars who tied the knot",
     "summary": "From extravagant destination weddings to intimate ceremonies, 2026 celebrated love as prominent personalities across cinema, television, music and cricket married.",
@@ -13655,6 +13664,15 @@
     "query": "hospitality weddings"
    },
    {
+    "url": "https://money.rediff.com/news/market/indian-hospitality-thrives-on-domestic-demand-forecasts-2027-growth/60925820261228",
+    "title": "Indian Hospitality Thrives on Domestic Demand, Forecasts 2027 Growth",
+    "summary": "India's hospitality and travel sector showed resilience in 2026, driven by strong domestic demand. Hotels, cruises, and experiential travel are set for growth in 2027.",
+    "date": "2026-12-28T02:40:00+00:00",
+    "publisher": "Rediff Money",
+    "kind": "news",
+    "query": "hospitality weddings"
+   },
+   {
     "url": "https://travelbizmonitor.com/top-stories/eema-seeks-5-gst-national-wedding-tourism-policy-to-unlock-indias-wedding-economy/",
     "title": "EEMA seeks 5% GST, national wedding tourism policy to unlock India’s wedding economy",
     "summary": "Industry body says lower taxation and a policy framework could bring a larger share of wedding business into the formal economy and strengthen India’s Weddings are a lucrative business and reduction ...",
@@ -13768,27 +13786,81 @@
     "publisher": "Moneycontrol",
     "kind": "news",
     "query": "hospitality weddings"
-   },
-   {
-    "url": "https://www.msn.com/en-au/news/other/cost-of-living-blowout-as-aussies-spend-38000-on-weddings-know-what-youre-signing-up-for/ar-AA2koz5e",
-    "title": "Cost of living blowout as Aussies spend $38,000 on weddings: 'Know what you're signing up for'",
-    "summary": "It's supposed to be the best day of your life. But it shouldn't turn into a debt burden.",
-    "date": "2026-12-26T21:00:00+00:00",
-    "publisher": "Yahoo Finance Australia on MSN",
-    "kind": "news",
-    "query": "wedding guests cost"
-   },
-   {
-    "url": "https://www.msn.com/en-au/money/personalfinance/cost-of-living-blowout-as-aussies-spend-38-000-on-weddings-know-what-you-re-signing-up-for/ar-AA2koz5e",
-    "title": "Cost of living blowout as Aussies spend $38,000 on weddings: 'Know what you're signing up for'",
-    "summary": "It's supposed to be the best day of your life. But it shouldn't turn into a debt burden.",
-    "date": "2026-12-26T21:00:00+00:00",
-    "publisher": "Yahoo Finance Australia on MSN",
-    "kind": "news",
-    "query": "wedding guests cost"
    }
   ],
   "headlines": [
+   {
+    "query": "wedding trends",
+    "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
+    "publisher": "Vogue",
+    "date": "2026-12-05T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Striking a ‘Tre Corde’ with Northern Ireland wedding trends",
+    "publisher": "Belfast News Letter",
+    "date": "2026-12-22T15:33:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "The 2026 wedding trends that are in—and out—this year",
+    "publisher": "Vogue Singapore",
+    "date": "2026-12-23T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "The 5 Wedding Flower Trends Florists Say Will Be Everywhere in 2027",
+    "publisher": "ELLE",
+    "date": "2026-12-07T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Karen Millen returns to bridal with new collection ‘The Art of Forever’",
+    "publisher": "FashionUnited UK",
+    "date": "2026-12-23T10:39:09+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "The Wedding Dress Trends Defining 2027, According to Designers",
+    "publisher": "Vogue Arabia",
+    "date": "2026-12-17T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Sophie Clarke: Never mind getting married, have you tried getting a second date in Belfast?",
+    "publisher": "The Irish News",
+    "date": "2026-12-05T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "A Shopping Director’s Wedding Essentials, From Designer Rentals to $22 Slippers",
+    "publisher": "Popsugar",
+    "date": "2026-12-22T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Getting married in 2027? These are the bridal outfit trends worth bookmarking",
+    "publisher": "Vogue India",
+    "date": "2026-12-08T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "Something Old, Something New: China’s Young Couples Rethink Traditional Weddings",
+    "publisher": "The World of Chinese",
+    "date": "2026-12-09T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "8 Unexpected Wedding Food Ideas That Your Guests Will Love",
+    "publisher": "Washingtonian",
+    "date": "2026-12-23T08:00:00+00:00"
+   },
+   {
+    "query": "wedding trends",
+    "headline": "The 5 Top Wedding Dress Trends Vogue Brides Wore in 2026",
+    "publisher": "Vogue",
+    "date": "2026-12-29T11:00:00+00:00"
+   },
    {
     "query": "wedding industry",
     "headline": "Cornwall cake designer wins prestigious regional wedding industry award",
@@ -13862,6 +13934,78 @@
     "date": "2026-12-18T08:00:00+00:00"
    },
    {
+    "query": "viral wedding TikTok",
+    "headline": "Delaware Wedding Venue Sues Newlyweds for Defamation Over Viral TikTok Videos",
+    "publisher": "Law Commentary",
+    "date": "2026-12-27T17:54:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "She bought the perfect wedding dress that went viral on TikTok, for $3.75",
+    "publisher": "Yahoo News Singapore",
+    "date": "2026-12-23T18:13:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "This 5-Minute ‘Bridal Arms’ Workout Has Millions of Views—I Tried It for 10 Days",
+    "publisher": "The Everygirl",
+    "date": "2026-12-22T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "‘Hard watch’: Groom’s wild wedding act stuns",
+    "publisher": "News.com.au",
+    "date": "2026-12-21T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "‘The best Christmas present’: Man goes viral on TikTok with Kent panto stage proposal",
+    "publisher": "Kent Online",
+    "date": "2026-12-23T16:54:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "'I'd divorce him' groom's shocking act at his £783k wedding sparks a fierce debate as people say he gave them 'the ick'",
+    "publisher": "The Irish Sun",
+    "date": "2026-12-21T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Viral wedding venue dispute in Frankford escalates into legal battle",
+    "publisher": "CoastTV",
+    "date": "2026-12-22T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "TikTok Star Calynn Chapman Goes Makeup-Free On Wedding Day — Sparking A Shocking Heated Debate About Beauty And Bridal Expectations",
+    "publisher": "MadameNoire",
+    "date": "2026-12-08T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "I Asked Beauty Editors to Test 3 TikTok-Viral Lip Stains—This Was the Undeniable Favorite",
+    "publisher": "Who What Wear",
+    "date": "2026-12-04T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Chester County Couple's Viral Wedding Dance Videos Spark a Cross-Country Tour Plan",
+    "publisher": "Hoodline",
+    "date": "2026-12-23T01:23:35+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "MKO Comedian’s Wife’s Pics Trend Amid Backlash Over Traditional Wedding",
+    "publisher": "Legit.ng",
+    "date": "2026-12-06T08:00:00+00:00"
+   },
+   {
+    "query": "viral wedding TikTok",
+    "headline": "Peller, Jarvis Disclose Total Dollars Sprayed At Wedding",
+    "publisher": "LEADERSHIP Newspapers",
+    "date": "2026-12-04T08:00:00+00:00"
+   },
+   {
     "query": "wedding Instagram trend",
     "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
     "publisher": "Vogue",
@@ -13917,7 +14061,7 @@
    },
    {
     "query": "wedding Instagram trend",
-    "headline": "Orange and Blue Flower Arrangements in 2027 Trend Colors",
+    "headline": "Orange and Blue Flower Arrangements: The Magic of the 2027 Trend Color",
     "publisher": "Thursd",
     "date": "2027-01-02T08:18:57+00:00"
    },
@@ -13941,14 +14085,14 @@
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Pinterest Predicts 2027: Top Beauty & Nail Trends | PB news",
-    "publisher": "Professional Beauty",
+    "headline": "Pinterest Predicts 2027",
+    "publisher": "Pinterest Newsroom",
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
     "query": "Pinterest wedding trends",
-    "headline": "Pinterest Predicts 2027",
-    "publisher": "Pinterest Newsroom",
+    "headline": "Pinterest Predicts 2027: Top Beauty & Nail Trends | PB news",
+    "publisher": "Professional Beauty",
     "date": "2026-12-08T08:00:00+00:00"
    },
    {
@@ -14004,150 +14148,6 @@
     "headline": "Pinterest's 2027 forecast: 21 trends, 189 numbers and no time frame",
     "publisher": "PPC Land",
     "date": "2026-12-09T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to Become a Luxury Wedding Venue",
-    "publisher": "The Wild Hunt",
-    "date": "2026-12-16T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Best wedding venues in West Sussex: 19 fairytale settings",
-    "publisher": "SquareMeal",
-    "date": "2026-12-21T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to hold weddings inside stone circle from 2027",
-    "publisher": "BBC",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to become an official wedding venue in 2027 — but there's a catch",
-    "publisher": "Metro.co.uk",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge for the super-rich? £15,000 weddings spark debate over access to Britain’s prehistoric heritage",
-    "publisher": "HeritageDaily",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to become wedding venue",
-    "publisher": "London Evening Standard",
-    "date": "2026-12-06T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Whitchurch couple who built successful wedding venue take on major new project",
-    "publisher": "Whitchurch Herald",
-    "date": "2026-12-15T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Six new UK attractions have been named the best in the world for 2026",
-    "publisher": "Time Out Worldwide",
-    "date": "2026-12-22T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Want a wedding venue unlike any other? You can now get married at Stonehenge",
-    "publisher": "FOX Weather",
-    "date": "2026-12-13T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Stonehenge to Allow Couples to Marry at Iconic Landmark for First Time in 5,000 Years",
-    "publisher": "People.com",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Best wedding venues in Yorkshire: 18 picturesque spots",
-    "publisher": "SquareMeal",
-    "date": "2026-12-21T08:00:00+00:00"
-   },
-   {
-    "query": "luxury wedding venue opening",
-    "headline": "Vogue Retail: Bridal. 22 Wedding Must-Haves For All Brides-to-Be",
-    "publisher": "British Vogue",
-    "date": "2026-12-15T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "The 2027 Wedding Trends That Are In—And Out—For the Year Ahead",
-    "publisher": "Vogue",
-    "date": "2026-12-05T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "The 2026 wedding trends that are in—and out—this year",
-    "publisher": "Vogue Singapore",
-    "date": "2026-12-23T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "The Hottest Destination Wedding of 2027: Stonehenge",
-    "publisher": "The New York Times",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Vows of Change",
-    "publisher": "The New Indian Express",
-    "date": "2026-12-20T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "The Wedding Sign Trend Taking Over Receptions Has a Surprisingly Complicated Backstory",
-    "publisher": "Cosmopolitan",
-    "date": "2026-12-23T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Destination weddings reincarnate as wellness retreats",
-    "publisher": "The Financial Express",
-    "date": "2026-12-19T17:09:05+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "‘Luxury of time’: New Aussie wedding trend",
-    "publisher": "News.com.au",
-    "date": "2026-12-27T17:01:04+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "Rs 41 Lakh On A Wedding? Why Indian Households Spend Nearly A Year's Income On One Event",
-    "publisher": "NDTV Profit",
-    "date": "2026-12-10T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "India’s Great Wedding Escape: From Palace Vows to Himalayan Idylls",
-    "publisher": "South Asian Herald",
-    "date": "2027-01-01T05:30:13+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "No one is telling India’s rich what to spend on weddings. But must they be so vulgar?",
-    "publisher": "ThePrint",
-    "date": "2026-12-17T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "How to Host a Destination Wedding That Everyone Will Enjoy",
-    "publisher": "The New York Times",
-    "date": "2026-12-07T08:00:00+00:00"
-   },
-   {
-    "query": "destination wedding trend",
-    "headline": "23 Best Dress Brands To Know For Every Occasion in 2026",
-    "publisher": "ELLE",
-    "date": "2026-12-08T08:00:00+00:00"
    }
   ],
   "pages": {
