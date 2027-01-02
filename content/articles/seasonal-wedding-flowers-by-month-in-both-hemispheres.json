@@ -51,7 +51,56 @@
  "series": "Journal",
  "date": "2027-01-02T09:04",
  "updated": "2027-01-02T09:04",
- "images": [],
+ "images": [
+  {
+   "credit": "Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Bonn,_Heerstra%C3%9Fe_--_2018_--_2239.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/seasonal-wedding-flowers-by-month-in-both-hemispheres/cover.webp",
+   "width": 2000,
+   "height": 1125,
+   "alt": "Spring blossom",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@e7fcd80df5bc0b68e80e3e2b5eb8f3d59204bae5/media/seasonal-wedding-flowers-by-month-in-both-hemispheres/cover.webp"
+  },
+  {
+   "credit": "Photo: Dmytro Ivashchenko, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:France_Provence_lavender_fields.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "file": "media/seasonal-wedding-flowers-by-month-in-both-hemispheres/1.webp",
+   "width": 1600,
+   "height": 1200,
+   "alt": "Lavender fields in Provence",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@e7fcd80df5bc0b68e80e3e2b5eb8f3d59204bae5/media/seasonal-wedding-flowers-by-month-in-both-hemispheres/1.webp"
+  },
+  {
+   "credit": "Photo: Christian Ferrer, CC BY 4.0, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Mazet_in_vineyards,_M%C3%A8ze_cf02.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "file": "media/seasonal-wedding-flowers-by-month-in-both-hemispheres/2.webp",
+   "width": 1600,
+   "height": 900,
+   "alt": "Vineyard rows in the countryside",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@e7fcd80df5bc0b68e80e3e2b5eb8f3d59204bae5/media/seasonal-wedding-flowers-by-month-in-both-hemispheres/2.webp"
+  },
+  {
+   "credit": "Photo: böhringer friedrich, CC BY-SA 2.5, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:Forests_in_Alberschwende_2.JPG",
+   "license": "CC BY-SA 2.5",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "file": "media/seasonal-wedding-flowers-by-month-in-both-hemispheres/3.webp",
+   "width": 1600,
+   "height": 1600,
+   "alt": "Winter woodland in snow",
+   "source": "commons",
+   "url": "https://cdn.jsdelivr.net/gh/nettlerick/roko-journal@e7fcd80df5bc0b68e80e3e2b5eb8f3d59204bae5/media/seasonal-wedding-flowers-by-month-in-both-hemispheres/3.webp"
+  }
+ ],
  "categories": [
   "wedding-flowers-and-decor"
  ]
